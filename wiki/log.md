@@ -2170,3 +2170,10 @@
 - **校验**: 5 个新页 frontmatter（title/type/tags/sources/last_updated）与「关联连接」区块核查；15 个既有页补双向链接并更新 last_updated；运行 `scripts/fix_sources.py --apply` 把本次 5 个新页的 sources 从 raw/01-articles/ 校正为 raw/09-archive/（共 20 文件 20 处，含历史遗留 15 处）；运行 `scripts/lint_wiki.py`：**总页面 3155 / 死链 0 / 孤岛 0 / frontmatter sources 缺失 0 / 健康度 100.0%**（8 处同名 stem 跨目录冲突为历史遗留，与上次 lint 一致，非本次引入）
 - **归档**: 2 个源文件已移动至 raw/09-archive/（保留原文件名：`夯爆了，Spring AI 2.1 正式发布！.md`、`DeepSeek是如何防止提示词注入攻击的？.md`），raw/01-articles/ 已清空
 - **局限**: 两篇均为二手解读，未对照 Spring AI 2.1.0 官方文档/Javadoc 与 DSH 源码原文核实；DecisionModel 方法名差异未能判定哪套为最终 API，已在页内标注"以实际版本为准"；DSH 沙箱的 Windows 受限令牌实现细节、`allowed-once` 四状态的确切枚举名未取得一手材料
+
+## [2026-11-30] ingest | 全量扫描 raw/ 处理 1 个文件（HexHub 工具介绍重复剪藏）
+- **变更**: 无新增页面；[[摘要-再见navicatxshell一款高颜值的数据库sshdocker管理工具]] frontmatter sources 补入转载版第二路径，并新增「版本记录」小节（首发/转载时间线）；增量更新 [[HexHub]]（+传播记录）、[[终码一生]]（+2026-11-27 转载《再见Navicat、XShell！一款高颜值的数据库、SSH、Docker管理工具！》条目与 [[HexHub]] 互链）；检查 [[index.md]] 无需变更（无新增页面，既有条目保留）
+- **重复处理**: `raw/01-articles/再见Navicat、XShell！一款高颜值的数据库、SSH、Docker管理工具！.md`（终码一生 2026-11-27 转载）与 2026-09-03 已摄入的 [[摘要-再见navicatxshell一款高颜值的数据库sshdocker管理工具]]（苏三说技术 2026-09-04 版，存档 `raw/09-archive/再见Navicat、XShell！一款高颜值的数据库、SSH、Docker管理工具！.md`）为**同一篇文章的重复剪藏**——正文逐节一致，仅公众号引导语、往期推荐链接与发布时间不同。不重复建页，仅在既有来源页补第二路径并加注记；该文原稿源自 CSDN（blog.csdn.net/horses/article/details/147043189），两版均属转载
+- **冲突**: 无
+- **校验**: 更新/复核 3 页 frontmatter 与「关联连接」；运行 `scripts/lint_wiki.py`：**总页面 3155 / 死链 0 / 孤岛 0 / frontmatter sources 缺失 0 / 健康度 100.0%**（8 处同名 stem 跨目录冲突为历史遗留，与上轮一致）
+- **归档**: 1 个源文件移动至 `raw/09-archive/2026-11-27 - 再见Navicat、XShell！一款高颜值的数据库、SSH、Docker管理工具！.md`（加日期前缀以避免与首发版同名冲突），raw/01-articles/ 已清空
