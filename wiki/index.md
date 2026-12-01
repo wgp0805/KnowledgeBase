@@ -4563,3 +4563,25 @@
 
 ## 更新 (2026-11-27 ingest)
 - [[SpringAI]]（+苏三视角与"Agent 运行时"定位判断、修正 GA 日期为 2026-11-19、补迁移成本）、[[DecisionModel]]（+Choice/Noul/Score 与 YesNoQuestion/ChoiceQuestion 的「口径差异」对照表）、[[ChatMemory]]（+Session API 的 Turn 概念与可组合 compaction 策略：滑动窗口/按 Turn 窗口/Token 计数/递归摘要）、[[ResponsesApi]]（+Spring AI 侧 `spring.ai.openai.chat.api=responses` 切换、无状态设计、两端点互斥、encrypted_content 要求）、[[ToolCalling]]（+框架级确认机制、流式参数增量、调用上限）、[[HITL]]（+无状态暂停的工程形态演进）、[[沙箱]]（+DSH 三平台实现 Bubblewrap/Landlock/Seatbelt/受限令牌与策略绑定会话工作目录）、[[审批设计]]（+四状态审批与失败即拒绝、先读后改）、[[auto-mode]]（+与 DSH 自动审查模式的隔离范围对照表）、[[提示词注入防御]]（+DSH 四层落地实现对照表与压缩摘要检查点这一攻击面）、[[PromptInjection]]（+显式/间接注入两种入口形态）、[[DeepSeekHarness]]（+防提示词注入四层设计章节）、[[DeepSeekRecipe]]（+在 DSH 防注入体系中的分词层定位）、[[苏三]]、[[沉默王二]]、[[锋哥]]（+本次来源与关联）
+
+## Sources (2026-12-01 ingest)
+- [[摘要-maven依赖分析去除未使用jar]] — 用 `mvn dependency:analyze` 清理 pom：关注 Used undeclared（补声明）/ Unused declared（可移除），会误报、删前备份 pom 并充分测试
+- [[摘要-quarkus-4-0发布]] — Quarkus 4.0（2026-11-25）：Java 21 基线、Vert.x 5/Netty 4.2、CDI 5.0、Jackson 3.1、Quarkus Data、@Observed、虚拟线程一行配置
+- [[摘要-uniapp停止app端维护]] — DCloud 维护计划调整：uni-app App 平台与 uni-app x VDOM 平台 2027 年初停止维护，主推 uni-app x；附 AI 对跨端价值的冲击
+- [[摘要-腾讯ai三件套-weknora-browserskill-loopforge]] — 腾讯开源三款 Agent 配套：WeKnora（知识）/BrowserSkill（入口）/LoopForge（流程），均非模型、MIT、无遥测
+
+## Entities (2026-12-01 ingest)
+- [[uni-app]] — DCloud 跨端框架，App 平台将于 2027 年初停止维护，主推 uni-app x
+- [[DCloud]] — 中国开发者工具公司，uni-app / uni-app x / HBuilderX 出品方
+- [[BrowserSkill]] — 腾讯开源 Agent 浏览器入口：复用你正在用的浏览器登录态，人在回路，非安全沙箱
+- [[LoopForge]] — 腾讯开源 Agent 多阶段工作流：artifacts 留痕、断点续跑、本地成本面板
+- [[HBuilderX]] — DCloud 推出的 uni-app 一体化 IDE
+- [[Shopify]] — 电商 SaaS 平台，2026-09 借 AI 回归原生 App（案例）
+- [[Coinbase]] — 加密货币平台，AI 回归原生同趋势案例
+
+## Concepts (2026-12-01 ingest)
+- [[跨端开发]] — 一套代码多端复用，AI 时代「省人力」卖点被削弱，价值转向统一管理与快速验证
+- [[依赖管理]] — 依赖声明边界与冗余清理的工程实践（Used undeclared / Unused declared）
+
+## 更新 (2026-12-01 ingest)
+- [[Maven]]、[[Quarkus]]、[[冰河]]、[[我是程序汪]]、[[锋哥]]、[[小哈]]、[[腾讯]]、[[WeKnora]]

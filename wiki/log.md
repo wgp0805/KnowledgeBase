@@ -2177,3 +2177,7 @@
 - **冲突**: 无
 - **校验**: 更新/复核 3 页 frontmatter 与「关联连接」；运行 `scripts/lint_wiki.py`：**总页面 3155 / 死链 0 / 孤岛 0 / frontmatter sources 缺失 0 / 健康度 100.0%**（8 处同名 stem 跨目录冲突为历史遗留，与上轮一致）
 - **归档**: 1 个源文件移动至 `raw/09-archive/2026-11-27 - 再见Navicat、XShell！一款高颜值的数据库、SSH、Docker管理工具！.md`（加日期前缀以避免与首发版同名冲突），raw/01-articles/ 已清空
+
+## [2026-12-01] ingest | 摄入 4 篇（Maven依赖分析/Quarkus 4.0/uni-app停维/腾讯AI三件套）
+- **变更**: 新增 Sources (4): [[摘要-maven依赖分析去除未使用jar]], [[摘要-quarkus-4-0发布]], [[摘要-uniapp停止app端维护]], [[摘要-腾讯ai三件套-weknora-browserskill-loopforge]]; 新增 Entities (4): [[uni-app]], [[DCloud]], [[BrowserSkill]], [[LoopForge]]; 新增 Concepts (2): [[跨端开发]], [[依赖管理]]; 增量更新既有页 (8): [[Maven]], [[Quarkus]], [[冰河]], [[我是程序汪]], [[锋哥]], [[小哈]], [[腾讯]], [[WeKnora]]; 更新 [[index.md]]
+- **冲突**: 无

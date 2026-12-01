@@ -2,8 +2,8 @@
 title: "WeKnora"
 type: entity
 tags: [实体, 工具, 知识库, RAG, Agent, 腾讯, 开源]
-sources: [raw/09-archive/2026-09-14-重磅！微信把自家的AI知识库开源了.md, raw/09-archive/2026-09-20-Agent 平台的两种哲学：从 WeKnora 和 Molio 聊起 - AI闲人.md, raw/09-archive/2026-10-06-盘点 20 个 9 月份 GitHub 上顶顶顶的开源项目。.md]
-last_updated: 2026-10-08
+sources: [raw/09-archive/2026-09-14-重磅！微信把自家的AI知识库开源了.md, raw/09-archive/2026-09-20-Agent 平台的两种哲学：从 WeKnora 和 Molio 聊起 - AI闲人.md, raw/09-archive/2026-10-06-盘点 20 个 9 月份 GitHub 上顶顶顶的开源项目。.md, raw/09-archive/2026-12-01 - 腾讯在GitHub开源了AI三件套，没一个是模型，但每一个都强的离谱！！.md]
+last_updated: 2026-12-01
 ---
 
 ## 定义
@@ -60,6 +60,9 @@ WeKnora 的 **Wiki 知识库类型**直接支持 LLM Wiki 范式：新建知识�
 
 **部署**：需基于源码在本地部署，配置一系列模型后使用。
 
+### 三件套中的「知识层」定位（2026-12-01，详见 [[摘要-腾讯ai三件套-weknora-browserskill-loopforge]]）
+[[冰河]] 把腾讯同批开源的三款 Agent 项目归类为「知识/入口/流程」三层，WeKnora 是其中的**知识层**。文中补充的实现细节：**Go 后端 + Vue 前端**；八种可插拔向量库（pgvector/ES/Milvus/Qdrant 等）；可接 **27 家模型厂商**；混合检索 + 重排、GraphRAG 可选；支持四万文档级；最近**内置 MCP Server**（每工作区 `/mcp` 端点，可发布给 Cursor/Claude Code 当外挂大脑）；docker compose 部署，生产环境**必须内网部署**。配套入口层为 [[BrowserSkill]]、流程层为 [[LoopForge]]。
+
 ## 关联连接
 - [[摘要-llm-wiki-实战管理数字分身]] — 来源（LLM Wiki 范式落地实测）
 - [[LLMWiki分层架构]] — 三层架构（Raw / Schema / Wiki）
@@ -83,3 +86,7 @@ WeKnora 的 **Wiki 知识库类型**直接支持 LLM Wiki 范式：新建知识�
 - [[摘要-agent平台两种哲学]] — 组织型与个人型平台对照
 - [[OKF]] — 类似的知识格式标准
 - [[BPlusTree]] — 对比 BM25 关键词检索
+- [[摘要-腾讯ai三件套-weknora-browserskill-loopforge]] — 来源（三件套中「知识层」定位）
+- [[BrowserSkill]] — 同批开源的入口层项目
+- [[LoopForge]] — 同批开源的流程层项目
+- [[冰河]] — 三件套盘点作者（公众号「冰河技术」）

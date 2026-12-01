@@ -2,8 +2,8 @@
 title: "Quarkus"
 type: entity
 tags: [Java, 框架, 云原生, NativeImage, Kubernetes]
-sources: [raw/09-archive/2026-10-11 - 为什么越来越多人用Quarkus？.md]
-last_updated: 2026-10-12
+sources: [raw/09-archive/2026-10-11 - 为什么越来越多人用Quarkus？.md, raw/09-archive/2026-11-29 - 夯爆了，Quarkus 4.0 正式发布 ！.md]
+last_updated: 2026-11-29
 ---
 
 ## 定义
@@ -21,6 +21,19 @@ Quarkus 是面向 Kubernetes 的 Java 云原生应用框架，设计哲学是"�
 - **缺点**：生态成熟度不如 Spring Boot、Native 镜像构建慢且调试困难、运行时动态性受限、迁移学习曲线、Kotlin 支持弱
 - **适用场景**：K8s 弹性伸缩、Serverless/FaaS、高密度部署、AI 推理服务、金融交易系统；长期运行核心服务与重 Spring 生态项目需评估
 
+## Quarkus 4.0（2026-11-25 发布，详见 [[摘要-quarkus-4-0发布]]）
+
+作者（[[锋哥]]）称其为 Quarkus 诞生以来最大规模版本跃升，硬性要求 **Java 21**、推荐 25。主要变化：
+- **网络层**：迁到 Eclipse Vert.x 5 + Netty 4.2；异步模型**只保留 Future、去掉回调**；gRPC 改基于 Vert.x（不再是 gRPC-Java）
+- **CDI 5.0**：新增 `@Reserve` / `@Eager` / `@AutoClose`
+- **REST**：对齐 Jakarta REST 4；持久化 Jakarta Persistence 4.0 + Jakarta Data 1.1、Hibernate ORM 8
+- **JSON**：默认换 Jackson 3.1（作者点名这是升级最易踩坑处）
+- **Quarkus Data**（新，实验）：Panache + Jakarta Data 仓库接口，ManagedEntity/RecordEntity 两种会话模型，与经典 Panache **不能共存**
+- **虚拟线程简化**：只需一条构建期配置 `quarkus.rest.blocking.signatures.execution.mode=virtual-thread`，不再逐接口加 `@RunOnVirtualThread`
+- **HTTP/3**（可选）：`quarkus-http3` 与 HTTPS 共用端口 + Alt-Svc
+- **可观测性**：新增 `quarkus-observation` + `@Observed`；OpenTelemetry 默认采样 100%→10%、OTLP 默认 http/protobuf 端口 4318
+- **其他**：TLS 注册表支持后量子密钥交换、实验性 SPIFFE Client、Quarkus Agent MCP；初始化脚本拆 `schema.sql`/`data.sql`，`import.sql` 弃用
+
 ## 关联连接
 
 - [[摘要-quarkus-cloud-native]] — 来源
@@ -29,3 +42,7 @@ Quarkus 是面向 Kubernetes 的 Java 云原生应用框架，设计哲学是"�
 - [[GraalVM]] — Native Image 编译基础
 - [[虚拟线程]] — 并发模型
 - [[AOT编译]] — 构建期确定性的底层技术
+- [[摘要-quarkus-4-0发布]] — 4.0 发布解读来源（2026-11-29）
+- [[Jackson]] — 4.0 默认 JSON 库升级到 3.1
+- [[gRPC]] — 4.0 改基于 Vert.x
+- [[锋哥]] — 4.0 文章作者（公众号 java1234）
