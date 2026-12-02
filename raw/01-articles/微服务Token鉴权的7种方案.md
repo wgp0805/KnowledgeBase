@@ -27,7 +27,7 @@ tags:
 
 **传统Session的致命缺陷** ：
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ibJZVicC7nz5hBaDr4OvwHsRxSfbzqwFbPAmBHraDwuPdNOMvnFR87q6qIeBI4LBo1K9W3ia3TfWTd5N1t1ibbSvvg/640?wx_fmt=png&from=appmsg#imgIndex=0)
+![图片](assets/%E5%BE%AE%E6%9C%8D%E5%8A%A1Token%E9%89%B4%E6%9D%83%E7%9A%847%E7%A7%8D%E6%96%B9%E6%A1%88/e50a367a5765fd8e277b6f65b4cec549_MD5.png)
 
 多个服务无法共享Session。
 
@@ -55,7 +55,7 @@ Authorization: Bearer
 
 **核心架构** ：
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ibJZVicC7nz5hBaDr4OvwHsRxSfbzqwFbPDNmfxNJiah2WeT4cEXaqjCjnsrvvCJpX4Qdfh9vSBYN96L6MDibkcu2g/640?wx_fmt=png&from=appmsg#imgIndex=1)
+![图片](assets/%E5%BE%AE%E6%9C%8D%E5%8A%A1Token%E9%89%B4%E6%9D%83%E7%9A%847%E7%A7%8D%E6%96%B9%E6%A1%88/f41ae8dcdf72544d6ecb059e0b7d9f68_MD5.png)
 
 **致命陷阱** ：
 
@@ -100,11 +100,11 @@ public boolean validateToken(String token, UserDetails details) {
 
 **[OAuth2.0包含了4种授权模式](http://oauth2.xn--04-d62c10p9rb936a8lhk3h00gh27b/)** ：
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ibJZVicC7nz5hBaDr4OvwHsRxSfbzqwFbPia1eWiceFNU3BsB187O7NuEIDVP2FFEekH9icEN2dXsYH8goQUZrtYd0A/640?wx_fmt=png&from=appmsg#imgIndex=2)
+![图片](assets/%E5%BE%AE%E6%9C%8D%E5%8A%A1Token%E9%89%B4%E6%9D%83%E7%9A%847%E7%A7%8D%E6%96%B9%E6%A1%88/c5c79b6ea4b49b0d9c38e7db954cbd89_MD5.png)
 
 **授权码模式流程** ：
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ibJZVicC7nz5hBaDr4OvwHsRxSfbzqwFbP1K8dapLibnQDfZ8KzXrXS9PN1D89McmzRotknuwTbTFDfrLxx1PpygA/640?wx_fmt=png&from=appmsg#imgIndex=3)
+![图片](assets/%E5%BE%AE%E6%9C%8D%E5%8A%A1Token%E9%89%B4%E6%9D%83%E7%9A%847%E7%A7%8D%E6%96%B9%E6%A1%88/d277b0ce9ef5f677d0f0033ca400f008_MD5.png)
 
 **Spring Boot配置示例** ：
 
@@ -198,7 +198,7 @@ public SaReactorFilter saReactorFilter() {
 
 **架构设计** ：
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ibJZVicC7nz5hBaDr4OvwHsRxSfbzqwFbPaCZZbXpCRu45Du5BQ9hOQbudc2QNWsh893GNfxw8McJRSibnibku3OCw/640?wx_fmt=png&from=appmsg#imgIndex=4)
+![图片](assets/%E5%BE%AE%E6%9C%8D%E5%8A%A1Token%E9%89%B4%E6%9D%83%E7%9A%847%E7%A7%8D%E6%96%B9%E6%A1%88/919d567c7ea1fadd8212a4a6fa7f3d90_MD5.png)
 
 **响应式鉴权过滤器** ：
 
@@ -246,7 +246,7 @@ public class AuthFilter implements GlobalFilter {
 
 **解决方案** ：
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ibJZVicC7nz5hBaDr4OvwHsRxSfbzqwFbPMooia94VRiaFcicB38ic3aicDnQQMJtibffOqCB1fHcCr2xzYTUrtFicT8N2w/640?wx_fmt=png&from=appmsg#imgIndex=5)
+![图片](assets/%E5%BE%AE%E6%9C%8D%E5%8A%A1Token%E9%89%B4%E6%9D%83%E7%9A%847%E7%A7%8D%E6%96%B9%E6%A1%88/586558ca96edbb9da1add37018bb119c_MD5.png)
 
 **Feign中继实现** ：
 
@@ -275,7 +275,7 @@ public Data getData(String token) {
 
 **与JWT的核心区别** ：
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ibJZVicC7nz5hBaDr4OvwHsRxSfbzqwFbPDb7znRaicxRWH3UchbYkMtTlbgpveyagG2Zq1uKmylLNqtYibubo9CQA/640?wx_fmt=png&from=appmsg#imgIndex=6)
+![图片](assets/%E5%BE%AE%E6%9C%8D%E5%8A%A1Token%E9%89%B4%E6%9D%83%E7%9A%847%E7%A7%8D%E6%96%B9%E6%A1%88/3d3d2618c7ac3aa5062b8057c74e8bb1_MD5.png)
 
 **Java生成示例** ：
 
@@ -324,7 +324,7 @@ public String createJwe(User user) throws JOSEException {
 
 **工作流程** ：
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ibJZVicC7nz5hBaDr4OvwHsRxSfbzqwFbP0cMyZ0Mkh1ds3m1AUoSgQvDGUIavwp3C08NsppLlakfwRyaYpyBx7A/640?wx_fmt=png&from=appmsg#imgIndex=7)
+![图片](assets/%E5%BE%AE%E6%9C%8D%E5%8A%A1Token%E9%89%B4%E6%9D%83%E7%9A%847%E7%A7%8D%E6%96%B9%E6%A1%88/4f3862e29f4e167d25305f57a2504021_MD5.png)
 
 **Spring Boot配置** ：
 
@@ -394,7 +394,7 @@ public class AuditLog {
 
 ## 5.方案如何选型？
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ibJZVicC7nz5hBaDr4OvwHsRxSfbzqwFbPV379VXhKqthqkyziaW7cndTibtjdwEv8yXQfvd0AGLPMI1BPXFB6qpnw/640?wx_fmt=png&from=appmsg#imgIndex=8)
+![图片](assets/%E5%BE%AE%E6%9C%8D%E5%8A%A1Token%E9%89%B4%E6%9D%83%E7%9A%847%E7%A7%8D%E6%96%B9%E6%A1%88/89aca0672ceaad7e8374cf909ab7a824_MD5.png)
 
 ## 总结
 
