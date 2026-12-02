@@ -821,7 +821,10 @@
 - [[HotSpot]] — Oracle 主流 JVM 实现，支持 JIT 编译（C1/C2 编译器）
 - [[MapStruct]] — Java 对象映射代码生成库，编译时自动生成 DTO 转换代码
 - [[Golang]] — Google 开发的编译型语言，内存占用极低，启动快
-- [[Rust]] — 系统编程语言，零成本抽象，内存安全
+- [[Rust]] — 系统编程语言，零成本抽象，内存安全；所有权/借用检查器换取无 GC 的性能，AI 时代基础设施语言的集体选择
+- [[uv]] — Astral 出品的 Rust 写 Python 包/项目管理器，pip/pipx/pyenv 合一，AI 工具的默认安装方式
+- [[Astral]] — Python 工具链公司（uv/Ruff/ty 出品方），用 Rust 重写 Python 基础设施
+- [[Ruff]] — Astral 的 Rust 版 Python linter/formatter，替代 flake8/isort/black
 - [[ActixWeb]] — Rust 生态高性能 Web 框架，空闲内存约 3MB
 - [[Logback]] — Spring Boot 默认日志框架，基于 SLF4J 接口实现
 - [[Log4j2]] — Apache 高性能日志框架，性能是 Logback 的两倍

@@ -34,14 +34,14 @@ Graphify 是 Graphify Labs 开源的项目知识图谱工具（GitHub `Graphify-
 
 ```bash
 # 前置：Python 3.10+
-uv tool install graphifyy      # 注意 PyPI 包名两个 y
+uv tool install graphifyy      # [[uv]] 装 CLI 工具，注意 PyPI 包名两个 y
 graphify install               # 注册给 AI 助手
 /graphify .                    # 在助手里建图
 ```
 
 - 安装后命令仍叫 `graphify`；PyPI 上其他相似包与官方无关
 - Windows PowerShell 执行 `graphify .`（不带斜杠，否则当路径）
-- `command not found` → 多因工具目录没进 PATH（`uv tool update-shell` + 开新终端）
+- `command not found` → 多因工具目录没进 PATH（`uv tool update-shell` + 开新终端，详见 [[uv]]）
 - 中文提问多可装 `graphifyy[chinese]`（含 jieba 分词）
 
 ### 适用边界
@@ -58,3 +58,4 @@ graphify install               # 注册给 AI 助手
 - tree-sitter — 本地语法树解析引擎（无独立页，见本页说明）
 - [[Cursor]] — 同类 AI 编程助手生态
 - [[Neo4j]] — 知识图谱存储对照（Graphify 输出为文件/服务而非图数据库）
+- [[uv]] — 推荐的安装方式（`uv tool install`）

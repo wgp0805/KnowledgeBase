@@ -2181,3 +2181,14 @@
 ## [2026-12-01] ingest | 摄入 4 篇（Maven依赖分析/Quarkus 4.0/uni-app停维/腾讯AI三件套）
 - **变更**: 新增 Sources (4): [[摘要-maven依赖分析去除未使用jar]], [[摘要-quarkus-4-0发布]], [[摘要-uniapp停止app端维护]], [[摘要-腾讯ai三件套-weknora-browserskill-loopforge]]; 新增 Entities (4): [[uni-app]], [[DCloud]], [[BrowserSkill]], [[LoopForge]]; 新增 Concepts (2): [[跨端开发]], [[依赖管理]]; 增量更新既有页 (8): [[Maven]], [[Quarkus]], [[冰河]], [[我是程序汪]], [[锋哥]], [[小哈]], [[腾讯]], [[WeKnora]]; 更新 [[index.md]]
 - **冲突**: 无
+
+## [2026-12-01] query | 解析 uv 是什么、为什么 AI 工具都用它
+- **输出**: 即时回答未保存（知识库无 uv 专页，仅有散落于 [[摘要-为什么越来越多人用MinerU]] / [[Graphify]] / [[SpecKit]] / [[BrowserUse]] / [[Harness2]] / [[HermesAgent]] 的安装片段，综合这些片段 + 通用知识作答）
+
+## [2026-12-01] query | 补充解析 Rust 是什么语言（接续 uv 提问）
+- **输出**: 即时回答未保存（基于 [[Rust]] / [[Tauri]] / [[ActixWeb]] / [[Pingora]] / [[RustFS]] / [[Ripgrep]] 等既有页面，补充 Java 开发者视角的所有权/生命周期对照，未新增页面）
+
+## [2026-12-01] ingest | 补建 uv / Astral / Ruff 三页并修订 Rust 页（来源：会话中两次 /query 的追问）
+- **变更**: 新增 Entities (3): [[uv]]（Astral 出品的 Rust 写 Python 包/项目管理器，pip+virtualenv+pip-tools+pipx+pyenv 五合一，命令对照表、安装方式、六条"为什么 AI 工具都选它"、知识库内 MinerU/Graphify/SpecKit/BrowserUse/Harness2/HermesAgent 六个应用实例、三个常见坑）、[[Astral]]（Python 工具链公司，uv/Ruff/ty 出品方，astral.sh 即官方安装脚本来处）、[[Ruff]]（Rust 版 Python linter/formatter，替代 flake8/isort/pylint/black，对标 Checkstyle+SpotBugs）; 修订 [[Rust]]（+核心概念 Java 对照节 / +「AI 时代的基础设施语言」七行领域对照表 / +学习建议）; 更新 [[index.md]]（Entities +3 / Rust 条目描述补全）
+- **反向双链**: [[MinerU]]、[[Graphify]]、[[SpecKit]]、[[BrowserUse]]、[[Harness2]]、[[HermesAgent]] 的 uv 命令处改为 [[uv]] 双链并在关联连接补链；[[speckit-usage-guide-with-openspec-comparison]]、[[claude-code-增强框架对比]]、[[agent-spec-framework-comparison-and-matt-skills-workflow]] 同步补链
+- **冲突**: 无。uv 页 sources 留空——内容为通用知识 + 从既有工具页归纳的片段，不虚构 raw 路径

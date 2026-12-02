@@ -64,7 +64,7 @@ last_updated: 2026-09-03
 ### 3. Spec-Kit（115K+ Star，GitHub 官方）
 
 - **优点**：GitHub 官方背书长期维护；规范可执行直接生成代码；项目宪法机制从顶层约束
-- **缺点**：学习曲线陡；Python/uv 对 Java 开发者有门槛；棕地适配不如 OpenSpec
+- **缺点**：学习曲线陡；Python/[[uv]] 对 Java 开发者有门槛；棕地适配不如 OpenSpec
 - **适合**：绿地项目、从零起步需强规范约束
 - 详见 [[SpecKit]]
 
@@ -300,3 +300,4 @@ Matt 哲学的关键是**按需调用，不强制全套**（[[MattPocock]]、[[�
 - [[摘要-强模型时代删掉Superpowers该怎么选]] — 强模型时代定位来源
 - [[规范驱动开发]] — 上层方法论
 - [[AICoding]] — AI 辅助编程范式
+- [[uv]] — Spec-Kit 所依赖的 Python 包管理器（Java 开发者门槛点）

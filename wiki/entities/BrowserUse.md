@@ -16,7 +16,7 @@ Browser-Use 是一个 GitHub Star 超过 119k 的开源浏览器自动化项目�
   - 截图视觉方案：不依赖 DOM，但每轮处理图像，token 消耗与响应时间高
   - Browser-Use：读取原生 Accessibility Tree，不依赖 CSS/class，在稳定性与成本间折中
 - **模型开放**：支持 OpenAI GPT、Anthropic Claude、Gemini、Ollama 本地模型；官方还有针对浏览器任务优化的 BU 2.0 专用模型 ChatBrowserUse（bu-2-0）
-- **安装要求**：Python 3.11+，推荐用 uv 管理依赖；`uvx browser-use install` 安装 Playwright 浏览器
+- **安装要求**：Python 3.11+，推荐用 [[uv]] 管理依赖；`uvx browser-use install` 安装 Playwright 浏览器
 - **使用形态**：
   - 命令行：`browser-use run "自然语言任务"`、`browser-use screenshot "..."`、`--file test_cases.txt` 批量执行
   - Python API：`Agent(task=..., llm=..., browser=...)`，复杂页面可开 `use_vision=True`
@@ -31,3 +31,4 @@ Browser-Use 是一个 GitHub Star 超过 119k 的开源浏览器自动化项目�
 - [[Agent]] — 所属产品形态
 - [[Ollama]] — 可接入的本地模型
 - [[冰河]] — 文章作者
+- [[uv]] — 官方推荐的 Python 依赖管理工具

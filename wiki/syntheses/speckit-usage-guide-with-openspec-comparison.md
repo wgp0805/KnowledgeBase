@@ -48,7 +48,7 @@ last_updated: 2026-10-16
 来自 [[SpecKit]] 页（wiki 中命令记录到 `--from` 处截断，完整命令为通用知识补充）：
 
 ```bash
-# 1. 安装 uv（Python 包管理器）
+# 1. 安装 uv（Python 包管理器，见 [[uv]]）
 curl -LsSf https://astral.sh/uv/install.sh | sh        # Windows: pip install uv
 
 # 2. 安装 Specify CLI（通用知识补充）
@@ -136,3 +136,4 @@ specify-cli init        # 交互式，会提示选择 AI 编码工具
 - [[delta-spec]] — OpenSpec 增量变更机制
 - [[project-analysis-planning-tool-selection]] — 需求规划工具选型
 - [[Superpowers]] — 管"怎么干"的兄弟方案
+- [[uv]] — 安装依赖的 Python 包管理器（Java 开发者上手门槛所在）

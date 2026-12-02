@@ -72,7 +72,7 @@ last_updated: 2026-06-26
 - **核心主张**：**Specifications become executable**——规范不只是指导文档，而是可直接生成工作代码的"蓝图"
 - **七阶段流水线**：`constitution` → `specify` → `plan` → `tasks` → `analyze` → `implement` → ……
 - **顶层约束**：通过 **constitution.md（项目宪法）** 定义代码质量、测试规范、UX、性能等全局原则
-- **技术栈**：Python（基于 `uv`），支持 25+ AI 代理
+- **技术栈**：Python（基于 [[uv]]），支持 25+ AI 代理
 - **细节参考**：[[SpecKit]]、[[摘要-superpowers-openspec-speckit对比]]
 
 ## 三、关键差异一览
@@ -165,3 +165,4 @@ last_updated: 2026-06-26
 - [[摘要-superpowers到底是什么]] — Superpowers 深度解读
 - [[摘要-superpowers-openspec-speckit对比]] — 三方对比来源
 - [[摘要-OpenSpec规范驱动AI编程框架]] — OpenSpec 来源
+- [[uv]] — SpecKit 依赖的 Python 包管理器（四个框架里唯一有运行时门槛的）

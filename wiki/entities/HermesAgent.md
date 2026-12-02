@@ -13,7 +13,7 @@ Hermes Agent 是由 [[NousResearch]] 开发的开源通用 AI Agent 系统，定
 > Hermes 的核心资产是**学习型执行循环**。它强调 self-improving agent、closed learning loop、自动创建和修补 skills、FTS5 会话搜索、Honcho 用户建模，以及六种执行后端。
 
 ## 安装与使用
-- **CLI 命令行**：支持 uv 包管理一键安装
+- **CLI 命令行**：支持 [[uv]] 包管理一键安装
 - **桌面版**：提供 GUI 图形界面
 - **Web 界面**：内置 Web 管理面板
 - **Android Termux**：支持移动端运行
@@ -69,7 +69,7 @@ Hermes Agent 是由 [[NousResearch]] 开发的开源通用 AI Agent 系统，定
 
 ## 技术栈
 - **语言**：Python 3.11
-- **后端**：uv 包管理，支持 venv 虚拟环境
+- **后端**：[[uv]] 包管理，支持 venv 虚拟环境
 - **搜索**：SQLite + FTS5 全文检索
 - **安全**：安全扫描模块（防注入/防凭证外泄）
 - **协议**：支持 OpenAI API 兼容格式，MCP 协议
@@ -91,3 +91,4 @@ Hermes Agent 是由 [[NousResearch]] 开发的开源通用 AI Agent 系统，定
 - [[摘要-HermesAgent-0基础教程]] — 秋芝2046 零基础教程来源
 - [[秋芝2046]] — 零基础教程作者
 - [[辅助模型]] — 本地小模型辅助机制
+- [[uv]] — Python 包管理器（安装与运行环境）

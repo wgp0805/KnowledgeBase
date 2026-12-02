@@ -22,7 +22,7 @@ Harness2（github.com/google-research/harness2）是 Google Research 开源（�
 - **预算控制**：`--k 1` 单步最省；`--k K --mode parallel` 往宽探（K 个通用 + K 个领域候选再组合）；`--k K --mode sequential` 往深改（连续 K 步精炼）
 - **执行器**：支持 [[OpenCode]] 与 [[Codex]]（`--substrate cx` 切换）
 - **自报结果**：单步 Harness2 即可让 [[GLM]]-5 与 [[Gemini]] 3.5 Flash 超过各自基础 harness；WorkBuddy-Bench 最高 +11.5 分、LAB 部分通过率 +11.8 个百分点、JobBench +4.5 分；加大第一层预算还能继续涨（均为"最高"数字，非普遍预期）
-- **上手**：Linux + Python 3.12 + uv；`harness2-demo --k 2` 零凭证跑本地 demo（确定性编辑器 + 真实 Python 执行）；接真实模型需 Node.js 20+、Google Cloud CLI、`.env`（Vertex AI 项目/模型 ID）与 `gcloud auth application-default login`；LAB 要 Pandoc/Poppler，WorkBuddy-Bench 要 Docker
+- **上手**：Linux + Python 3.12 + [[uv]]；`harness2-demo --k 2` 零凭证跑本地 demo（确定性编辑器 + 真实 Python 执行）；接真实模型需 Node.js 20+、Google Cloud CLI、`.env`（Vertex AI 项目/模型 ID）与 `gcloud auth application-default login`；LAB 要 Pandoc/Poppler，WorkBuddy-Bench 要 Docker
 - **命令链**：`harness2-setup <bench>` → `harness2-check` → `harness2 --bench ... --k ... --mode ...` → `harness2-judge` → `harness2-report`；judge/report 必须与精炼步同基准、同执行器、同子集、同 `--k`/`--mode`/种子；结果落 `runs/`，可断点续跑
 - **三条风险**：①要花钱（每任务多候选，`--k` 大成本涨得快）；②网络默认开放、Codex 沙箱关，公开基准评分标准可能被搜到，正式评测前必须限网；③非 Google 官方支持产品
 - **方法论价值（大于分数）**：把"改一版、跑一下、感觉好点就留、不对就回滚，中间不留判断依据"的手工调参，变成"提出修改 → 跑一遍看差异 → 沉淀有证据的结论"的可记录、可积累流程
@@ -37,3 +37,4 @@ Harness2（github.com/google-research/harness2）是 Google Research 开源（�
 - [[ContextEngineering]] — 上下文组所属领域
 - [[Google]] — 出品方（Google Research）
 - [[摘要-harness2自进化框架]] — 来源
+- [[uv]] — 运行环境依赖的 Python 包管理器

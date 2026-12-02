@@ -34,7 +34,7 @@ last_updated: 2026-07-27
 ### 安装
 
 ```bash
-# 安装 uv
+# 安装 uv（[[uv]]，Astral 出品的 Python 包管理器）
 curl -LsSf https://astral.sh/uv/install.sh | sh
 # 安装 Specify CLI
 uv tool install specify-cli --from
@@ -58,6 +58,7 @@ uv tool install specify-cli --from
 - [[VibeCoding]] — 共同要解决的现象
 - [[ClaudeCode]] — 主要承载平台
 - [[摘要-superpowers-openspec-speckit对比]] — 来源
+- [[uv]] — 安装依赖的 Python 包管理器
 
 ### 对比视角：mattpocock/skills 的批评
 [[MattPocock]] 的 `mattpocock/skills` 仓库将 Spec-Kit 归类为"接管流程"的重量级框架，与 GSD、BMAD 一同批评。其核心论点是：Spec-Kit 尝试通过"拥有流程"来帮助用户，但代价是用户失去控制权，且流程本身出现 bug 时难以排查。Matt 主张的替代方案是"小、可改、可组合、跨模型"的 skill 集合，用户保留控制权，skill 作为纪律而非框架。
