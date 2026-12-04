@@ -1,3 +1,11 @@
+## [2026-12-03] ingest | 全量扫描 raw/ 处理 5 篇 01-articles（GenericAgent / Token鉴权7方案 / Octop程序汪版 / Doris重复 / SSE重复）
+- **变更**: 新增 Sources (3): [[摘要-genericagent三千行自进化agent]]、[[摘要-微服务token鉴权7种方案]]、[[摘要-octop开源版workbuddy-程序汪]]; 新增 Entities (1): [[GenericAgent]]（MIT 14.5K+ Star 极简自进化 Agent，核心三千行/九工具/技能固化）; 新增 Concepts (5): [[Skill固化]]（执行路径固化为 Skill 二次直接调用）、[[Token鉴权]]（七种形态与选型）、[[JWEToken]]（Payload 加密，金融级）、[[双向TLS]]（零信任 mTLS）、[[API网关统一鉴权]]（GlobalFilter 响应式集中校验）; 增量合并 (1): [[Octop]]（+程序汪 12-02 技术架构/部署/短板章节：多用户专家体系、octop-harness/gateway/memory/browser 单进程、IM 全通道、Docker/Helm、beta 短板）; 更新 [[index.md]]（Sources +3 / Entities +1 / Concepts +5 / 更新 1 页）
+- **重复处理**: ①`SpringBoot+Doris Stream Load 海量数据实时更新方案！.md` 与 2026-11-14 已摄入的 [[摘要-doris-streamload海量数据实时更新]]/[[Doris]] 为同一 CSDN 文章重复剪藏，不重复建页直接归档；②`2026-12-02 - 你还在使用 WebSocket 实现实时消息推送吗？.md`（小哈学Java）与已摄入的 [[摘要-sse-websocket服务端推送选型]]（IT码徒，同掘金源 juejin.cn/post/7325730345840066612）为同一文章重复剪藏，[[SSE]] 已覆盖浏览器 API 与选型，不重复建页直接归档
+- **冲突**: 无。Octop 两篇（锋哥 11-12 产品视角 / 程序汪 12-02 架构视角）为同产品不同侧面，已分节并存互链
+- **死链预防**: 新页面全部指向已存在页面或本批新建页；复旦知识工场实验室/SannySoft/reCAPTCHA/Anthropic 等无独立页概念纯文本标注
+- **归档**: 5 个源文件移动至 raw/09-archive/，raw/01-articles/ 清空
+
+
 ## [2026-11-26] ingest | 全量扫描 raw/ 处理 3 个文件（JD-hotkey 接入实操 / 分布式定时任务选型 / oh-my-pi）
 - **变更**: 新增 Sources (3): [[摘要-jd-hotkey接入实操-程序汪]]、[[摘要-分布式定时任务框架选型]]、[[摘要-oh-my-pi-ide级终端agent]]; 新增 Entities (4): [[ElasticJob]]（当当 E-Job，Zookeeper+Curator 协调/数据分片/失效转移）、[[TBSchedule]]（阿里早期，Timer 非线程池/作业单一/文档缺失）、[[Saturn]]（唯品会基于 elastic-job v1，可部署 Docker）、[[OhMyPi]]（Stencil Labs 基于 Pi fork 的 IDE 级终端代理，31 工具/14 LSP/28 DAP）；新增 Concepts (5): [[分布式任务调度框架]]（DB 派 vs Zookeeper 派）、[[缓存击穿]]、[[LSP]]、[[DAP]]、[[AI编程]]; 增量合并既有页 (5): [[JD-hotkey]]（+程序汪接入实操章节）、[[Pi]]（+OhMyPi fork 章节）、[[MarioZechner]]（+OhMyPi fork）、[[XXL-JOB]]（+ElasticJob 对照）、[[Quartz]]（+ElasticJob 对照）; 更新 [[index.md]]（Sources +3 / Entities +4 / Concepts +5 / 更新 5 页）
 - **重复处理**: `2026-11-25 - 为什么越来越多人用 JD-hotkey？.md`（程序汪）与已摄入的 [[摘要-jd-hotkey热key探测]]（苏三）为同主题不同作者/不同视角的两篇——非重复剪藏，原理视角（"探测不是缓存"）已由苏三篇覆盖，本次程序汪篇贡献接入实操（四组件/初始化代码/规则 JSON/JdHotKeyStore 四方法/六条注意点），新建独立来源页并双向互链，[[JD-hotkey]] 追加实操章节

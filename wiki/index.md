@@ -4588,3 +4588,21 @@
 
 ## 更新 (2026-12-01 ingest)
 - [[Maven]]、[[Quarkus]]、[[冰河]]、[[我是程序汪]]、[[锋哥]]、[[小哈]]、[[腾讯]]、[[WeKnora]]
+
+## Sources (2026-12-03 ingest)
+- [[摘要-genericagent三千行自进化agent]] — 冰河：GitHub 14.5K+ Star 的 GenericAgent（MIT，复旦背景）——核心仅三千行、九工具+code_run 撑开一切、五层记忆即操作手册、技能固化省 token 至别家六分之一
+- [[摘要-微服务token鉴权7种方案]] — 苏三：微服务 Token 鉴权七方案对比（JWT+Redis / OAuth2.0 / Sa-Token / 网关统一鉴权 / Token 中继 / JWE / mTLS）+ 压测表与攻防（设备指纹/Nonce/动态权限/密钥轮换）+ 分阶段选型
+- [[摘要-octop开源版workbuddy-程序汪]] — 程序汪：腾讯开源 Octop 技术架构视角（程序汪 12-02）——Python3.12+FastAPI/React18、octop-harness/gateway/memory/browser 单进程、多用户专家隔离、IM 全通道、Docker/Helm 部署与 beta 短板
+
+## Entities (2026-12-03 ingest)
+- [[GenericAgent]] — 极简自进化 Agent 框架（MIT，14.5K+ Star），核心三千行、九工具、技能固化
+
+## Concepts (2026-12-03 ingest)
+- [[Skill固化]] — Agent 首次摸索把执行路径写成 Skill 存记忆，二次直接调用不再推理
+- [[Token鉴权]] — 微服务用 Token 替代 Session 的认证体系，含七种形态与选型
+- [[JWEToken]] — 对 Payload 加密的 Token（JWE），金融级敏感数据传输
+- [[双向TLS]] — 零信任 mTLS 证书互验，七方案中安全等级最高
+- [[API网关统一鉴权]] — 网关层集中 Token 校验（GlobalFilter 响应式），微服务标配
+
+## 更新 (2026-12-03 ingest)
+- [[Octop]]（+程序汪架构/部署/短板章节，多用户专家体系/技术栈/短板）
