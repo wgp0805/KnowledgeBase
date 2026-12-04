@@ -1,3 +1,10 @@
+## [2026-12-04] ingest | 全量扫描 raw/ 处理 2 篇 01-articles（QwenPaw 常驻Agent / Stickman 视频导演Skill）
+- **变更**: 新增 Sources (2): [[摘要-qwenpaw常驻agent]]、[[摘要-stickman-video-director]]; 新增 Entities (3): [[QwenPaw]]（AgentScope团队开源常驻Agent，原名CoPaw，38.5K+Star，18渠道+文件式记忆+内置QwenPaw Local）、[[ReMe]]（Markdown记忆索引器，AST标题递归切+行号溯源）、[[StickmanVideoDirector]]（开源视频导演Skill，MIT/9650Star，18款画风两引擎）；新增 Concepts (1): [[文件式记忆]]（记忆存Markdown三层文件，人可审计机可检索）; 增量合并 (3): [[AgentScope]]（+QwenPaw出自该团队章节）、[[冰河]]（+2026-12-04 QwenPaw解读章节与来源）、[[沉默王二]]（+2026-12-04 Stickman视频导演Skill介绍章节与来源）; 更新 [[index.md]]（Sources +2 / Entities +3 / Concepts +1 / 更新 3 页）
+- **冲突**: 无。[[文件式记忆]]与既有 [[AgentMemory]]/[[ProcedureMemory]] 为互补形态（文件式落地 vs 记忆分层/过程记忆），已互链；QwenPaw 安全回退细节与 [[沙箱]] 既有"沙箱非绝对边界"论断一致，无矛盾
+- **死链预防**: Karpathy LLM Wiki/Wikilink/Obsidian/llama.cpp/Whisper/FFmpeg/@napi-rs-canvas 等无独立页概念纯文本标注或指向既有页；新建页全部指向已存在页面或本批新建页
+- **归档**: 2 个源文件移动至 raw/09-archive/，raw/01-articles/ 清空
+
+
 ## [2026-12-03] ingest | 全量扫描 raw/ 处理 5 篇 01-articles（GenericAgent / Token鉴权7方案 / Octop程序汪版 / Doris重复 / SSE重复）
 - **变更**: 新增 Sources (3): [[摘要-genericagent三千行自进化agent]]、[[摘要-微服务token鉴权7种方案]]、[[摘要-octop开源版workbuddy-程序汪]]; 新增 Entities (1): [[GenericAgent]]（MIT 14.5K+ Star 极简自进化 Agent，核心三千行/九工具/技能固化）; 新增 Concepts (5): [[Skill固化]]（执行路径固化为 Skill 二次直接调用）、[[Token鉴权]]（七种形态与选型）、[[JWEToken]]（Payload 加密，金融级）、[[双向TLS]]（零信任 mTLS）、[[API网关统一鉴权]]（GlobalFilter 响应式集中校验）; 增量合并 (1): [[Octop]]（+程序汪 12-02 技术架构/部署/短板章节：多用户专家体系、octop-harness/gateway/memory/browser 单进程、IM 全通道、Docker/Helm、beta 短板）; 更新 [[index.md]]（Sources +3 / Entities +1 / Concepts +5 / 更新 1 页）
 - **重复处理**: ①`SpringBoot+Doris Stream Load 海量数据实时更新方案！.md` 与 2026-11-14 已摄入的 [[摘要-doris-streamload海量数据实时更新]]/[[Doris]] 为同一 CSDN 文章重复剪藏，不重复建页直接归档；②`2026-12-02 - 你还在使用 WebSocket 实现实时消息推送吗？.md`（小哈学Java）与已摄入的 [[摘要-sse-websocket服务端推送选型]]（IT码徒，同掘金源 juejin.cn/post/7325730345840066612）为同一文章重复剪藏，[[SSE]] 已覆盖浏览器 API 与选型，不重复建页直接归档

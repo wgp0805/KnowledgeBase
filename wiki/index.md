@@ -4606,3 +4606,15 @@
 
 ## 更新 (2026-12-03 ingest)
 - [[Octop]]（+程序汪架构/部署/短板章节，多用户专家体系/技术栈/短板）
+
+## Sources (2026-12-04 ingest)
+- [[摘要-qwenpaw常驻agent]] — QwenPaw：阿里AgentScope团队38.5K+Star常驻Agent服务，18个IM渠道+文件式Markdown记忆+ReMe索引，附安全默认坑清单
+- [[摘要-stickman-video-director]] — Stickman视频导演Skill：MIT/9650Star/18款画风，想法一键出成片，声音驱动画面+双层质量关卡
+
+## Entities (2026-12-04 ingest)
+- [[QwenPaw]] — AgentScope团队开源的常驻Agent服务（原名CoPaw），一份服务+一份文件记忆+18渠道，部署一次常驻IM
+- [[ReMe]] — Markdown记忆索引器，AST按标题递归切+行号溯源，支撑QwenPaw文件式记忆检索
+- [[StickmanVideoDirector]] — 开源视频导演Skill（MIT/9650Star），18款画风两引擎，声音驱动画面出成片
+
+## Concepts (2026-12-04 ingest)
+- [[文件式记忆]] — 把Agent长期记忆存成人类可读Markdown文件（核心/每日/知识库三层），索引后兼顾人可审计与机可检索
