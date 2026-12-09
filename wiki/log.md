@@ -2207,3 +2207,16 @@
 - **变更**: 新增 Entities (3): [[uv]]（Astral 出品的 Rust 写 Python 包/项目管理器，pip+virtualenv+pip-tools+pipx+pyenv 五合一，命令对照表、安装方式、六条"为什么 AI 工具都选它"、知识库内 MinerU/Graphify/SpecKit/BrowserUse/Harness2/HermesAgent 六个应用实例、三个常见坑）、[[Astral]]（Python 工具链公司，uv/Ruff/ty 出品方，astral.sh 即官方安装脚本来处）、[[Ruff]]（Rust 版 Python linter/formatter，替代 flake8/isort/pylint/black，对标 Checkstyle+SpotBugs）; 修订 [[Rust]]（+核心概念 Java 对照节 / +「AI 时代的基础设施语言」七行领域对照表 / +学习建议）; 更新 [[index.md]]（Entities +3 / Rust 条目描述补全）
 - **反向双链**: [[MinerU]]、[[Graphify]]、[[SpecKit]]、[[BrowserUse]]、[[Harness2]]、[[HermesAgent]] 的 uv 命令处改为 [[uv]] 双链并在关联连接补链；[[speckit-usage-guide-with-openspec-comparison]]、[[claude-code-增强框架对比]]、[[agent-spec-framework-comparison-and-matt-skills-workflow]] 同步补链
 - **冲突**: 无。uv 页 sources 留空——内容为通用知识 + 从既有工具页归纳的片段，不虚构 raw 路径
+
+## [2026-12-09] query | Orca 选定 Codex 后能否再添加其他 Agent
+- **输出**: 即时回答未保存（依据 [[Orca]] / [[摘要-orca-ade多agent协作]] / [[摘要-orca-多模型桌面工作台]] / [[摘要-orca多agent编排桌面应用]] / [[agent-development-environment]]，并核对本机 C:\Users\w1217\AppData\Local\Programs\orca 与 %APPDATA%\Orca 的 Agent 目录、内置 agent ID 列表与 customAgentCommand 配置项）
+
+## [2026-12-09] query | 追问 Orca 新建 worktree 会话之间是否共享记忆
+- **输出**: 即时回答未保存（依据 [[Orca]] / [[Worktree]] / [[multi-agent-collaboration]] / [[多Agent共享记忆]]，结合截图确认 leatherjacket 为 Claude 代理的 worktree 会话）
+
+## [2026-12-09] ingest | 固化 Orca 多 Agent 三连问为 synthesis
+- **变更**: 新增 [[orca-worktree多agent记忆与同步]]（追加 Agent 两条路径 + 本机 hook/agent ID 核验、六层记忆共享边界表、commit→merge 两段式同步与三个坑、事实核对表）；更新 [[index.md]]（Syntheses +1）、[[Orca]]、[[Worktree]] 反向双链
+- **冲突**: 无
+
+## [2026-12-09] query | 解答 Orca worktree 内 Codex 变更如何同步回主项目路径
+- **输出**: 即时回答未保存（依据 [[Worktree]] / [[Orca]] / [[合并冲突]] / [[Git]]，给出 commit→merge 两段式同步步骤与 Orca 界面路径）

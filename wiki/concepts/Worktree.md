@@ -65,3 +65,4 @@ Worktree（工作树隔离）是给 AI Agent 开一个隔离工作区的机制�
 - [[Agent并发写冲突]] — 空间隔离 vs 时间串行两条路线
 - [[语义冲突]] — worktree 检不出的跨文件契约冲突
 - [[Pi (coding harness)]] — 对照方案（模块级文件变更队列）
+- [[orca-worktree多agent记忆与同步]] — Orca worktree 会话的共享边界与 commit→merge 同步实操

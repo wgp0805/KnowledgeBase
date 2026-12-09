@@ -102,6 +102,7 @@ brew install --cask stablyai/orca/orca   # Mac
 - [[摘要-orca-ade多agent协作]] — 早期来源
 - [[摘要-orca-多模型桌面工作台]] — 最新来源
 - [[摘要-orca多agent编排桌面应用]] — 2026-11-19 来源（编排层定位 / 自动 worktree / diff 批注 / 会话存档 / 4.6K issue 风险提示）
+- [[orca-worktree多agent记忆与同步]] — 本页场景的实操综合：追加 Agent / 记忆共享边界 / worktree 变更合并回主路径
 - [[程序员追风]] — 早期来源作者
 - [[我是程序汪]] — 最新来源作者
 - [[冰河]] — 2026-11-19 来源作者

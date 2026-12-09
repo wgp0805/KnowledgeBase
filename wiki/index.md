@@ -4618,3 +4618,6 @@
 
 ## Concepts (2026-12-04 ingest)
 - [[文件式记忆]] — 把Agent长期记忆存成人类可读Markdown文件（核心/每日/知识库三层），索引后兼顾人可审计与机可检索
+
+## Syntheses (2026-12-09 query 新增)
+- [[orca-worktree多agent记忆与同步]] — Orca 选定 Codex 后能否追加其他 Agent、worktree 会话间的记忆共享边界、以及 worktree 变更 commit→merge 合并回主项目路径的完整操作与三个坑
