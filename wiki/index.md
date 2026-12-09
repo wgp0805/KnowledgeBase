@@ -4620,4 +4620,8 @@
 - [[文件式记忆]] — 把Agent长期记忆存成人类可读Markdown文件（核心/每日/知识库三层），索引后兼顾人可审计与机可检索
 
 ## Syntheses (2026-12-09 query 新增)
-- [[orca-worktree多agent记忆与同步]] — Orca 选定 Codex 后能否追加其他 Agent、worktree 会话间的记忆共享边界、以及 worktree 变更 commit→merge 合并回主项目路径的完整操作与三个坑
+- [[orca-worktree多agent记忆与同步]] — Orca 工作区与多 Agent 实操：追加 Agent、记忆共享边界、commit→merge 同步、allBox 两行展示、顶部 Chat 与工作区绑定、同窗多 Agent 派活、移动端异地连接（Relay/Tailscale）
+
+## 更新 (2026-12-09 ingest)
+- [[Orca]] — 补充会话记录存储位置与查看方式（agent-session-domain.db / orchestration.db / chat-scratch / 底层 CLI 原始日志路径、三种查看方式、本机核验数量）
+- [[orca-worktree多agent记忆与同步]] — 新增第八节「设置 → 代理（Agents）页」：Agent 候选来源、Qoder 停用/卸载边界、GitHub Copilot 已安装原因、OpenCode 与 OpenCode 2 本机双入口核验
