@@ -45,7 +45,7 @@ AI 工具共同体几乎集体选了 Rust，原因是三者叠加：**启动快�
 | 存储 | [[RustFS]] | 无 GC 对象存储，[[MinIO]] 的国产替代 |
 | 终端与 CLI | [[WezTerm]]、[[Yazi]]、[[Kaku]] | 终端/文件管理器的性能与渲染下限由 Rust 保证 |
 | 桌面应用 | [[Tauri]]（[[marka]] 基于它） | 用系统 WebView + Rust 壳，体积比 Electron 小几十倍 |
-| AI 中间件 | [[DeepSeekRecipe]]、[[oh-my-pi]] | API 协议互转与高性能编解码 |
+| AI 中间件 | [[DeepSeekRecipe]]、oh-my-pi | API 协议互转与高性能编解码 |
 
 ### 学习建议
 

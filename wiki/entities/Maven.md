@@ -2,8 +2,8 @@
 title: "Maven"
 type: entity
 tags: [构建工具, 项目管理, Java]
-sources: [raw/09-archive/Maven依赖管理项目构建工具.md, raw/09-archive/Maven 4 要来了：15 年后，Java 构建工具迎来“彻底重构”.md, raw/09-archive/2026-11-28 - 简化 Maven 项目依赖：优雅去除未使用 Jar 包.md]
-last_updated: 2026-11-28
+sources: [raw/09-archive/Maven依赖管理项目构建工具.md, raw/09-archive/Maven 4 要来了：15 年后，Java 构建工具迎来“彻底重构”.md, raw/09-archive/2026-11-28 - 简化 Maven 项目依赖：优雅去除未使用 Jar 包.md, raw/01-articles/2026-12-06 - 还在手动搭Maven多模块？这款IDEA插件让我效率提升10倍.md]
+last_updated: 2026-12-08
 ---
 
 ## 定义
@@ -27,6 +27,9 @@ Maven 是 Apache 旗下的 Java 项目构建和依赖管理工具，通过 POM�
 
 ### 依赖分析与清理（2026-11-28，详见 [[摘要-maven依赖分析去除未使用jar]]）
 `mvn dependency:analyze` 可分析 pom 依赖使用情况，重点关注 `Used undeclared dependencies found`（用到但未声明，应补声明）与 `Unused declared dependencies found`（声明但未使用，可移除）。结果**会误报**（注解处理器、反射加载、SPI 动态装配常被误判），删除前备份 pom、删后充分测试；适用新项目初始化与功能重构时机。IDEA 快捷入口：右键 pom.xml → Maven → Analyze Dependencies。详见 [[依赖管理]]。
+
+### 多模块项目一键生成（2026-12-06，详见 [[摘要-maven多模块-idea插件]]）
+手动搭建 Maven 多模块项目（建目录、写 pom 依赖、调结构）耗时且易配错依赖。IDEA 插件 **Maven Aggregation Quickstart**（Gitee `tingyuabc/maven-aggregation-quickstart`）可**一键生成**全套多模块结构（模块目录、模块 pom、父 pom、README、.gitignore），30 秒完成。输入模块名（按业务顺序，如 `api,service,pojo,common`）即自动建立模块间依赖关系（api 依赖 service、service 依赖 pojo、全部依赖 common），无需手写 `<dependency>`；支持自定义模块名与 Java 版本、修改 Velocity 模板做团队定制。把项目初始化从小时级降到秒级，减少重复机械操作与配置错误。
 
 ## Maven 4（截至 2026-07）
 
@@ -78,3 +81,5 @@ maven.consumer.pom.flatten=true
 - [[mvnd-complete-guide]] — Maven Daemon 守护进程构建教程
 - [[依赖管理]] — 依赖声明/清理的工程实践
 - [[摘要-maven依赖分析去除未使用jar]] — 依赖分析清理来源（2026-11-28）
+- [[摘要-maven多模块-idea插件]] — 多模块一键生成插件来源（2026-12-06）
+- [[IntelliJIDEA]] — 插件宿主 IDE

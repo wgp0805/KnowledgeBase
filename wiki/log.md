@@ -1,3 +1,9 @@
+## [2026-12-08] lint | 全库健康巡检与修复（死链 13→0、孤岛 1→0）
+- **变更**: ① **新建 5 个缺失页面**：[[Idempotency]]、[[RBAC]]、[[Wikilink]]、[[uniapp]]（Concepts）/[[Comet]]（Entities），修复 13 处真实死链；② **修复大小写死链 2 处**：[[ChatCompletionsAPI]]、[[摘要-responses-api-vs-chat-completions]] 中 [[ResponsesAPI]]→[[ResponsesApi]]（匹配既有 concepts/ResponsesApi.md，修正源文件回写大写导致的漂移）；③ **修复孤儿页面 1 处**：[[摘要-追番]] 补充关联连接并与 [[AI漫剧工作流]] 双向互引；④ **index.md 注册** 5 个新建页面
+- **冲突**: 8 处待裁决知识冲突（[[AI数学证明]]/[[Embeddings]]/[[GrillMe]]/[[HandyBot]]/[[LightVela]]/[[Manus]]/[[PaiCLI]]/[[小豆]]）无新增证据，维持并列保留，待用户裁决
+- **校验**: 修复后复跑 lint 脚本，死链 13→0、孤岛 1→0，索引一致性保持 100%（3197+5 页全部注册）
+- **遗留**: [[Hooks]] 页 shell 代码示例中的双链测试语法被正则误匹配，属工具误报非真实死链，页面内容保持原样
+
 ## [2026-12-04] ingest | 全量扫描 raw/ 处理 2 篇 01-articles（QwenPaw 常驻Agent / Stickman 视频导演Skill）
 - **变更**: 新增 Sources (2): [[摘要-qwenpaw常驻agent]]、[[摘要-stickman-video-director]]; 新增 Entities (3): [[QwenPaw]]（AgentScope团队开源常驻Agent，原名CoPaw，38.5K+Star，18渠道+文件式记忆+内置QwenPaw Local）、[[ReMe]]（Markdown记忆索引器，AST标题递归切+行号溯源）、[[StickmanVideoDirector]]（开源视频导演Skill，MIT/9650Star，18款画风两引擎）；新增 Concepts (1): [[文件式记忆]]（记忆存Markdown三层文件，人可审计机可检索）; 增量合并 (3): [[AgentScope]]（+QwenPaw出自该团队章节）、[[冰河]]（+2026-12-04 QwenPaw解读章节与来源）、[[沉默王二]]（+2026-12-04 Stickman视频导演Skill介绍章节与来源）; 更新 [[index.md]]（Sources +2 / Entities +3 / Concepts +1 / 更新 3 页）
 - **冲突**: 无。[[文件式记忆]]与既有 [[AgentMemory]]/[[ProcedureMemory]] 为互补形态（文件式落地 vs 记忆分层/过程记忆），已互链；QwenPaw 安全回退细节与 [[沙箱]] 既有"沙箱非绝对边界"论断一致，无矛盾
@@ -2207,3 +2213,15 @@
 - **变更**: 新增 Entities (3): [[uv]]（Astral 出品的 Rust 写 Python 包/项目管理器，pip+virtualenv+pip-tools+pipx+pyenv 五合一，命令对照表、安装方式、六条"为什么 AI 工具都选它"、知识库内 MinerU/Graphify/SpecKit/BrowserUse/Harness2/HermesAgent 六个应用实例、三个常见坑）、[[Astral]]（Python 工具链公司，uv/Ruff/ty 出品方，astral.sh 即官方安装脚本来处）、[[Ruff]]（Rust 版 Python linter/formatter，替代 flake8/isort/pylint/black，对标 Checkstyle+SpotBugs）; 修订 [[Rust]]（+核心概念 Java 对照节 / +「AI 时代的基础设施语言」七行领域对照表 / +学习建议）; 更新 [[index.md]]（Entities +3 / Rust 条目描述补全）
 - **反向双链**: [[MinerU]]、[[Graphify]]、[[SpecKit]]、[[BrowserUse]]、[[Harness2]]、[[HermesAgent]] 的 uv 命令处改为 [[uv]] 双链并在关联连接补链；[[speckit-usage-guide-with-openspec-comparison]]、[[claude-code-增强框架对比]]、[[agent-spec-framework-comparison-and-matt-skills-workflow]] 同步补链
 - **冲突**: 无。uv 页 sources 留空——内容为通用知识 + 从既有工具页归纳的片段，不虚构 raw 路径
+
+## [2026-12-08] ingest | 摄入 8 篇（Java+Lua / Spring AI Alibaba 2.1 / 日志链路追踪 / Maven插件 / OpenHuman / DSH团队协作 / Orca群组 / OpenIDEA），2 篇重复跳编译
+- **变更**: 新增 Sources (8): [[摘要-java-lua-动态扩展与脚本升级]]、[[摘要-spring-ai-alibaba-2-1发布]]、[[摘要-springboot-日志链路追踪]]、[[摘要-maven多模块-idea插件]]、[[摘要-openhuman-多agent运行时]]、[[摘要-dsh-智能体团队协作]]、[[摘要-orca-bot群组工作台]]、[[摘要-openidea-开源ide]]; 新增 Entities (4): [[LuaJ]]、[[LuaJava]]、[[OpenHuman]]、[[OpenIDEA]]; 新增 Concepts (1): [[AgentTeams]]; 增量更新既有页 (10): [[SpringAI_Alibaba]]（+2.1 发布章节，更新停更判断）、[[Orca]]（+Bot 群组多 Agent 同群调度）、[[SpecKit]]（+接入 Agent Teams 协作增益）、[[DeepSeekHarness]]（+Agent Teams 智能体团队协作能力）、[[Maven]]（+多模块一键生成插件）、[[SLF4J]]（+MDC 链路追踪）、[[Logback]]（+TRACE_ID 链路追踪格式）、[[检查点机制]]（+检查点瘦身三策略/并行任务检查点）、[[distributed-tracing]]（+MDC+Logback 零组件串联）、[[模型路由]]（+子代理按角色分模型路由）; 更新 [[index.md]]
+- **重复处理**: 2 篇为新旧同源重复剪藏，跳编译不重建页面——① `raw/01-articles/2026-12-04 - 阿里又开源一款数据同步工具，稳定又高效，好用到爆！.md`（小哈学Java，2026-12-04）与已存在的 [[摘要-datax数据同步工具]]（2026-11-17 版）正文逐节一致，仅日期前缀不同，仅归档不重建；② `raw/01-articles/2026-12-06 - 一线大厂的Git规范.md`（苏三说技术，2026-12-06）与已存在的 [[摘要-一线大厂Git规范]]（2026-08 版）为同一篇文章，仅归档不重建
+- **冲突**: [[SpringAI_Alibaba]] 页此前「停更传闻核查」结论为"进入养护模式、半年一更"，本次 2.1 正式发布（2026-11-29）证实并未停更，已在页内新增「2.1 正式发布」章节更新选型判断，保留停更传闻历史记录备查，非静默覆盖
+- **去重**: [[摘要-spring-ai-alibaba-2-1发布]] 与库内 [[摘要-spring-ai-2-1-苏三解读]]/[[摘要-spring-ai-2-1发布]] 区分——后者讲 Spring AI 2.1（接模型层，Tool Call Confirmation/Responses API），本篇讲 Spring AI Alibaba 2.1（编排层，检查点/并行任务），为互补项目非重复；无独立页面的概念链接（MDC、RLM、GPL-3.0）转纯文本以消除死链，[[IntelliJ]] 改为 [[IntelliJIDEA]]（实际页面名）
+- **校验**: 待阶段二归档后运行 lint
+## [2026-12-09] query | 解答 T3 Code 安装目录与缓存目录迁移问题
+- **输出**: 基于本机文件系统与 app.asar 内 T3CODE_HOME 环境变量实证作答；用户确认后新建 [[T3Code]] 实体页（安装结构/迁移步骤/环境变量），更新 [[index.md]]
+
+## [2026-12-09] query | 解答 Orca 操作方法
+- **输出**: 引用 [[Orca]], [[摘要-orca多agent编排桌面应用]], [[摘要-orca-bot群组工作台]]; 即时回答未保存

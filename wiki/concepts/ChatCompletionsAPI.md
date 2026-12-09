@@ -16,4 +16,4 @@ Chat Completions API 是 OpenAI 传统单轮对话接口，与新一代 Response
 - Chat Completions 的核心体验接近"发消息，等回复"，无法承载异步工具调用和长任务状态延续
 
 ## 关联连接
-[[ResponsesAPI]], [[OpenAI]], [[沉默王二]], [[GPT-6]], [[摘要-GPT-6-Astra改变技术栈]]
+[[ResponsesApi]], [[OpenAI]], [[沉默王二]], [[GPT-6]], [[摘要-GPT-6-Astra改变技术栈]]

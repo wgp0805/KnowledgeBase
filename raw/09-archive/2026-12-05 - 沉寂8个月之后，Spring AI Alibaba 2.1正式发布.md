@@ -24,7 +24,7 @@ parse_status: "ok"
 
 **2026年11月29日**，Spring AI Alibaba 2.1.0.1 正式发布。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/HUV4yMdu0rcQHFJb5vu7BSwRlNfI68JnwNg7xQebyib680GYzsOPJuaFUicgE6uiaFaXXpAAhzicm3RHT9fBIRic3dbwiaFLp1xc2Yeo6LvwySqLc/640?wx_fmt=png&from=appmsg)
+![图片](assets/2026-12-05%20-%20%E6%B2%89%E5%AF%828%E4%B8%AA%E6%9C%88%E4%B9%8B%E5%90%8E%EF%BC%8CSpring%20AI%20Alibaba%202.1%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83/b82f861e8bea1cdac735b8fd4997d099_MD5.png)
 
 终于在3天前，2.0.3.0也正式发布了。
 
@@ -174,11 +174,11 @@ var config = CompileConfig.builder()
 
 **保存的时候：**
 
-![Mermaid 流程图：节点执行完毕](https://mmbiz.qpic.cn/sz_mmbiz_png/HUV4yMdu0re9c7Ju7YvthUk4pzrR8PuBTQfgia8gTcPYIFfOuM9ZqvodfGo3icrtkR6DMuMVqX5fEQS7f8Rgt92sQWzvc7MRZH7aQRy01npXM/640?wx_fmt=png&from=appmsg)
+![Mermaid 流程图：节点执行完毕](assets/2026-12-05%20-%20%E6%B2%89%E5%AF%828%E4%B8%AA%E6%9C%88%E4%B9%8B%E5%90%8E%EF%BC%8CSpring%20AI%20Alibaba%202.1%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83/14dc07abb92e0bfea5c7a676bbb4da3b_MD5.png)
 
 **恢复的时候，关键变化在这里：**
 
-![Mermaid 时序图：应用](https://mmbiz.qpic.cn/sz_mmbiz_png/HUV4yMdu0rcH0D8qN0veNibXnTibKpdsf6auCOGexHcw8fiakt99EQmCkKlwiaH86uFZMDiaQ9jWwupuIdVm4ofMicP0Zo4EJYFiartPpDSlxWPzsU/640?wx_fmt=png&from=appmsg)
+![Mermaid 时序图：应用](assets/2026-12-05%20-%20%E6%B2%89%E5%AF%828%E4%B8%AA%E6%9C%88%E4%B9%8B%E5%90%8E%EF%BC%8CSpring%20AI%20Alibaba%202.1%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83/05d344e3a68ab99a85cd53743c1c223d_MD5.png)
 
 **核心洞察：检查点加载和正文加载是解耦的。**
 

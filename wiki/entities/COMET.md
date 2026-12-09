@@ -1,23 +1,22 @@
 ---
-title: "COMET"
+title: "Comet"
 type: entity
-tags: [浏览器, AI产品, 智能体平台]
-sources: [raw/09-archive/2026-09-20-拆解 Perplexity：一个搜索框如何长成 200 亿美元的平台！.md]
-last_updated: 2026-09-21
+tags: [产品, AI浏览器, Perplexity, AI搜索]
+sources: [wiki/sources/摘要-perplexity-200亿美元平台拆解.md]
+last_updated: 2026-12-08
 ---
 
 ## 定义
-COMET 是 [[Perplexity]] 自研的 AI 浏览器，被视为公司从「搜索目的地」升级为「智能体平台」的关键赌注。它支持 Computer 智能体模式，可跨 Gmail、Slack、GitHub、Notion、Salesforce 执行多步任务。
+Comet 是 [[Perplexity]] 推出的 **AI 浏览器**，是其 AI 浏览器战略的核心赌注。它将 AI 答案引擎能力嵌入浏览器场景，用户无需主动搜索即可在浏览中获得 AI 生成的答案与操作建议，是 Perplexity 从"答案引擎"向"浏览器入口"延伸的关键产品。
 
 ## 关键信息
-- 战略意义：「没有 Comet，Perplexity 是别人平台上的一个功能；有了 Comet，它是一个平台」
-- 分发赌注：若足够多用户将其设为默认浏览器，Perplexity 将拥有「智能体互联网执行层」
-- 未来方向：向开发者开放 COMET 的智能体运行时，定位类似 Chrome 扩展但面向 AI 智能体
-- 风险：若分发失败，3 年内 Perplexity 可能被其他平台吸收为功能组件
+- **产品定位**：AI 浏览器，把 [[答案引擎]] 能力融入浏览体验，作为用户上网入口的战略布局。
+- **战略意义**：浏览器是高频入口，Comet 承载 Perplexity 抢占用户日常上网场景的野心，是其 200 亿美元平台估值的重要支撑。
+- **与答案引擎的关系**：Comet 以 [[Perplexity]] 的答案引擎为内核，将搜索/问答能力前置到浏览器交互中。
 
 ## 关联连接
-- [[Perplexity]] — 母公司
-- [[多模型路由]] — 底层模型策略
-- [[信任工程]] — 引用准确率是 COMET 可信度的前提
-- [[答案引擎]] — COMET 的入口层
+- [[Perplexity]] — 出品方，Comet 的母公司
+- [[答案引擎]] — Comet 的内核能力类别
+- [[AI浏览器]] — 所属产品赛道
+- [[AI搜索]] — 答案引擎的技术基础
 - [[摘要-perplexity-200亿美元平台拆解]] — 来源

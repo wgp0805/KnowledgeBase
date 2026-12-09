@@ -4618,3 +4618,38 @@
 
 ## Concepts (2026-12-04 ingest)
 - [[文件式记忆]] — 把Agent长期记忆存成人类可读Markdown文件（核心/每日/知识库三层），索引后兼顾人可审计与机可检索
+
+## Sources (2026-12-08 ingest)
+- [[摘要-java-lua-动态扩展与脚本升级]] — 小哈学Java：Java 与 Lua 双向互操作——LuaJ（Java→Lua）与 LuaJava（Lua→Java）两方案，实现动态扩展与脚本自动升级
+- [[摘要-spring-ai-alibaba-2-1发布]] — 苏三：Spring AI Alibaba 2.1 正式发布（非 Spring AI 2.1）——检查点瘦身三策略、并行任务检查点、forkState、子图状态边界、滚动升级，打破停更传闻
+- [[摘要-springboot-日志链路追踪]] — 终码一生：SpringBoot 不引入组件的日志链路追踪——MDC + Logback TRACE_ID 串联整条调用链，自定义线程池复制上下文解决子线程丢 TraceId
+- [[摘要-maven多模块-idea插件]] — 终码一生：Maven Aggregation Quickstart IDEA 插件——一键生成多模块结构，30 秒完成，自动建模块依赖，告别手动搭项目
+- [[摘要-openhuman-多agent运行时]] — 冰河：OpenHuman 开源多 Agent 运行时——单进程跑 500+ Agent，边际成本 1.73MB，静态 Prompt 4591 token，但 SWE-bench 解决率 7/10
+- [[摘要-dsh-智能体团队协作]] — DSH Agent Teams 实战——共享任务板+DAG 依赖协调多子代理，按角色分模型属子代理路由（非 Team 功能），与 spec-kit 文件交接天然互补
+- [[摘要-orca-bot群组工作台]] — 沉默王二：Orca Bot 群组——多 Bot 同群共享会话与任务面板，统筹 Bot 拆解派发，跨 Antigravity/Codex/Pi 三种 Agent 混跑
+- [[摘要-openidea-开源ide]] — 终码一生：OpenIDEA Rust 重写开源 IDE——内存 169MB（IDEA 的 1/12），保留 IDEA 习惯，15 个 CLI Agent 进窗口
+
+## Entities (2026-12-08 ingest)
+- [[LuaJ]] — Java 实现的 Lua 解释器，JNI 绑定 Lua C 库，提供 LuaValue/LuaFunction 封装，支持 Java 中调用 Lua 与动态扩展
+- [[LuaJava]] — Java 实现的 Lua 接口库（jnlua），LuaState 把 Java 对象/类压入 Lua 栈，支持 Lua 中调用 Java 方法
+- [[OpenHuman]] — 开源多 Agent 运行时（43K+ Star），单进程跑数百 Agent，边际成本 1.73MB，GPL-3.0，SWE-bench 解决率 7/10
+- [[OpenIDEA]] — Rust 重写的开源原生 IDE，内存 169MB 保留 IDEA 习惯，内置 15 个 CLI Agent 进窗口
+
+- [[T3Code]] — T3 团队 AI 编码桌面应用（Electron），支持 T3CODE_HOME 环境变量迁移 .t3 主数据目录，含安装/缓存路径结构与迁移步骤
+
+## Concepts (2026-12-08 ingest)
+- [[AgentTeams]] — 智能体团队协作模式：共享任务板+DAG 依赖协调多子代理分工，与模型路由组合实现按角色分模型流水线
+
+## 更新 (2026-12-08 ingest)
+- [[SpringAI_Alibaba]]、[[Orca]]、[[SpecKit]]、[[DeepSeekHarness]]、[[Maven]]、[[SLF4J]]、[[Logback]]、[[检查点机制]]、[[distributed-tracing]]、[[模型路由]]
+
+## 2026-12-08 lint 修复 - 新建页面
+
+### Concepts
+- [[Idempotency]] — 幂等性，分布式系统核心可靠性概念，重试/消息重投/并发场景下保证操作不重复产生副作用
+- [[RBAC]] — 基于角色的访问控制，以角色为中介授予权限，与 ABAC 互补的权限主干模型
+- [[Wikilink]] — Obsidian 风格双链语法，用双方括号包裹页面名，笔记间双向链接织成知识图谱
+- [[uniapp]] — DCloud 跨平台开发框架，一套 Vue 代码发布到 App/小程序/H5 多端
+
+### Entities
+- [[Comet]] — Perplexity 推出的 AI 浏览器，其 AI 浏览器战略的核心产品

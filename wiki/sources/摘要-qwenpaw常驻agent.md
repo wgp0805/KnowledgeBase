@@ -20,7 +20,7 @@ last_updated: 2026-12-04
 - `MEMORY.md`：核心记忆，几百字
 - `memory/2026-11-02.md`：每天笔记，旁边带同名目录放当天新增文件
 - `digest/`：整理出的知识库，分 `personal/`（偏好）、`procedure/`（技能操作流程，自然语言描述）、`wiki/`（长期知识，用 [[Wikilink]] 互串成小知识库）
-- 契合 [[Karpathy 的 LLM Wiki]] 思路：记忆是给人看也可给模型看的结构化文件
+- 契合 Karpathy 的 LLM Wiki 思路：记忆是给人看也可给模型看的结构化文件
 - [[ReMe]] 索引器：Markdown → AST，按标题递归切，表格按行切并重复表头，每片带祖先标题 + 原文件行号；改动摘要即可顺手回溯源文
 - ReMe 自报分数：LongMemEval 89.4%，BEAM 100K 66.1%，BEAM 1M 65.0%（记忆库本身分数，非端到端）
 

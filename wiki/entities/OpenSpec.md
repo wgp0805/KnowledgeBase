@@ -82,3 +82,4 @@ openspec-cn view
 - [[Skill]] — 技能扩展机制
 - [[ClaudeCode]] — AI 编程工具
 - [[java-skills-openspec-integration]] — Java Skills 与 OpenSpec 配合使用指南
+- [[openspec-context-handoff-after-apply]] — 合成（apply 后上下文耗尽与交接包）

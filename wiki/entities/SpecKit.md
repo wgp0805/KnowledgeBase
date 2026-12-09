@@ -2,8 +2,8 @@
 title: "SpecKit"
 type: entity
 tags: [AI编程, 规范驱动, GitHub官方, 七阶段]
-sources: [raw/09-archive/Superpowers、OpenSpec、Spec-Kit 傻傻分不清楚.md]
-last_updated: 2026-07-27
+sources: [raw/09-archive/Superpowers、OpenSpec、Spec-Kit 傻傻分不清楚.md, raw/01-articles/DSH 智能体团队协作实战：按角色分模型与 spec-kit 接入分析.md]
+last_updated: 2026-12-08
 ---
 
 ## 定义
@@ -49,6 +49,14 @@ uv tool install specify-cli --from
 - ❌ Python/uv 技术栈对 Java 开发者有门槛
 - ❌ 对棕地项目适配不如 OpenSpec
 
+### 接入 Agent Teams 的协作增益（2026-12-07，详见 [[摘要-dsh-智能体团队协作]]）
+spec-kit 的交接方式本就是**文件交接**（`spec.md`/`plan.md`/`tasks.md`），与 [[AgentTeams]] 的队友不共享对话历史、只能读文件和工作区天然互补——Team 的「上下文隔离」在此流程里是纯收益，因为交接面已由文件承担。
+- **`tasks.md` → 可认领任务板**：文档变成带 `blocked_by`、owner、`writeScopes` 的共享任务，谁在做、卡在哪个依赖、改哪些文件都可见；`[P]` 并行标记可直接映射成无依赖并行任务
+- **implement 阶段真正并行**：按任务分组并行实现，Lead 只做集成验收（跑测试、看 diff）；专设 reviewer 队友做实现与审查分离，避免写的人自己验收自己
+- **主会话不被污染**：plan/implement 阶段读大量代码放到队友独立上下文，主会话只保留 spec、任务板和结论，长项目不会因上下文爆满被迫提前切段
+- **开关姿势**：constitution/specify/clarify 保持单会话（一致性要求最高、token 不划算）；plan 可派队友深读出 `plan.md`；implement 是主战场（按 [P] 分组派 2–4 个实现队友 + 1 个 reviewer）
+- **两条硬规矩**：队友之间靠**文件交接**而非对话记忆；spec 变更必须**显式广播**（`send_message` 通知所有在线实现者）
+
 ## 关联连接
 
 - [[Superpowers]] — 兄弟方案，管"怎么干"
@@ -58,6 +66,8 @@ uv tool install specify-cli --from
 - [[VibeCoding]] — 共同要解决的现象
 - [[ClaudeCode]] — 主要承载平台
 - [[摘要-superpowers-openspec-speckit对比]] — 来源
+- [[摘要-dsh-智能体团队协作]] — 来源（接入 Agent Teams 的协作增益）
+- [[AgentTeams]] — 接入的协作编排模式
 - [[uv]] — 安装依赖的 Python 包管理器
 
 ### 对比视角：mattpocock/skills 的批评

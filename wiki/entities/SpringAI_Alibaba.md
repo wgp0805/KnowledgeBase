@@ -2,8 +2,8 @@
 title: "SpringAI_Alibaba"
 type: entity
 tags: [AI框架, 阿里, 多智能体, Java]
-sources: [raw/09-archive/JAVA中AI框架选型指南（2026）.md, raw/09-archive/Spring AI 2.0 和 Spring AI Alibaba，哪个更好？.md, "raw/09-archive/2026-10-03 - Spring AI Alibaba已停更了，Java还有希望吗？.md", "raw/09-archive/2026-10-23-Spring AI Alibaba -- 文生图、文生音及向量化 - NE_STOP.md"]
-last_updated: 2026-10-26
+sources: [raw/09-archive/JAVA中AI框架选型指南（2026）.md, raw/09-archive/Spring AI 2.0 和 Spring AI Alibaba，哪个更好？.md, "raw/09-archive/2026-10-03 - Spring AI Alibaba已停更了，Java还有希望吗？.md", "raw/09-archive/2026-10-23-Spring AI Alibaba -- 文生图、文生音及向量化 - NE_STOP.md", raw/01-articles/2026-12-05 - 沉寂8个月之后，Spring AI Alibaba 2.1正式发布.md]
+last_updated: 2026-12-08
 ---
 
 ## 定义
@@ -45,6 +45,20 @@ last_updated: 2026-10-26
 - **"换心脏"证据**：v1.1.2.2 最大特性是引入 AgentScope Java 集成（`spring-ai-alibaba-starter-agentscope`，用 AgentScopeAgent 封装 ReActAgent 进 Graph 编排）；官方公告称 SAA（Graph 编排）与 AgentScope（Agentic）独立发展不替代，但节奏对比悬殊——AgentScope 四天一版 vs SAA 半年一版
 - **选型结论**：进入"养护模式"，已用者不必恐慌性迁移，新项目需评估"半年一更"是否可接受；分层选型见 [[JavaAI三层台阶]]
 
+### 2.1 正式发布（2026-11-29，苏三，详见 [[摘要-spring-ai-alibaba-2-1发布]]）
+**停更传闻被打破**：2.1.0.1 于 2026-11-29 正式发布，2.0.3.0 紧随其后，距 1.1.2.2（2026-03-10）隔了 8 个半月——并非停更，而是"憋大招"。**定位区分**：Spring AI 管"怎么接模型"，Spring AI Alibaba 管"多个 Agent 怎么协同干活"，两者互补非替代。
+
+**2.0 埋下的种子**：Session Memory（替代 ChatMemory，支持按轮压缩/conversation_search 召回/JDBC 持久化）、DecisionModel（有类型的选择/判断/评分）、Message Parts（有序多模态消息载体，保住推理→工具→结果的结构）、工具审批与调用预算（单工具每轮 40 次、总计 150 次）、Modern MCP 与 Nacos 网关（按目标服务自动选协议）。
+
+**2.1 的内功——检查点瘦身三策略**（解决检查点膨胀导致恢复变慢）：
+- `externalizeCheckpointKeys("documents")`：大对象（文档/检索结果）扔外部 BlobStore，检查点只留引用、按需懒加载
+- `checkpointDeltaKeys("messages")`：多轮对话只存增量，按 MessageId 更新/删除
+- `untrackedCheckpointKeys("requestContext")`：不可序列化的运行时对象不存
+
+**并行任务检查点**：`taskCheckpoints(true)` 记录每个并行任务的成功状态，恢复时成功任务复用不重跑、只重跑失败分支——分布式系统的"至少一次执行 + 成功任务不重复"。**`forkState`** 从任意检查点分叉做 what-if；**子图状态边界**隔离子图与外层状态防覆盖。**滚动升级**兼容期继续写旧格式，全量升级后再切 `checkpoint-v1`，回退路径清晰。
+
+**外功**：百炼多模态（图像/视频/语音）、Knowledge API 知识检索与流式问答、AnalyticDB/OceanBase/OpenSearch/Tablestore/Tair 预计算向量直写直查。**选型判断更新**：仅用 ChatClient 调模型者升级紧迫性不高；用 Graph 做审批流/长对话/RAG 且受检查点膨胀困扰者，`externalizeCheckpointKeys` 与 `taskCheckpoints` 值得专门排期升级验证。
+
 ## 知识冲突（已裁决：采用新说法"编排层"，2026-10-28）
 - **裁决依据**：① SAA 自身核心特性是 Graph Runtime/工作流编排（多智能体协作、条件路由、状态持久化），与"编排层"定义一致；② 页面"定位与 Graph 引擎"章节（本页主体）即按编排层口径撰写。
 - **结论**：**Spring AI Alibaba 属编排层**（Graph 工作流、条件路由、状态持久化），接入层是 Spring AI 2.0 / LangChain4j，运行时层是 AgentScope。
@@ -66,3 +80,5 @@ last_updated: 2026-10-26
 - [[LangGraph]] — 类比框架
 - [[spring-ai-vs-langchain4j]] — 相关框架对比
 - [[摘要-spring-ai-alibaba-文生图文生音向量化]] — 来源（Starter 生态与多模态接入教程）
+- [[摘要-spring-ai-alibaba-2-1发布]] — 来源（2.1 正式发布：检查点瘦身/并行任务检查点/滚动升级）
+- [[检查点机制]] — 检查点瘦身与并行任务检查点的上位概念

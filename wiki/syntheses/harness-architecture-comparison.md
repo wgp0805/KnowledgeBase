@@ -102,4 +102,5 @@ last_updated: 2026-08-18
 - [[摘要-mimo-code发布]] — MiMo Code Harness 来源
 - [[摘要-trellis使用手册]] — Trellis 工作流来源
 - [[摘要-AgentScopeJava2.0发布]] — HarnessAgent 来源
+- [[全ai开发前后端分离项目指南]] — 合成（全 AI 开发前后端分离项目指南）
 - [[摘要-deepseek-v4-pro-发布-harness-内测]] — BetterHarness 来源

@@ -2,8 +2,8 @@
 title: "Orca"
 type: entity
 tags: [开源项目, ADE, 多Agent, 开发环境, 多模型]
-sources: [raw/09-archive/2026-09-25 - GitHub 6.7万 Star，一个多 Agent 协作、手机远程指挥的开源神器！.md, raw/09-archive/2026-11-01 - 终于有桌面版了！112k Star，Claude Codex Cursor一个窗口全搞定.md, raw/09-archive/GitHub标星120K+的开源多Agent编排处理神器，就用它了，嘎嘎强！！.md]
-last_updated: 2026-11-19
+sources: [raw/09-archive/2026-09-25 - GitHub 6.7万 Star，一个多 Agent 协作、手机远程指挥的开源神器！.md, raw/09-archive/2026-11-01 - 终于有桌面版了！112k Star，Claude Codex Cursor一个窗口全搞定.md, raw/09-archive/GitHub标星120K+的开源多Agent编排处理神器，就用它了，嘎嘎强！！.md, raw/01-articles/又一个 Agent 工作台火了：统一管理 Antigravity、Codex，DeepSeek Harness 也能接入。.md]
+last_updated: 2026-12-08
 ---
 
 ## 定义
@@ -90,6 +90,14 @@ brew install --cask stablyai/orca/orca   # Mac
 - **零碎但实用**：内嵌 Chromium（Agent 跑交互测试/抓 DOM/端到端）；每个 worktree 可挂 iOS/Android 模拟器；Claude Code 限流一键切账号不断上下文（需自备多账号）；SSH 远程跑 Agent（自动重连 + 端口转发）；应用内开 GitHub/Linear 的 PR/Issue；Orca CLI 命令（`orca worktree create`/`snapshot`/`click`/`fill`）可写进脚本
 - **诚实的风险提示**：仓库开放 issue 达 **4.6K 条**——功能迭代快但坑不少，应视为快速演进中的工具而非稳定基础设施；只偶发用 Agent 的人没必要装
 
+### Bot 群组：多 Agent 同群调度（2026-12-07，沉默王二，详见 [[摘要-orca-bot群组工作台]]）
+在既有「单 Agent 会话编排」之上，Orca 新增 **Bot 群组** 协作形态：把多个 Bot 拉进同一群组，共享会话与任务面板，由统筹 Bot 自行拆解任务、派发、回收，看板实时展示进度。
+- **群组协作**：多 Bot 共享会话与任务面板，统筹 Bot 拆解派发、各 Bot 各司其职；看板分"需要你/等待中/已关闭"三区，顶部"暂无事项需要你"即表示流程自动推进
+- **多 Agent 跨工具混跑**：实测视频创作群组里统筹/生图/写稿/生成视频/出片五个 Bot 分别跑在 Antigravity、Codex、Pi 三种不同 Agent 工具上，同群协调
+- **统一接入**：主流 Agent 用 dialect 适配器拿结构化信息（消息/工具调用/子代理进度/审批），小众/SSH/WSL 工具用 node-pty 伪终端兜底；Bot 人设存 `SOUL.md`、记忆存 `MEMORY.md`，群组聊天记录与派发记录存本地 SQLite
+- **交互增强**：GUI 与终端互切、Diff 卡片、Steer 插话、Rewind 重发、`/fork` `/btw` 支线、内置浏览器 Design Mode（点选页面元素填 HTML/CSS 发 Agent）；底部状态栏显示各 Agent 订阅剩余额度与重置倒计时
+- **定位再确认**：Orca 只做调度这一件事，复用用户现有 Agent 订阅，把多 Agent 协作放进一个工作台，无需在多个 Agent 间来回切换
+
 ## 关联连接
 - [[agent-development-environment]] — 所属品类概念
 - [[Worktree]] — 并行协作的隔离机制
@@ -102,6 +110,8 @@ brew install --cask stablyai/orca/orca   # Mac
 - [[摘要-orca-ade多agent协作]] — 早期来源
 - [[摘要-orca-多模型桌面工作台]] — 最新来源
 - [[摘要-orca多agent编排桌面应用]] — 2026-11-19 来源（编排层定位 / 自动 worktree / diff 批注 / 会话存档 / 4.6K issue 风险提示）
+- [[摘要-orca-bot群组工作台]] — 2026-12-07 来源（Bot 群组多 Agent 同群调度 / 跨工具混跑 / 统一接入）
+- [[AgentTeams]] — Bot 群组协作与任务板机制相关概念
 - [[程序员追风]] — 早期来源作者
 - [[我是程序汪]] — 最新来源作者
 - [[冰河]] — 2026-11-19 来源作者

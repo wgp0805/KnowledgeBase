@@ -23,7 +23,7 @@ tags:
 
 零干预零抽卡，就一句提示词，我觉得质量还是非常高的，稍微介入一下我感觉效果应该会更好。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu2RYiaXFWXk7LqfPxRQHeE3U8oJSCZO5DNPxxGKE6hrTCyVqic8EibbS9PibkZY6OhnZrnUItTicu8ticd8j2SR1jIeiaYxXXXWuXPPHo/640?wx_fmt=png&from=appmsg#imgIndex=0)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/8ec5253931e1a89df7cad3608639e302_MD5.png)
 
 第一次安装后的界面也非常清爽，是我喜欢的风格。左侧把 Bot 和本地项目分成上下两块，中间是会话区，支持 `@` 引用文件和 `/` 调用命令，右侧挂着工作区的文件树。
 
@@ -39,7 +39,7 @@ tags:
 
 建好这四个 bot 之后，把它们拉进同一个名为“视频创作”的群组，这样大家就可以共享一个会话和任务面板。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu1JvTp2OKvtNllaDyrpB4wPXm1jwpNMiagkcEZYCP0GUyUy1v4AtW1bePJSiaDfS6XzVcQaZibZBYRjZBQmibm7c5Q4rC8s3mCefuA/640?wx_fmt=png&from=appmsg#imgIndex=1)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/c9dfb333a793f99bb6002284dcbec053_MD5.png)
 
 左侧是各个 Bot 和本地仓库，中间是群组对话，右侧会同步展示具体事项的负责人和完成标准。
 
@@ -64,13 +64,13 @@ tags:
 
 图片生成我配置的是 Codex 的 [GPT-6.2](http://GPT-6.2) Astra。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu2wCYfQK2zr9Ag7OiblqRR0QFT1rk93ppl5UezayzLJVFo3JsdaCwNYu0Mw2h04MAG31RZxCLln5RuBHgzttATQ3fxsoR8HRjr4/640?wx_fmt=png&from=appmsg#imgIndex=2)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/0a4aae85ad96cf6c8923de71199aaaf8_MD5.png)
 
 从配置面板能看到，图标栏把本机检测到的 Claude Code、Codex、DeepSeek、Pi、Antigravity 等 Agent 全部列了出来。选好具体模型后，下方还能调整思考深度和访问权限。
 
 收到通知后，群组 bot 就开始干活了，主要负责创建好任务，并把活派出去。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu3GibNkbC2DOYeicuIsaPxxH5tU6srXwLmWS50iblmibHPnm6yQFObeZwicagdv2KKQywaKYtEDkffibgMXz5nrXWicza5sXF6DwIIeD4/640?wx_fmt=png&from=appmsg#imgIndex=3)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/7600409c7fa40de202ae75fc1976157a_MD5.png)
 
 二哥视频创作 bot 会根据实际的需求安排好进度。
 
@@ -88,29 +88,29 @@ tags:
 
 现在，多个 bot 能在一个对话窗口里协调通信了。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu2yQmrNqFY3mNgCxwCso0j9CuLT4980Tt2mSH7KfgElXickJiafSAZV5dPo91ILeszuONnDM7qYrQY1yksHMW62ZibUziapAvt4q5I/640?wx_fmt=png&from=appmsg#imgIndex=4)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/a09f8cf1a39e354f0f5f41d14af97522_MD5.png)
 
 先由口播稿 bot 完成文字稿的创作，标题都准备好了。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu0DTIibmm9GujPagECaicFUicxiajeLyLic8uANbRAr2uSN0XONk2fc3NjvExFYdkrA97T8u1rtFfT9xecpssEZsKpfRCuF51xY6Cicg/640?wx_fmt=png&from=appmsg#imgIndex=5)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/35b722683e0bc0f3bcb331d077bddcda_MD5.png)
 
 然后把图片任务交给图片生成 bot。图片生成 bot 接手后生成好像素风配图，上传到 CDN 并把链接填回稿子，又做好了带有官方 Logo 的封面图，最后把事项标记为已完成。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu34feXfCIibx0KSMLZ8FRswJpP3mtOZfXjKNTS8aMrZo1bHgKlKRtwicBArl41xiaiaoWXIfR3f5UeyuSFxiaebCH3qZC2HDJkFFB88/640?wx_fmt=png&from=appmsg#imgIndex=6)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/e2e7c41b84b62436064b1e78b4cae1ab_MD5.png)
 
 配图做好后，二哥视频创作 bot 把定稿和素材交给视频生成 bot，让它按二哥 Gemini 版视频 Skill 开始制作。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu181LNZPt1CWV6XaNlnaZRfpzadA16qftp9B2PzibLE1ppnZIHXx1YvDI59PULtHTTo6Tt3WSxdJwryYVLr6ibOwSBIJNAE30VEc/640?wx_fmt=png&from=appmsg#imgIndex=7)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/290784f4b61eb652ba8f8f3dc081a15f_MD5.png)
 
 右侧也可以实时看到各个任务的进度。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu0OzkSz14GEZqODBLnI0jt9zzXIaXVDtg4Ulr3NUzqHEBnHauVsFTo9h0xTeEQ1zXX6cCz8m1jzyWA6yQiaFia2Z4via6k653iaodw/640?wx_fmt=png&from=appmsg#imgIndex=8)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/1a0dbee464b2d1a296de9dcace1e0b8d_MD5.png)
 
 看板把任务分成了“需要你”、“等待中”、“已关闭”三个区域。只要最上面显示“暂无事项需要你”，就说明流程还在自动往下走。
 
 OK，视频制作完了，我们预览一下。这一步不用切到外面的浏览器，直接在 Orca 内置的浏览器里分屏查看就行。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu0qicbqslMQ1qMBqQg8z7ichsGIQuAAokRoIxWMKX6bLL77Q5TQDuZAzZgkia7krJp8YgmTibMrwWQf2iabLw0iagzgxqTHGUcRNVrmE/640?wx_fmt=png&from=appmsg#imgIndex=9)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/168efd1819b5af457185d4df5d799b01_MD5.png)
 
 视频的质量还挺高。
 
@@ -118,13 +118,13 @@ OK，视频制作完了，我们预览一下。这一步不用切到外面的浏
 
 打开新建 Bot 面板，点左侧 Pi 的图标，就能看到本机 Pi 里已经配好的模型。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu3rra5mJBLJCUSpbqP8TGn3CM68VY4iavOKazdwU9tdrbc1qf5LPKX98vdXLw4RkTInjPpaqMWR5iayvwicAxBmf8lQLtAav0y6Ww/640?wx_fmt=png&from=appmsg#imgIndex=10)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/3521ede9eb1300c91556d5257c0f5e43_MD5.png)
 
 出片的步骤是固定的，不需要模型反复推理，交给 Pi 加 DeepSeek 正合适。
 
 创建好之后，把它也拉进视频创作群组。已经建好的群组随时能加新成员，原来的对话也不用重新开始。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu2kje7nS22murcicQ4BLGgGdxJtDQMUliae8iakualsicQ0D2z6Z5TUfgibbte5PmCtHmHoDhdBq9xRY7eurfKLFNXGO6VkF59eHViaA/640?wx_fmt=png&from=appmsg#imgIndex=11)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/98a38b020dc06a0c8de24538d4a8733a_MD5.png)
 
 现在一共有五个成员。二哥视频创作、生成文稿和视频生成这三个 bot 跑在 Antigravity 上，图片生成 bot 跑在 Codex 上，出片 bot 跑在 Pi 上。三种不同的 Agent 工具，就这样放进了同一个群里。
 
@@ -132,7 +132,7 @@ OK，视频制作完了，我们预览一下。这一步不用切到外面的浏
 
 预览没问题后，我在群里发了一句 `@出片 出片吧`，把最后一步交给新成员来完成。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu3RcHP6gCyKfqSlqljuzHVqzynCdjgpvLvjzJllfIwqsIPTLKj3jsiaFjNry9sgRTDrjpJiasFMBiamPyyoWIR30pYEjxefEzD4Yo/640?wx_fmt=png&from=appmsg#imgIndex=12)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/409d3b77f50d66052fa8d5791ae7ee23_MD5.png)
 
 ## 02、Orca 的核心功能
 
@@ -146,7 +146,7 @@ Orca 还能监控用量、切换账号。
 
 前面提到的底部状态栏，除了显示各家订阅的剩余额度，还会显示额度重置的倒计时。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu1l6DYoNjTM5B99ULr7bEWtRRCmLWaibXMMpic4k475zgw0iaNZv8uJJ3YFAwTicLxib43np4XPJj7uYX9DiaPP0eVPD1PgmGgNibIwso/640?wx_fmt=png&from=appmsg#imgIndex=13)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/cf32f1431061b15cb6fc0190ff693ec3_MD5.png)
 
 交互上，Orca 同时提供了 GUI 和终端，两边可以互相切换。
 
@@ -154,7 +154,7 @@ Orca 还能监控用量、切换账号。
 
 如果你更习惯命令行，可以右键点击标签页，选择“继续在终端运行”，对话记录会带到新开的终端会话里；反过来，也能从终端切回对话界面，之前的上下文不会丢。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_jpg/rZm1sEcvdu2icFiaOg7LSbadLXFW3o9rGBzibicibc0rtRbepMwJI6RB1b64ebiciaibSjCfv80V0UTrTbGvOpU1cRA2o0NvyT6icumLiba9TJkIiaiazTM/640?wx_fmt=jpeg&from=appmsg#imgIndex=14)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/e0fecd270ebce25ef75abb53487e5e45_MD5.jpg)
 
 左边的 GUI 和右边的终端都显示了同一次地址校验任务的结果。
 
@@ -164,7 +164,7 @@ Orca 还能监控用量、切换账号。
 
 内置浏览器里还有一个 Design Mode。调整前端页面的样式时，点一下网页上的按钮或模块，它的 HTML、CSS 和选择器就会填进输入框，可以直接发给 Agent；开发手机 App 时，也可以把 iOS Simulator 或 Android 模拟器放在旁边，让 Agent 自己点页面、检查效果。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu1NPb6zOXdgfzib39NoMHAticVNkVQHYNYw3ibwokCAPh3wRuSlZ9GbWkCUdsibTicNfYFEgWa4Rmj7WzticjhY6F3x4ookUcwJtibIDY/640?wx_fmt=png&from=appmsg#imgIndex=15)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/b41aae9d2a95541019b94c17835a7a78_MD5.png)
 
 还可以把 Orca 装在一天 Mac Mini 或 Linux 服务器上（运行 `orca serve`），再通过组网工具连过去。这样你手头的工作机休眠后，Agent 还能在远程机器上继续工作。
 
@@ -176,7 +176,7 @@ Orca 是怎么把 30 多种不同的 Agent 放进同一套界面的？
 
 我翻了 orca 的源码和文档，下面一个个来说。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu0rnKcjtfUOIAINvMAfThb0YdhBc1D7tmzV18nyMTNv85cmicGgIKfB3dSx8pibib14uNdawknxaguicjUmia6rE4LHM3xfrmVw3CW4/640?wx_fmt=png&from=appmsg#imgIndex=16)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/90c0cb6ddbf09f87664403603ae1f48e_MD5.png)
 
 先要解决的，是各家 Agent 的交互方式。Claude Code 用的是官方的 Claude Agent SDK，DeepSeek Harness 通过 `dsh --profile acp` 命令走 ACP 协议，Antigravity 用的是 Google 的 agy 命令行，Codex 和 Pi 也各有自己的会话格式。
 
@@ -190,7 +190,7 @@ Agent 接进来之后，接下来要解决的是多个 Bot 在群组里怎么协
 
 每个 Bot 在本机都有一个独立的文件夹，人设和长期记忆分别存在 `              SOUL.md            ` 和 `              MEMORY.md            ` 里；群组里的聊天记录、状态和派发记录，则统一存在本地的 SQLite 数据库里。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu159oZZYd6XVicTAPSYF1d8RibS21Qxba4oPtr1ldcnV4aFhQStp82B8ALrV0774n5sLibeZ8LPQNW4oqM27D8YdaP9mcWYXVYb8k/640?wx_fmt=png&from=appmsg#imgIndex=17)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/1d8fb2187f29a4ac4df3eb7f29a6fa00_MD5.png)
 
 ## ending
 
@@ -198,7 +198,7 @@ Agent 接进来之后，接下来要解决的是多个 Bot 在群组里怎么协
 
 以前为了最大程度发挥出不同模型的长处，我写稿的时候会切到 Antigravity，需要作图时会切到 Codex。我这个当老板的反而成了“传话筒”。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu3UvHibwcvJliaxqR23xNyuz76xADxoaISTWWlQeAKHSbyicMicoffkMib3yvjk6npNM3wmPVrzRty1NicBxBLyxbFCpDsibl2zc4zmAA/640?wx_fmt=png&from=appmsg#imgIndex=18)
+![图片](assets/%E5%8F%88%E4%B8%80%E4%B8%AA%20Agent%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%AB%E4%BA%86%EF%BC%9A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%20Antigravity%E3%80%81Codex%EF%BC%8CDeepSeek%20Harness%20%E4%B9%9F%E8%83%BD%E6%8E%A5%E5%85%A5%E3%80%82/a9771c0fbb82c235a003ca0d759c2b13_MD5.png)
 
 Orca 最打动我的地方，是它只做调度这一件事。它只用你现有的订阅和顺手的 Agent，再把多个 Agent 的协作放进了一个工作台里。
 
