@@ -2261,3 +2261,8 @@
 - **变更**: 更新 [[orca-worktree多agent记忆与同步]]（新增第八节：设置→代理页的候选来源三层模型、Qoder 停用/卸载边界、GitHub Copilot 已安装原因、OpenCode 与 OpenCode 2 双入口核验；事实核对表 +3 条、关联连接 +[[OpenCode]]）；更新 [[Orca]]（新增「设置 → 代理（Agents）页与 Agent 候选来源」小节）；更新 [[index.md]]
 - **冲突**: 无。术语边界已明确：中文界面「代理」= Agents/智能体管理页，不是网络代理；灰色 Qoder = 停用而非卸载；本机 OpenCode 与 OpenCode 2 是同一个 CLI 的两个入口，不是两个独立程序
 - **校验**: 本机核验 `profile-state.db` 设置（`defaultTuiAgent=claude`、`disabledTuiAgents=["qoder-cn"]`）、`Get-Command opencode/opencode2 -All`、两个 `.cmd` 的二进制目标与 `--version`（均为 `opencode v2.5.0`）；未直接修改运行中的数据库
+
+## [2026-12-09] ingest | 批量摄入三篇 AI 游戏与视频工作流文章
+- **变更**: 新增摘要 [[摘要-novel-to-game小说改游戏skill]]、[[摘要-程序汪螺丝螺母小游戏项目]]、[[摘要-花生ai-pro百大工作流]]；新增实体 [[NovelToGame]]、[[花生AI]]；新增概念 [[盲玩验收]]、[[云端Skill]]、[[本地优先服务端校验]]、[[关卡配置数据驱动]]、[[渠道归因]]；增量更新 [[程序汪]]、[[CocosCreator]]、[[沉默王二]]、[[游戏生成]]；更新 [[index.md]]
+- **冲突**: 无
+- **修复**: ingest 脚本误将 wiki 页面写成 CRCRLF，已统一用二进制写回修复全部受影响页面

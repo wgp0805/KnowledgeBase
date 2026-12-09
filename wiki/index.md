@@ -4657,6 +4657,23 @@
 ## Syntheses (2026-12-09 query 新增)
 - [[orca-worktree多agent记忆与同步]] — Orca 工作区与多 Agent 实操：追加 Agent、记忆共享边界、commit→merge 同步、allBox 两行展示、顶部 Chat 与工作区绑定、同窗多 Agent 派活、移动端异地连接（Relay/Tailscale）
 
+## Sources (2026-12-09 ingest)
+- [[摘要-novel-to-game小说改游戏skill]] — 程序汪：NovelToGame 开源 Skill 五阶段把小说改编成可通关游戏，含拆书/比选/定稿/构建/盲玩验收与两个示例
+- [[摘要-程序汪螺丝螺母小游戏项目]] — 程序汪：1 人 7 天 5000 元的 Nuts & Bolts 解谜私活，Cocos + Node + PG/Redis，配置驱动/本地判定服务端校验/双榜/渠道归因
+- [[摘要-花生ai-pro百大工作流]] — 沉默王二：花生 AI Pro 把百大 UP 工作流做成云端 Skill，Web Search 核实后三幕并发规划、规划书可微调、16 风格 125 个 MG 组件
+
+## Concepts (2026-12-09 ingest)
+- [[盲玩验收]] — 不看源码与策划的独立会话试玩验收法，NovelToGame 最后一环，产出 playtest 报告与 verification.json
+- [[云端Skill]] — 托管在云端、浏览器直接调用的 Skill 形态，与本地拉代码装依赖的 Skill 对照，可微调工作流而非固定模板
+- [[本地优先服务端校验]] — 对局判定放客户端保证弱网可玩，过关/道具/排行由服务端二次校验防改分，区别于数据完全本地的「本地优先」
+- [[关卡配置数据驱动]] — 关卡孔位/颜色/步数/星级全部 JSON 配置，策划填表出新关无需发版，配套通用规则引擎与运营后台热更新
+- [[渠道归因]] — 用 channel/source/campaign/creator 四字段把用户归到渠道与达人，按 CPA/次留/ROI 核算预算的四条推广线与看板
+
+## Entities (2026-12-09 ingest)
+- [[NovelToGame]] — 开源技能包 zenstory-ai/novel-to-game，装进 Claude Code/Codex 按五阶段把小说改编成可通关游戏
+- [[花生AI]] — B 站官方视频创作平台，Pro 版把百大 UP 工作流做成云端 Skill，输入选题或口播即可直出视频
+
+
 ## 更新 (2026-12-09 ingest)
 - [[Orca]] — 补充会话记录存储位置与查看方式（agent-session-domain.db / orchestration.db / chat-scratch / 底层 CLI 原始日志路径、三种查看方式、本机核验数量）
 - [[orca-worktree多agent记忆与同步]] — 新增第八节「设置 → 代理（Agents）页」：Agent 候选来源、Qoder 停用/卸载边界、GitHub Copilot 已安装原因、OpenCode 与 OpenCode 2 本机双入口核验
