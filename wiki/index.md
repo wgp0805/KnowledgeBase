@@ -4653,3 +4653,6 @@
 
 ### Entities
 - [[Comet]] — Perplexity 推出的 AI 浏览器，其 AI 浏览器战略的核心产品
+
+## Syntheses (2026-12-09 query 新增)
+- [[orca-worktree多agent记忆与同步]] — Orca 选定 Codex 后能否追加其他 Agent、worktree 会话间的记忆共享边界、以及 worktree 变更 commit→merge 合并回主项目路径的完整操作与三个坑
