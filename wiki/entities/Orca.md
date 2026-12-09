@@ -2,8 +2,9 @@
 title: "Orca"
 type: entity
 tags: [开源项目, ADE, 多Agent, 开发环境, 多模型]
+sources: [raw/09-archive/2026-09-25 - GitHub 6.7万 Star，一个多 Agent 协作、手机远程指挥的开源神器！.md, raw/09-archive/2026-11-01 - 终于有桌面版了！112k Star，Claude Codex Cursor一个窗口全搞定.md, raw/09-archive/GitHub标星120K+的开源多Agent编排处理神器，就用它了，嘎嘎强！！.md]
 sources: [raw/09-archive/2026-09-25 - GitHub 6.7万 Star，一个多 Agent 协作、手机远程指挥的开源神器！.md, raw/09-archive/2026-11-01 - 终于有桌面版了！112k Star，Claude Codex Cursor一个窗口全搞定.md, raw/09-archive/GitHub标星120K+的开源多Agent编排处理神器，就用它了，嘎嘎强！！.md, raw/01-articles/又一个 Agent 工作台火了：统一管理 Antigravity、Codex，DeepSeek Harness 也能接入。.md]
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 ---
 
 ## 定义
@@ -15,6 +16,14 @@ Orca 是 Stably AI（YC 孵化）开源的 ADE（Agent Development Environment�
 ### 不含模型，复用已有 Agent
 
 无需注册 Orca 账号，直接复用本地已登录的命令行 Agent；官方具名近 30 种（Claude Code、Codex、OpenCode、Grok、Cursor CLI、GitHub Copilot CLI、Kimi、Qwen Code、MiMo Code 等）——只要能在终端跑，就能放进 Orca。
+
+### 设置 → 代理（Agents）页与 Agent 候选来源（2026-12-09 本机核验）
+
+中文界面的「代理」不是网络代理，而是 Agents/智能体管理页。候选列表由三层决定：Orca 内置 Agent 目录（固定 ID / 显示名 / 检测命令 / 启动命令）、当前执行主机（本机 / SSH / WSL）对 CLI 命令的检测结果，以及本地设置 `defaultTuiAgent`、`disabledTuiAgents`、`agentCmdOverrides`。停用的 Agent 仍显示但变灰，不会作为默认 Agent 启动；想让它从“已安装”消失必须卸载 CLI 或调整 PATH，而不是关开关。
+
+本机 `profile-state.db` 核验：`defaultTuiAgent=claude`、`disabledTuiAgents=["qoder-cn"]`，所以 `Qoder CLI China` 是**已停用未卸载**，国际版 `Qoder CLI` 仍启用；默认 Agent 是 Claude。若要移除 Qoder，先把默认 Agent 改成 Codex/Claude，再在设置页关掉 `Qoder CLI` 与 `Qoder CLI China` 开关；彻底删除才处理 `C:\Users\w1217\.qoder` 与 `C:\Users\w1217\.qoder-cn`，不要在 Orca 运行时直接改数据库。
+
+`OpenCode` 与 `OpenCode 2` 是两个 Agent 条目：前者检测 `opencode`，后者检测 `opencode2` 并以 `opencode2 --standalone` 启动。本机两个命令都指向 `D:\java\npm-global\node_modules\@opencode\cli\bin\opencode.exe`，`--version` 均为 `opencode v2.5.0`，因此实际是一个 CLI 的两个入口，不是两个独立程序。详见 [[orca-worktree多agent记忆与同步]] 第八节。
 
 ### 多模型一键切换
 
@@ -98,6 +107,31 @@ brew install --cask stablyai/orca/orca   # Mac
 - **交互增强**：GUI 与终端互切、Diff 卡片、Steer 插话、Rewind 重发、`/fork` `/btw` 支线、内置浏览器 Design Mode（点选页面元素填 HTML/CSS 发 Agent）；底部状态栏显示各 Agent 订阅剩余额度与重置倒计时
 - **定位再确认**：Orca 只做调度这一件事，复用用户现有 Agent 订阅，把多 Agent 协作放进一个工作台，无需在多个 Agent 间来回切换
 
+### 会话记录存储位置与查看方式（2026-12-09 本机核验）
+
+Orca 的会话记录**主要存在本地**，不在云端（当前本机环境变量 `ORCA_USER_DATA_PATH` 指向本地用户数据目录）。应用本身是"会话编排层"，底层仍复用 Claude Code / Codex CLI 的原始日志，再把会话、消息与 diff 统一呈现出来。
+
+| 层面 | 路径 / 表 | 内容与作用 |
+|---|---|---|
+| 用户数据目录 | `C:\Users\w1217\AppData\Roaming\orca`（`ORCA_USER_DATA_PATH`） | Orca 会话与临时数据主目录 |
+| 会话与消息库 | `agent-session-domain.db` | `agent_session_records`（会话元数据：sessionId、工作区路径、provider 等）+ `journal_items`（消息正文：`message` user/assistant/reasoning、`tool-call`、`turn`、`diff`、`status`；正文在 `payload_json` 的 `body.blocks[].text`） |
+| 多 Bot 调度库 | `orchestration.db` | 多 bot / 远程调度相关的消息与任务记录 |
+| 临时草稿 | `chat-scratch\<会话目录>\` | 当前会话的临时草稿，本次核验时 4 个目录均为空 |
+| 恢复元数据 | `agent-session-recovery.json` / `agent-session-recovery-automatic.json` | 会话恢复配置条目，本次核验时为空 |
+| hook 配置 | `C:\Users\w1217\.orca\agent-hooks\` | 各 Agent 的 hook 脚本（见上节"自定义 Agent 命令"） |
+| Codex 原始日志 | `C:\Users\w1217\.codex\sessions\` | provider = codex 的会话原始 JSONL（Orca 读取这些日志再呈现） |
+| Claude 原始日志 | `C:\Users\w1217\.claude\projects\` | provider = claude 的会话原始日志 |
+
+本次核验：`agent_session_records` 共 **15 条会话**，`journal_items` 共 **389 条条目**（涉及 4 个会话），其中 `message/assistant` 93 条、`message/user` 18 条、`message/reasoning` 100 条。
+
+**三种查看方式**
+
+1. **应用内（最常用）**：打开 Orca 左侧会话列表，历史对话按**工作区**分组，点进去即可查看；侧边栏的会话行绑定具体工作区（目录 + 分支 + 会话上下文），可复用已有 worktree。
+2. **SQLite 客户端**：用 DB Browser for SQLite 等打开 `agent-session-domain.db`，查询 `journal_items`；注意同目录的 `-wal` 文件，读取时会自动合并最新内容。
+3. **命令行只读查询**：Python `sqlite3` 以 `file:...?mode=ro` 打开数据库，直接从 `payload_json` 的 `body.blocks[].text` 提取正文（可按 session_id 过滤），适合导出为 Markdown / 文本。
+
+> 关键区分：Orca 自己的 `agent-session-domain.db` 存**统一呈现层**的会话/消息；Codex / Claude 各自的 `~/.codex/sessions/` 与 `~/.claude/projects/` 才是**底层 CLI 原始日志**。要找"之前那段对话"，优先在 Orca 应用内按工作区找；要程序化导出，再查数据库。
+
 ## 关联连接
 - [[agent-development-environment]] — 所属品类概念
 - [[Worktree]] — 并行协作的隔离机制
@@ -112,7 +146,8 @@ brew install --cask stablyai/orca/orca   # Mac
 - [[摘要-orca多agent编排桌面应用]] — 2026-11-19 来源（编排层定位 / 自动 worktree / diff 批注 / 会话存档 / 4.6K issue 风险提示）
 - [[摘要-orca-bot群组工作台]] — 2026-12-07 来源（Bot 群组多 Agent 同群调度 / 跨工具混跑 / 统一接入）
 - [[AgentTeams]] — Bot 群组协作与任务板机制相关概念
-- [[orca-worktree多agent记忆与同步]] — 本页场景的实操综合：追加 Agent / 记忆共享边界 / worktree 变更合并回主路径
+- [[orca-worktree多agent记忆与同步]] — 本页场景的实操综合：追加 Agent / 记忆共享边界 / worktree 变更合并 / Chat 与工作区绑定 / 同窗多 Agent 派活 / 移动端异地连接 / 代理页与 Agent 候选机制
+- [[多Agent共享记忆]] — 对照：Orca 的会话存档是"各自存档、可搜索找回"，不会自动灌进另一个 Agent 的上下文
 - [[程序员追风]] — 早期来源作者
 - [[我是程序汪]] — 最新来源作者
 - [[冰河]] — 2026-11-19 来源作者

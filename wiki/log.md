@@ -2238,3 +2238,26 @@
 
 ## [2026-12-09] query | 解答 Orca worktree 内 Codex 变更如何同步回主项目路径
 - **输出**: 即时回答未保存（依据 [[Worktree]] / [[Orca]] / [[合并冲突]] / [[Git]]，给出 commit→merge 两段式同步步骤与 Orca 界面路径）
+
+## [2026-12-09] ingest | 固化 Orca allBox 典型三问为 synthesis
+- **变更**: 新增 [[orca-worktree多agent记忆与同步]]（新增 4 节：查询 / 记忆共享边界 / commit→merge 同步 / allBox 典型案例 + 四层事实核对表，冲突三条，12 条验证表）；更新 [[index.md]]（Syntheses +1）、[[Orca]]、[[Worktree]]、[[AGENTS.md]] 反向双链；补充本机 allBox 实证（两行展示、一主一 worktree、origin/master 做切点、.orca-preparing 临时态、主分支 = 原目录、新 worktree = 切出、子目录才是仓库）
+- **冲突**: 无
+
+## [2026-12-09] query | 更正 Orca Claude Chat 标签页与工作区绑定关系
+- **输出**: 即时回答未保存（依据截图确认顶部 Claude Chat 底部可绑定「知识库-codex工作区 · 工作树 wgp0805/知识库」；更正前述「Chat 不绑定项目/分支」的过度简化：工作区约等于目录+分支+会话上下文，Chat 可复用已有工作树，不新建分支）
+## [2026-12-09] query | 解答同一对话窗口能否给不同 Agent 派活
+- **输出**: 即时回答未保存（依据 [[Orca]] / [[orca-worktree多agent记忆与同步]] / [[摘要-orca-bot群组工作台]]，结合截图与本机 app.asar 中 @all/@idle/@worktree 与 agent identity 寻址，区分普通 Chat 标签、同一工作区多 Agent 会话、Bot 群组三种形态）
+
+## [2026-12-09] ingest | 将 Orca 对话记录存储位置与查看方式固化进实体页
+- **变更**: 更新 [[Orca]]（新增"会话记录存储位置与查看方式"小节：`agent-session-domain.db`/`orchestration.db`/`chat-scratch`/底层 Codex、Claude CLI 日志路径、三种查看方式、本机 15 会话/389 条 journal_items 核验数据）；更新 [[index.md]]（更新条目 +1）；补充 [[多Agent共享记忆]] 反向双链
+- **冲突**: 无
+
+## [2026-12-09] ingest | 扩展 Orca synthesis：Chat 工作区绑定 / 同窗派活 / 移动端异地连接
+- **变更**: 更新 [[orca-worktree多agent记忆与同步]]（新增第五节「顶部 Chat 标签 vs 左侧项目工作区」、第六节「同窗给不同 Agent 派活」、第七节「移动端不在同一 WiFi 能否连接」；事实核对表 +3 条）；更新 [[index.md]]、[[Orca]] 条目描述
+- **冲突**: 无。更正前次「Chat 不绑定项目/分支」的过度简化——Chat 可绑定已有工作区/工作树，但不新建分支
+- **校验**: 本机核验 relay 配置 `https://relay.onorca.dev`（asia-east2，约 174ms）与 `orca-e2ee-keypair.json`；程序内提示 `Use LAN (Tailscale or same Wi‑Fi) or retry Relay`
+
+## [2026-12-09] ingest | 固化 Orca 代理（Agents）设置页与 Qoder / OpenCode 问答
+- **变更**: 更新 [[orca-worktree多agent记忆与同步]]（新增第八节：设置→代理页的候选来源三层模型、Qoder 停用/卸载边界、GitHub Copilot 已安装原因、OpenCode 与 OpenCode 2 双入口核验；事实核对表 +3 条、关联连接 +[[OpenCode]]）；更新 [[Orca]]（新增「设置 → 代理（Agents）页与 Agent 候选来源」小节）；更新 [[index.md]]
+- **冲突**: 无。术语边界已明确：中文界面「代理」= Agents/智能体管理页，不是网络代理；灰色 Qoder = 停用而非卸载；本机 OpenCode 与 OpenCode 2 是同一个 CLI 的两个入口，不是两个独立程序
+- **校验**: 本机核验 `profile-state.db` 设置（`defaultTuiAgent=claude`、`disabledTuiAgents=["qoder-cn"]`）、`Get-Command opencode/opencode2 -All`、两个 `.cmd` 的二进制目标与 `--version`（均为 `opencode v2.5.0`）；未直接修改运行中的数据库
