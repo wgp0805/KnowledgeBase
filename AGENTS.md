@@ -77,3 +77,36 @@ tags: [知识标签]
 sources:[关联的raw文件相对路径]
 last_updated: YYYY-MM-DD
 ---
+
+# Git 提交与推送约定 (Git Workflow)
+
+本仓库是**单主线知识库**，远端只有 `main` 一个分支。用户不希望在每次推送时思考分支问题，因此按下述约定执行。
+
+## 触发词
+
+当用户说「提交并推送」「推送到远端」「push」「同步到远端」「全部推上去」时，即触发本约定，**不需要再询问分支策略**。
+
+## 默认策略：一律并入 main 再推
+
+1. 在当前 worktree 执行 `git add -A` + `git commit`，提交信息用简体中文概括本次变更。
+2. 用 `git worktree list` 定位 `main` 所在的 worktree（通常为 `D:/java/KnowledgeBase`）。
+3. 进入该 worktree，执行 `git merge <当前分支名>`。
+4. 若出现冲突，按下方「冲突处理」解决。
+5. 执行 `git push origin main`。
+6. 汇报：合并的 commit、推送结果、是否触发冲突。
+
+## 冲突处理
+
+- `wiki/log.md`、`wiki/index.md` 属于**追加型**文件：保留双方全部条目，按日期先后排列，禁止用一方覆盖另一方。
+- 其他文件按语义合并，两侧改动都要保留；拿不准时停下询问，不要猜测。
+- 合并搞砸用 `git merge --abort` 撤销，回到合并前状态。
+
+## 例外
+
+- 仅当用户明确说「只推当前分支」「别动 main」时，才改为 `git push -u origin <当前分支>`。
+- 用户说「并入主线」「合到 main」等同于默认策略。
+
+## 禁止
+
+- 禁止 `git push --force`、`git reset --hard`、`git clean` 等破坏性操作。
+- 禁止在未征得同意时删除分支或 worktree。
