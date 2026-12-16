@@ -3,7 +3,7 @@ title: "PostgreSQL"
 type: entity
 tags: [数据库, 开源, 关系型数据库]
 sources: [raw/09-archive/PostgreSQL这么多优势，为什么还要使用MySQL？？.md, raw/09-archive/2026-08-20-LangGraph+PostgreSQL 会话记忆持久化存储 - lyshark.md, raw/09-archive/2026-08-20-装闭 RenoPit 源码解析（14）：Demo模式、健康检查与Docker部署 - fthux.md, raw/09-archive/为什么越来越多人放弃 MySQL 转而用 PostgreSQL？.md]
-last_updated: 2026-11-17
+last_updated: 2026-12-16
 ---
 
 ## 定义
@@ -69,5 +69,7 @@ PostgreSQL 是一个功能强大的开源对象-关系型数据库系统，以�
 - [[WAL]] — 预写日志机制
 - [[JSONB]] — 二进制 JSON 类型
 - [[Sequence]] — 数据库序列对象
+- [[postgresql-primary-key-autoincrement]] — 主键自增实践：SERIAL/BIGSERIAL、GENERATED AS IDENTITY、存量表改造与 setval 对齐
+- [[PG数据类型]] — 类型系统详解：数值/字符/时间/JSONB/数组/范围/网络/枚举，含选型速查与 12 条高频坑
 - [[摘要-程序汪-ai漫剧平台项目]] — JSONB 存储
 - [[AI漫剧创作平台]] — JSONB 混合存储

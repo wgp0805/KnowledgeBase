@@ -27,11 +27,11 @@ tags:
 
 然后这是操控 Blender 复刻的阿房宫的 Case。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_gif/rZm1sEcvdu0mcYlqDr5NhMUDibvyfz347xw5Tr3gEGTaHJpLBtZDubRrB4dtv8w3Sakax8O4M7QiaAEguadc8SHzviawweDA19nz2ZUGL3TOIM/640?wx_fmt=gif&from=appmsg#imgIndex=0)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/a475401eb9df0ada7b92a5b1865a4ab9_MD5.gif)
 
 这是我复刻一位博主的空中花园。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_gif/rZm1sEcvdu1bCJRepYGV45w1Fs5X3exjGNib3ZlSOUZsAeibOHiaMJLxtNxoVMUpyBxTfsp10LxHiclSvSUlppbFIlgbteoDOzX5mXvHup3XxBo/640?wx_fmt=gif&from=appmsg#imgIndex=1)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/500b9b0447de48029755d9f184fe9faa_MD5.gif)
 
 省流来说：
 
@@ -46,13 +46,13 @@ tags:
 
 Computer Use 是这次更新的重点，先把 DeepSeek Harness 桌面版它升级到最新版。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu3icAEiaO8v2e5Y0Eo5RINuI2Sak9vmt49kpfemLhzDst6w855Y6knQsYaRBL4gOJH5Rn3x9xTGVkCUoOOtRia4m5iaZnPLxflrsYQ/640?wx_fmt=png&from=appmsg#imgIndex=2)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/b5fb9f71b1881222f73827faf5000e92_MD5.png)
 
 再点开左侧的【插件】，在内置插件里找到【自动电脑操作】，它默认是关着的，记得打开。
 
 然后你就可以让 DeepSeek Harness 控制你想控制的软件，比如说 Codex。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu2WB8yErNYia2Bc3EcF9Azxx8ibbboMCvClsJKHEVu8DVp7JWSvdITicgnN8RgybNMlPjoYuPHSTrO57mgFibTfrfcibH8icRdngz3Ko/640?wx_fmt=png&from=appmsg#imgIndex=3)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/21c99d45f1c69caade51030035be3522_MD5.png)
 
 输入提示词：
 
@@ -70,25 +70,25 @@ Computer Use 是这次更新的重点，先把 DeepSeek Harness 桌面版它升�
 
 接下来仔细看 Codex 收到的提示词。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu1j8IQoCPmahOk3cF0FMYkvnGjzIgyEwjkJHtycEcoT1z22fibpLeZa5kWibzzrPvHx0tdgFf9GnZxrlbOQ86qpM8s1fkZic3lEfU/640?wx_fmt=png&from=appmsg#imgIndex=4)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/670596efe38dfee5e4628626faecc017_MD5.png)
 
 然后就能看到 Codex 开始工作了。
 
 我输入给 DeepSeek Harness 的提示词很简单，DeepSeek Harness 在发给 Codex 的时候，稍微做了加工，连鹈鹕骑车去哪儿都安排好了🤣。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu36phLlL2h085ziblfDc7uKFwnQTT1fGRgSNzOJW5L7MCHzbgmttghwwlVickGmYaVrrb1Ah2hCbnDd8jgGkmLCozhB8l2y4saH0/640?wx_fmt=png&from=appmsg#imgIndex=5)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/5c7394c2ccf626ef8f31f2312f1a92ee_MD5.png)
 
 时间是黄昏，地点在海边。鹈鹕踩踏板，车轮就跟着转，围巾和羽毛也会飘起来。玩家要跳起来收集鱼和珍珠，躲开螃蟹、海鸥和礁石。
 
 最后 DeepSeek Harness 还交代 Codex，做完以后自己打开浏览器测一遍，有问题自己修。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu2kXx6N4Kb4Bk7qH1NJTQk0ya6LHGrZ7nNsz8esWu7DTQ5pE1L1EpoAwtL0QgLJ0K1orZoYOKuGDzdY7icHrV8FhJmW12krLuSg/640?wx_fmt=png&from=appmsg#imgIndex=6)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/2e4d16f2d03bf28619719d73d4584a7e_MD5.png)
 
 只能说 [GPT-6.3](http://GPT-6.3) Astra 这次升级的太牛逼了，以至于差距又被拉大了。
 
 以至于这么一个小游戏，我都有点往上瘾了，很解压。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_gif/rZm1sEcvdu0vzxW7f6qK1EeXykw0rcpYIfylbdm34qtPdbSuM7gcp8rfSXV159DlAeib3TgDCdHtnlvSbEft1hibeKibhzs0NYX6fezAEia1tPs/640?wx_fmt=gif&from=appmsg#imgIndex=7)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/bdcc3dfab85c05cb85332effa6b1bb25_MD5.gif)
 
 整体用下来还是非常丝滑的，不过有时候它会和我抢鼠标。
 
@@ -98,7 +98,7 @@ Computer Use 是这次更新的重点，先把 DeepSeek Harness 桌面版它升�
 
 这次让 DeepSeek Harness 控制 Chrome，把 DeepSeek 官方的招聘信息录入到求职派中。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_gif/rZm1sEcvdu2N5HEx7vkeO29AYvOPwcMmYUFicQYFF7zn5pUYULalQFPnsLIMfKmUPneIsnmFlVbXiaquribw3KP9sPqzo2X5mL7ISAMXpzUzlE/640?wx_fmt=gif&from=appmsg#imgIndex=8)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/5ade04c75f1a284a8d53ffd51dd8e61b_MD5.gif)
 
 求职派是我做的一个求职项目，目前已经上线，代码等我第一轮测试完成后就开源到 GitHub。
 
@@ -107,29 +107,29 @@ Computer Use 是这次更新的重点，先把 DeepSeek Harness 桌面版它升�
 ```
 控制我的 Chrome 浏览器，把 DeepSeek 官方的一些招聘信息收录到求职派中，需要你打开求职派的 admin 端，如果你不知道网址，用户名和密码的话，你可以去问问 Codex，项目是他部署上线的。
 ```
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu1WVvdOVACygqIZqNJFgtUkcQduE9ggDXj4ILDicYM86BdSR006GMkIt9utaz3iaBaLuuXzpy4SickiccmrTeUsTlcibNGKj1DjkkCI/640?wx_fmt=png&from=appmsg#imgIndex=9)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/04f0d69eb9de797f3115acfbebd46faa_MD5.png)
 
 能看到，DeepSeek Harness 先把这件事拆成了几步。它要先找 Codex 要后台的网址和登录账号，再连上我已经打开的求职派后台。接着去收集 DeepSeek 官方的招聘信息，录入到后台。全部录完以后，保存好录入的证据，最后清理掉这次的浏览器会话。
 
 能看到，DeepSeek Harness 已经控制住了 Chrome。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu0PVqQY7CIOia7Y7ibNAmANdwf9b0uK3icJ9SqEVoRykEVboicyDRhAvcTxJjqwibCfYJZJG2UOHE3p5269HeYZyKE28yuLwx3kItwk/640?wx_fmt=png&from=appmsg#imgIndex=10)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/f856117e813ffed2099fed6da4b0d435_MD5.png)
 
 但我发现一个问题，它连上 Chrome 之后，很快就会把窗口关掉，然后再重新请求控制 Chrome。这一块做得还不够好。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu1ibv11N0qQBCHdPDEQz83zjtHcoFevDgvvO1G54HxwwibgrytcMibm7ibcnqkc9SOaFaz2Ouq1zHk1Gib5nibGiaExrZ5eLM71jtw7P0/640?wx_fmt=png&from=appmsg#imgIndex=11)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/543ba89a14ff826e1055a7501609e0a7_MD5.png)
 
 用提示词干预一下。
 
 > 你不用一直打开又退出，又链接 Chrome，所有的任务完成后你再关闭
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu2ssics3XBlRcTwQlMazeXic5TAzn72XqYpFh9VxbfmEzSoZJzJpVaeSHPMBXXoxD5ibo796yUhMJWVGnBNPGEt1FLNVcgiaHWPRd8/640?wx_fmt=png&from=appmsg#imgIndex=12)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/e613ea2c3e08e51333398e5cf9d34084_MD5.png)
 
 能看到，岗位已经录入到职位库了。
 
 在用户端也可以看得到，这个网站也是免费的，里面有做支付，但仅仅是为了跑通整个流程而已，需要的小伙伴可以找我要邀请码。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu3KF3leWicCnqkhUKtZ7FjfIdJI3EuBdL1Ex95LYicQst5P5ICKmHI3icSocqwM8T7IIySlTgYiacHhib6C9BdMUht0Sbz1NbIpkHss/640?wx_fmt=png&from=appmsg#imgIndex=13)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/6fbf28d246282cc13882f548e9a30602_MD5.png)
 
 这次一共收录了 4 个岗位。发布后岗位信息又校正过一次，今天早上我逐条对了一遍，求职派详情页里的【官网投递】都能跳到原来的招聘页面。
 
@@ -141,13 +141,13 @@ Computer Use 是这次更新的重点，先把 DeepSeek Harness 桌面版它升�
 
 > 你想象一下阿旁宫的样子，找一些史料，然后用 Blender 建模，并还原一下。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu2xZZN32PXCRzsslOWajdyrtiaicH4vrJVTZhnfia2fxE5vMxbf6JDXwk8gib2pbI1Hjg8BVscWJOYYrGz5ibnOMPiarzaW1Ribz7HV08/640?wx_fmt=png&from=appmsg#imgIndex=14)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/7795193c47fed168fb5adc998bd2e2ff_MD5.png)
 
 “五步一楼，十步一阁，廊腰缦回，檐牙高啄。”
 
 DeepSeek Harness 查完资料，在同一个 Blender 工程里给我做了两个场景。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_jpg/rZm1sEcvdu1Pv8iaoGxeickBEoTJMA31dTjsOILeiazNT4aFGibjry6mGtic17tNRxckZFyoHvm4SHbk7liaDv43suBkM6sGDqiaHCNc4PsYiccIvBM/640?wx_fmt=jpeg&from=appmsg#imgIndex=15)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/c841c5aabbbcfaa4fb4fb5a42326c56e_MD5.jpg)
 
 左边是盖好以后的阿房宫，也就是 DeepSeek 根据史料做出来的样子。
 
@@ -155,17 +155,17 @@ DeepSeek Harness 查完资料，在同一个 Blender 工程里给我做了两个
 
 我翻了一下工程文件，柱子、屋顶、台阶，都是 DeepSeek Harness 先写好 Python 脚本，再调用 Blender 生成的。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu30uk4lSiaxwGXaIW72w35Nfnalibic4O23mg8iariatsVOvBcTmCL8OztjaC96kwUhuo10tMoicZJPRt5JGDPBGRb8cwFnHdq3nxvdY/640?wx_fmt=png&from=appmsg#imgIndex=16)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/59eb2d62191d34ab91afd8a87a7b3bc5_MD5.png)
 
 ### 鹈鹕骑单车游戏实测
 
 > Codex 已经完成鹈鹕骑单车的游戏，你来访问游戏页面，并控制好，做一段 30 秒的录屏视频，要求音效也带上，你来替我做一个测试，明白吗
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu3v3oZXzzlfkg2NkVkaKSpvSIrK77rI8ASb82Mfnh8VtvgpTnB2fZHlNkTgjFo4YcuPt4icVC9M5PkMw6NjwK0SCCVOldb3EAQE/640?wx_fmt=png&from=appmsg#imgIndex=17)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/fd99fe712ff6e955b29a38d7cf7ced85_MD5.png)
 
 Codex 已经把游戏做好了，接下来就让 DeepSeek Harness 替我们测一轮。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu1xPMfxN0eKpjibQQbQydcIhvPo3icswQpxMPePVuxNbvEkkaUKGzg9ZSIbcgJWhuZFpicfPEYH0Niajg2Wruyu5UNq1S61ibXQbWwc/640?wx_fmt=png&from=appmsg#imgIndex=18)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/7199183b8a1cbc75073959045439bb18_MD5.png)
 
 再来看看最后的游戏效果。
 
@@ -179,7 +179,7 @@ Codex 已经把游戏做好了，接下来就让 DeepSeek Harness 替我们测�
 
 除了录屏，它还跑了 23 项功能测试，全部通过。我最喜欢其中的第 13 项。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu0AJRspMy6of4Aua8RibgZnTcBzMjdRurP2uLaakZdNEBbD8eQYegd2aBFPWACs4foHJ2oYnLRd85UUFMqVVbibIQjaZtWx9ic4Ok/640?wx_fmt=png&from=appmsg#imgIndex=19)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/de7dfe4c894c34d05572be40b0d0e476_MD5.png)
 
 整体感觉测试的已经很细致了，自动化测试这块以后也可以交给 DeepSeek Harness 来完成了，再次解放双手。
 
@@ -195,7 +195,7 @@ Codex 已经把游戏做好了，接下来就让 DeepSeek Harness 替我们测�
 
 上面是 [DeepSeek-V4.1-Flash-1214](http://deepseek-v4.1-flash-1214/) 做的《狂飙纪元》，下面是 [GPT-6.3](http://GPT-6.3) Astra 做的《烈焰飞骑》。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_gif/rZm1sEcvdu0QibWfcPenzic3xWzux5icoOBA7U8EoryAaPjowhpbF1CsZicW60Cv5UiaSVGtD2CweZw16bHvCLykL0fd7C8kJrCZcfZkvu1ucnC8/640?wx_fmt=gif&from=appmsg#imgIndex=20)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/682c0d73e35adb63874117b6a1a9cbed_MD5.gif)
 
 公路、两边的广告牌、骑手，都是用 Canvas 2D 画出来的。
 
@@ -211,7 +211,7 @@ Codex 已经把游戏做好了，接下来就让 DeepSeek Harness 替我们测�
 
 提示词仍然是许愿式的。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_gif/rZm1sEcvdu3KbINcQUI4NFrloxcUJhH3NDNlicyv7hLKlbkGxEEL5YuwpM0qib5t0xoDsQFLhYnutuuqxF5oKaconv8qfoz0ZyvkGKAFIeqbE/640?wx_fmt=gif&from=appmsg#imgIndex=21)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/b4d5b22a76c30e5b94d164a60c8a8996_MD5.gif)
 
 按住鼠标，温度从 24°C 开始往上涨。符文也开始出现，挺符合魔戒的设定。
 
@@ -225,7 +225,7 @@ Codex 已经把游戏做好了，接下来就让 DeepSeek Harness 替我们测�
 
 OSWorld [V2.1](http://V2.1) 专门用来测模型操作电脑的能力，从 1017 的 74.9 到 1214 的 83.3，涨了 8.4 分。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu13dJFyDQLuOd0EDQCymOawMYDeoESTjkuw1gvq7Yaw79qmZ4C5frjfkY5aUmncHTJbtiaCEHcodyFEVicn9O5tdic9Dub3TVibnAs/640?wx_fmt=png&from=appmsg#imgIndex=22)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/bfd97cad672337a012a0941b18d9b8ea_MD5.png)
 
 注意这两个分数右上角的小星号，为了防止模型联网搜答案，DeepSeek 用的是 OSWorld 官方的无网子集，也就是不用联网就能做的那部分题，一共 82 道。
 
@@ -235,7 +235,7 @@ Terminal-Bench 4.1 测的是模型在终端里完成任务的能力，1214 从 3
 
 比起上面这张表，我更喜欢下面这张图。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/rZm1sEcvdu0BNtic4f5BD8uyC0Ff35MxW0lSibrjTKDYU7HYucP7iavhnPCvb3TgJSGC5rFxXwwWFSef1J8vkp4IGZvFI1tT5Rr2KRap0e4cCk/640?wx_fmt=png&from=appmsg#imgIndex=23)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/91749bd2b92c7ef13e1849e1b7adf5cd_MD5.png)
 
 横轴是做完任务花了多长时间，纵轴是任务解决率。越靠左上角，说明用时越短、解决得越多。
 
@@ -257,7 +257,7 @@ DeepSeek 的更新日志里提到，新旧两个版本输出的总长度差不�
 
 [这次公布的内部评测](https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa&scene=21#wechat_redirect) 里，有张图值得仔细看一下。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu1mp2kPpibdJhXPYNgB81yDHCC1mYtKESDUQJ6gVxXpTyDpOa7WCDvm8BYcbN6eTvNEYiaDiaveOkOeRMx6Pboo0tyHq5gQibmdzZ4/640?wx_fmt=png&from=appmsg#imgIndex=24)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/e7cfdf3893b90604851103e9e1796c27_MD5.png)
 
 左边的 Internal-RSI-Infra-Bench，考的是训练模型要用到的基础设施。比如多张计算卡之间怎么通信，训练集群出了故障怎么排查，甚至连我们天天在用的 Harness 怎么开发，也在里面。
 
@@ -279,7 +279,7 @@ DeepSeek 的更新日志里提到，新旧两个版本输出的总长度差不�
 
 但已经非常惊喜了。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu3RbeggCrC0y3ykbCSR1peGicJyxfDXwQWkKwQUz5R7RqbN8HD31RiaEHRtE9cRicvfJolS99dXTQIdaUTia5KpwfLWDUEbcbhia8M4/640?wx_fmt=png&from=appmsg#imgIndex=25)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/1d313f7cdfe259de3de143c2126617c4_MD5.png)
 
 提示词我也分享一下，来自 @stevibe。这是一个能旋转、缩放的 3D 岛，有过山车、摩天轮和海浪。
 
@@ -291,7 +291,7 @@ DeepSeek 的更新日志里提到，新旧两个版本输出的总长度差不�
 
 成片质量我觉得还是非常高的。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/rZm1sEcvdu0ZWRLeIlT8zxrHcPypgO3TGpVxUWEtnuyMLpFgQrveSibYVp0DybMpV3mCu7ibiahf5OZjFtgmzfJ7fKQRaKEJvCkgJDHdXfEprs/640?wx_fmt=png&from=appmsg#imgIndex=26)
+![图片](assets/DeepSeek%20V4.1%20Flash%201214%20%E6%9D%A5%E4%BA%86%EF%BC%8CComputer%20Use%20%E7%BB%99%E6%88%91%E7%94%A8%E7%88%BD%E4%BA%86%E3%80%82/0ccd684ad2b591ff715c69cbb34e1cd2_MD5.png)
 
 用 [DeepSeek-V4.1-Flash-1214](http://deepseek-v4.1-flash-1214/) 的小伙伴，可以爽蹬起来了。
 

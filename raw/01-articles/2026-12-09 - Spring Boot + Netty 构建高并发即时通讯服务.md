@@ -14,7 +14,7 @@ parse_status: "ok"
 
 第一时间收到文章更新
 
-![](https://mmbiz.qpic.cn/sz_mmbiz_png/pUq1tpL9smplLrDIdtm9UjOiblgHV5Qdvu2Snntn5ANwkC97T00UIicPMCbb46wQDPUNDOTtt6excsHbm9Ca0GTPWbHWYngX84xokZrqyicgjo/640?wx_fmt=png&from=appmsg)
+![](assets/2026-12-09%20-%20Spring%20Boot%20+%20Netty%20%E6%9E%84%E5%BB%BA%E9%AB%98%E5%B9%B6%E5%8F%91%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AF%E6%9C%8D%E5%8A%A1/fff94c7011083e32e5fdf2a8763854c6_MD5.png)
 
 来源：https://juejin.cn/post/7491864432747479094
 
@@ -73,7 +73,7 @@ parse_status: "ok"
 - 适用场景 ：连接数较少、请求处理时间短的简单应用
 - 优缺点 ：实现简单直观，但在高并发场景下性能严重下降
 
-![1.png](https://mmbiz.qpic.cn/sz_mmbiz_jpg/pUq1tpL9smpspGD4D6hZF0ia0v6a26pESGXE6afHBGD2XjicTQBhWZSoDs4vltLDn9D5NfEAgZuJYUcep6tFQe8r9lZiaWwDyicRhvwGtM7UyKo/640?wx_fmt=webp&from=appmsg)
+![1.png](assets/2026-12-09%20-%20Spring%20Boot%20+%20Netty%20%E6%9E%84%E5%BB%BA%E9%AB%98%E5%B9%B6%E5%8F%91%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AF%E6%9C%8D%E5%8A%A1/5db9a074c29b25d11a0c67a972f8ea76_MD5.jpg)
 
 BIO 模型示意图
 
@@ -85,7 +85,7 @@ JDK 1.4 引入的同步非阻塞 **IO** 模型：
 - 资源效率 ：单个线程可以管理多个连接，显著提高了系统的并发处理能力
 - 适用场景 ：高并发、低延迟的网络应用，如聊天服务器、游戏服务器
 
-![2.png](https://mmbiz.qpic.cn/sz_mmbiz_jpg/pUq1tpL9smqDpQmHB3VIlybOnHJEIFtGtZJCAs0aIzpsQ6ic2kAwRx3bk8ralSibaETF5PCfJK7SHYfyFPbPBq4lhLFWadvgQh18PmMhhJDfE/640?wx_fmt=webp&from=appmsg)
+![2.png](assets/2026-12-09%20-%20Spring%20Boot%20+%20Netty%20%E6%9E%84%E5%BB%BA%E9%AB%98%E5%B9%B6%E5%8F%91%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AF%E6%9C%8D%E5%8A%A1/127da7b5f682bcf6261756683febed2e_MD5.jpg)
 
 NIO 模型示意图
 
@@ -98,7 +98,7 @@ JDK 7 引入的异步非阻塞 **IO** 模型：
 - 局限性 ：虽然 API 设计先进，但在 Linux 系统上实际表现不如预期，底层仍依赖多路复用
 - 适用场景 ：需要极高吞吐量的应用，特别是在 Windows 平台
 
-![3.png](https://mmbiz.qpic.cn/sz_mmbiz_jpg/pUq1tpL9smrcuDrINiazSmBu877LuyNgicklGtoFW1ZiaUpZU8FjqhlBM1S8SM6KZjicj5CmoicD0hrbFIdkgbKU3PD2fWRbtYdGeGVZtgYlPFNc/640?wx_fmt=webp&from=appmsg)
+![3.png](assets/2026-12-09%20-%20Spring%20Boot%20+%20Netty%20%E6%9E%84%E5%BB%BA%E9%AB%98%E5%B9%B6%E5%8F%91%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AF%E6%9C%8D%E5%8A%A1/3a7ea0cd05a0c0916688b16c4ebc4bdb_MD5.jpg)
 
 AIO 模型示意图
 
@@ -126,7 +126,7 @@ AIO 模型示意图
 
 所有的 **IO** 操作(连接建立、数据读写、业务处理)均由同一个 **NIO** 线程完成。结构简单，适用于连接数少、业务逻辑轻量的场景。
 
-![4.png](https://mmbiz.qpic.cn/mmbiz_jpg/pUq1tpL9smrdaicqd5mSrfULBcE2Gky1ict1Sic4lrsvFOAqnPicSSm0Rv6Pz2KP7IXUpE4vK2boE2S609icUnmcYhM1dUEJpBAGrCIFAnKnYH8Q/640?wx_fmt=webp&from=appmsg)
+![4.png](assets/2026-12-09%20-%20Spring%20Boot%20+%20Netty%20%E6%9E%84%E5%BB%BA%E9%AB%98%E5%B9%B6%E5%8F%91%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AF%E6%9C%8D%E5%8A%A1/f3fa2aa7af9a326227949cbd895acb14_MD5.jpg)
 
 Netty 单线程模型
 
@@ -134,7 +134,7 @@ Netty 单线程模型
 
 由一组 **NIO** 线程共同处理所有 **IO** 操作，提高系统吞吐量。每个连接可能被不同线程处理，但同一时刻只会被一个线程处理，避免了多线程竞争。
 
-![5.png](https://mmbiz.qpic.cn/mmbiz_jpg/pUq1tpL9smpR8f3MjEfIyFy9t9VfRIUBc1ruzLrNfUJOVM3ovjvcXkIg81cpUFjOibOF4ibnwFctnnWLVAjssRYV0j8A2vBE28iatRLlYUTbLs/640?wx_fmt=webp&from=appmsg)
+![5.png](assets/2026-12-09%20-%20Spring%20Boot%20+%20Netty%20%E6%9E%84%E5%BB%BA%E9%AB%98%E5%B9%B6%E5%8F%91%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AF%E6%9C%8D%E5%8A%A1/38c40b02e9c106b1bffaf6a6646e8e3c_MD5.jpg)
 
 Netty 多线程模型
 
@@ -142,7 +142,7 @@ Netty 多线程模型
 
 将职责分离 - Boss 线程池专门负责接受连接请求，Worker 线程池负责处理 IO 和业务逻辑。这种模型在高并发场景下表现最佳。
 
-![6.png](https://mmbiz.qpic.cn/mmbiz_jpg/pUq1tpL9smotibQzTZ5yj6icrz0a8qnIiadmIE8e54EP8uxzmKia7Kq3JSJvOTYskeStJT0ACDax4IKxmBkwSPDGlxQy25tLofCqiabgktCmNu5U/640?wx_fmt=webp&from=appmsg)
+![6.png](assets/2026-12-09%20-%20Spring%20Boot%20+%20Netty%20%E6%9E%84%E5%BB%BA%E9%AB%98%E5%B9%B6%E5%8F%91%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AF%E6%9C%8D%E5%8A%A1/c82e253a95f83148bc150c71715b8af3_MD5.jpg)
 
 Netty 主从线程模型Netty 的一大亮点是它的"管道处理"机制，这就像一条流水线：
 
@@ -708,7 +708,7 @@ public class ChatHandler extends SimpleChannelInboundHandler<TextWebSocketFrame>
 
 ##### 效果演示
 
-![7.gif](https://mmbiz.qpic.cn/sz_mmbiz_gif/pUq1tpL9smoAXbtqiaCNoXfdtibNbZQ4icp0SMfs52JPrpu2yVomQWVZPyibYJbupCyCjFZ5OGzhhxSYFIDoz87NVxcQWuxIicobAjOnv92Hoszg/640?wx_fmt=gif&from=appmsg)
+![7.gif](assets/2026-12-09%20-%20Spring%20Boot%20+%20Netty%20%E6%9E%84%E5%BB%BA%E9%AB%98%E5%B9%B6%E5%8F%91%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AF%E6%9C%8D%E5%8A%A1/57991ed01249d06b4f757091b1500319_MD5.gif)
 
 效果演示
 
@@ -731,9 +731,9 @@ public class ChatHandler extends SimpleChannelInboundHandler<TextWebSocketFrame>
 
 截止目前，**累计输出 150w+ 字，讲解图 4013+ 张，还在持续爆肝中..** [戳我加入学习，解锁全部项目，已有4900+小伙伴加入](https://mp.weixin.qq.com/s?__biz=MzU4MDUyMDQyNQ==&mid=2247566317&idx=1&sn=ede64496766addace122dd32f6cfbdcf&scene=21#wechat_redirect)
 
-![图片](https://mmbiz.qpic.cn/mmbiz_gif/sTnayibHfVq6k58yrsWFU0zS4MhOFVPH9ib8lFF40iahdfmiaz8IicbvIfia8icp3F3Y5OG1BJAKthCic72w2IiboDVBicYA/640?wx_fmt=gif&from=appmsg&wxfrom=5&wx_lazy=1&randomid=65h7dnft&retryload=1&tp=webp#imgIndex=1)
+![图片](assets/2026-12-09%20-%20Spring%20Boot%20+%20Netty%20%E6%9E%84%E5%BB%BA%E9%AB%98%E5%B9%B6%E5%8F%91%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AF%E6%9C%8D%E5%8A%A1/df95f03fcf108bf41e98f713f22df8c0_MD5.gif)
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/pUq1tpL9smpnhxmviayv1AbYn8w4U78uTxh33s0KWwOLyDaiaWaXpuKhPK5ibuNoeXarNnNZotUCHzBQwHXXoUKwUuG1BBiaX4sZXvpm59V3DXk/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=7)
+![图片](assets/2026-12-09%20-%20Spring%20Boot%20+%20Netty%20%E6%9E%84%E5%BB%BA%E9%AB%98%E5%B9%B6%E5%8F%91%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AF%E6%9C%8D%E5%8A%A1/f08b267459fe5c336a6eb80f550385c9_MD5.webp)
 
 ```
 1. 我的私密学习小圈子，从0到1手撸企业实战项目~

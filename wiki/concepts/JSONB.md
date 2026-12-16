@@ -3,7 +3,7 @@ title: "JSONB"
 type: concept
 tags: [数据库, JSON, 数据类型]
 sources: [raw/09-archive/PostgreSQL这么多优势，为什么还要使用MySQL？？.md]
-last_updated: 2026-05-28
+last_updated: 2026-12-16
 ---
 
 ## 定义
@@ -22,3 +22,4 @@ JSONB（JSON Binary）是 PostgreSQL 的二进制 JSON 数据类型，不仅支�
 - [[摘要-PostgreSQL-vs-MySQL]] — 来源
 - [[PostgreSQL]] — PostgreSQL 的数据类型
 - [[MySQL]] — MySQL 的 JSON 类型对比
+- [[PG数据类型]] — PostgreSQL 类型系统详解（json 与 jsonb 对比、GIN 索引、JSONPath 用法）

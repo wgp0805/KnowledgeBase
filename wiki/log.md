@@ -2266,3 +2266,21 @@
 - **变更**: 新增摘要 [[摘要-novel-to-game小说改游戏skill]]、[[摘要-程序汪螺丝螺母小游戏项目]]、[[摘要-花生ai-pro百大工作流]]；新增实体 [[NovelToGame]]、[[花生AI]]；新增概念 [[盲玩验收]]、[[云端Skill]]、[[本地优先服务端校验]]、[[关卡配置数据驱动]]、[[渠道归因]]；增量更新 [[程序汪]]、[[CocosCreator]]、[[沉默王二]]、[[游戏生成]]；更新 [[index.md]]
 - **冲突**: 无
 - **修复**: ingest 脚本误将 wiki 页面写成 CRCRLF，已统一用二进制写回修复全部受影响页面
+
+## [2026-12-16] query | 解答 PostgreSQL 设置主键自增的方法
+- **输出**: 本地知识库无 SERIAL/IDENTITY 专页，依据 [[Sequence]]（PostgreSQL 独立序列对象与 nextval 用法）、[[PostgreSQL]]（序列可跨表共享）给出自增实现机制，并补充通用语法（SERIAL/BIGSERIAL、GENERATED AS IDENTITY、独立序列）与二者区别；即时回答未保存
+
+## [2026-12-16] query | 追问已建表能否直接改列类型为 BIGSERIAL
+- **输出**: 即时回答未保存（依据 [[Sequence]]：SERIAL/BIGSERIAL 是建表期语法糖，会同时创建序列并写默认值，已建表不能通过 `ALTER COLUMN TYPE BIGSERIAL` 补自增；给出存量表改用 `GENERATED AS IDENTITY` 或 `CREATE SEQUENCE + SET DEFAULT nextval` 两条路径，含存量数据用 `setval` 调整起点）
+
+## [2026-12-16] ingest | 固化 PostgreSQL 主键自增查询为 synthesis
+- **变更**: 新增 [[postgresql-primary-key-autoincrement]]（三种写法对照：SERIAL/BIGSERIAL、GENERATED AS IDENTITY、显式序列；存量表改造两方案；存量数据 setval 对齐；五个常见坑）；更新 [[index.md]]（Syntheses +1）；补双向链接 [[Sequence]]、[[PostgreSQL]] 反向引用
+- **冲突**: 无。与既有 [[Sequence]]（序列机制）、[[摘要-mysql-primary-key-strategy]]（自增/UUID/雪花选型）为互补关系，已互链；本页补足知识库此前缺失的 PG 自增具体写法
+
+## [2026-12-16] query | 详解 PostgreSQL 数据类型体系
+- **输出**: 本地知识库无 PostgreSQL 数据类型专页，依据 [[PostgreSQL]]（数据类型丰富：ARRAY/范围/复合/JSONB）、[[JSONB]]、[[Sequence]]、[[IP地址存储]]、[[摘要-PostgreSQL-vs-MySQL]] 给出通用知识回答，覆盖数值/字符/日期时间/布尔/二进制/UUID/枚举/网络/位串/几何/JSON/数组/范围/复合/域/全文检索/伪类型及选型建议与 12 个常见坑；即时回答未保存
+
+## [2026-12-16] ingest | 固化 PostgreSQL 数据类型详解为 concept
+- **变更**: 新增 [[PG数据类型]]（分层总览：数值/字符/日期时间 timestamp vs timestamptz/布尔/二进制/UUID/枚举与域/网络 inet/位串/几何/JSON 与 JSONB/数组/范围 EXCLUDE 约束/复合/全文检索/系统伪类型；含选型速查表、12 条高频坑、知识冲突区块）；更新 [[index.md]]（Concepts +1）；补双向链接 [[PostgreSQL]]、[[JSONB]] 反向引用（两页 last_updated → 2026-12-16）
+- **冲突**: 已显式标注 —— [[IP地址存储]]（MySQL 语境推荐 UNSIGNED INT/VARBINARY）vs 本页（PG 推荐内置 inet）。结论：不矛盾，MySQL 无 inet 类型才需整数模拟，PG 下 inet 换取可比较/可判网段能力；空间极敏感时整数方案仍可作替代
+- **来源**: 内容为通用数据库知识（无新增 raw 素材），sources 字段仅引用已有的 PG 技术优势文章与 IP 存储文章作为背景依据

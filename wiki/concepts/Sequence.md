@@ -3,7 +3,7 @@ title: "Sequence"
 type: concept
 tags: [数据库, 序列, ID生成]
 sources: [raw/09-archive/PostgreSQL这么多优势，为什么还要使用MySQL？？.md]
-last_updated: 2026-05-28
+last_updated: 2026-12-16
 ---
 
 ## 定义
@@ -31,3 +31,4 @@ INSERT INTO orders (id, name) VALUES (nextval('order_seq'), 'test');
 - [[摘要-PostgreSQL-vs-MySQL]] — 来源
 - [[PostgreSQL]] — PostgreSQL 支持独立序列
 - [[MySQL]] — MySQL 的 AUTO_INCREMENT 机制
+- [[postgresql-primary-key-autoincrement]] — 以序列为主键自增的三种写法与存量表改造（SERIAL/IDENTITY/显式序列）

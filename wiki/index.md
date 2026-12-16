@@ -4677,3 +4677,9 @@
 ## 更新 (2026-12-09 ingest)
 - [[Orca]] — 补充会话记录存储位置与查看方式（agent-session-domain.db / orchestration.db / chat-scratch / 底层 CLI 原始日志路径、三种查看方式、本机核验数量）
 - [[orca-worktree多agent记忆与同步]] — 新增第八节「设置 → 代理（Agents）页」：Agent 候选来源、Qoder 停用/卸载边界、GitHub Copilot 已安装原因、OpenCode 与 OpenCode 2 本机双入口核验
+
+## Syntheses (2026-12-16 query 新增)
+- [[postgresql-primary-key-autoincrement]] — PostgreSQL 主键自增三种写法（SERIAL/BIGSERIAL、GENERATED AS IDENTITY、显式序列）与存量表改造：BIGSERIAL 不可事后 ALTER，改用 IDENTITY 或 CREATE SEQUENCE + SET DEFAULT，含存量数据 setval 对齐起点与常见坑
+
+## Concepts (2026-12-16 query 新增)
+- [[PG数据类型]] — PostgreSQL 类型系统详解：数值/字符/日期时间（timestamp vs timestamptz）/布尔/二进制/UUID/枚举与域/网络/位串/几何/JSON 与 JSONB/数组/范围/复合/全文检索，含选型速查表与 12 条高频坑，并记录与 MySQL 在 IP 存储上的推荐差异
