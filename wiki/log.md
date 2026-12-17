@@ -2284,3 +2284,8 @@
 - **变更**: 新增 [[PG数据类型]]（分层总览：数值/字符/日期时间 timestamp vs timestamptz/布尔/二进制/UUID/枚举与域/网络 inet/位串/几何/JSON 与 JSONB/数组/范围 EXCLUDE 约束/复合/全文检索/系统伪类型；含选型速查表、12 条高频坑、知识冲突区块）；更新 [[index.md]]（Concepts +1）；补双向链接 [[PostgreSQL]]、[[JSONB]] 反向引用（两页 last_updated → 2026-12-16）
 - **冲突**: 已显式标注 —— [[IP地址存储]]（MySQL 语境推荐 UNSIGNED INT/VARBINARY）vs 本页（PG 推荐内置 inet）。结论：不矛盾，MySQL 无 inet 类型才需整数模拟，PG 下 inet 换取可比较/可判网段能力；空间极敏感时整数方案仍可作替代
 - **来源**: 内容为通用数据库知识（无新增 raw 素材），sources 字段仅引用已有的 PG 技术优势文章与 IP 存储文章作为背景依据
+
+## [2026-12-17] ingest | 批量摄入 24 篇技术/Agent/数据库文章
+- **变更**: 新增 24 篇来源摘要；新增实体 [[Hy-Memory]]、[[Ongrid]]、[[Demolab]]、[[MiniCPM5]]、[[Skydive]]、[[Freefall]]、[[OpenUU]]、[[OpenHands]]、[[GoogleAntigravity]]、[[ClipForge]]、[[Qmd]]；新增概念 [[双系统记忆]]、[[代码版本演进链]]、[[AIOps根因定位]]、[[多代理并行调研]]、[[端侧模型]]、[[变长字段长度设计]]、[[ComputerUse交互模式]]、[[流式屏幕共享]]、[[Java防反编译]]、[[PostgreSQL模式]]、[[知识蒸馏]]、[[CDN]]、[[SSE]]；新增综合 [[realtime-message-push-selection]]；增量更新 [[Netty]]、[[腾讯混元]]、[[MySQL]]、[[Flowable]]、[[Nginx]]、[[Mise]]、[[DeepSeek-V4.1-Flash]]、[[Orchestrator]]、[[ComputerUse]]、[[WebSocket]]、[[混合检索]]、[[知识编译]]、[[PostgreSQL]]、[[FastAPI]]、[[字节跳动]] 及 8 位作者页；更新 [[index.md]]
+- **归档**: 将 24 个原文从 `raw/01-articles/` 移至 `raw/09-archive/`，文件名不变，未修改正文
+- **冲突**: 无；FastAPI、PostgreSQL、Netty 等与既有页面为增量互补

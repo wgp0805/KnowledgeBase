@@ -2,8 +2,8 @@
 title: "Mise"
 type: entity
 tags: [实体, 工具, 开发环境, 多版本管理]
-sources: [raw/09-archive/Mise 开发环境迁移完整手册.md]
-last_updated: 2026-10-20
+sources: [raw/09-archive/Mise 开发环境迁移完整手册.md, "raw/09-archive/mise-管理JDK与环境变量.md"]
+last_updated: 2026-12-17
 ---
 
 ## 定义
@@ -22,8 +22,18 @@ mise 是多语言运行时与工具的版本管理器，统一管理 Java、Node
 - **IDEA 两方案**：固定 installs 目录（稳定不自动切）或 shims 目录（跟随 mise.toml 联动）；**必须二选一统一**，否则 IDEA 与终端版本不一致引发编译运行冲突
 - **避坑**：不手动改系统 PATH 切换版本；Node 跨大版本原生编译类 npm 全局包需重装；不要与 nvm/sdkman 同时启用（PATH 冲突）；先验证新环境可用再删旧环境
 
+### JAVA_HOME 跟随 mise 切换（2026-12-17，详见 [[摘要-mise-java-home配置]]）
+
+- 改环境变量不需要重启电脑，重开终端/IDE 即可；环境变量在进程启动时复制，已运行进程不会自动更新。
+- mise 不会自动改 `JAVA_HOME`；`java` 走 `shims` 动态路由，`JAVA_HOME` 读系统变量，两者可能一个 21、一个 17。
+- 推荐把 `JAVA_HOME` 指向 `installs/java/global` 这个 Junction：`mise use -g java@21` 会同时更新全局配置与 `global` 指针，`JAVA_HOME` 自动跟随。
+- `latest` 是“最新安装的版本”，不等于“当前使用的版本”，不能拿来当 `JAVA_HOME`。
+- 项目级 `mise use java@21` 只写当前目录 `mise.toml`，不改 `JAVA_HOME`；Maven/Gradle/IDE 仍可能用全局 JDK。项目内需要不同 JDK 时，显式配 `.mvn/jvm.config`、`org.gradle.java.home` 或 IDE SDK。
+- 诊断三组值：`mise which java`、`(Get-Command java).Source`、`mise where java` 与 `$env:JAVA_HOME` 必须一致。
+
 ## 关联连接
 - [[摘要-mise开发环境迁移手册]] — 来源
 - [[IntelliJIDEA]] — 配套 IDE 配置
 - [[Maven]] — 由 mise 管理，自动继承激活的 JAVA_HOME
 - [[Java]] / [[Node.js]] — 管理的目标运行时
+- [[摘要-mise-java-home配置]] — 来源（JAVA_HOME 与 global 指针）

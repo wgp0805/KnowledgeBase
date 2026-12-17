@@ -47,7 +47,9 @@ sources:
   - raw/09-archive/第19章_数据库备份与恢复.pdf
   - raw/09-archive/拼多多二面：为什么要使用 ElasticSearch？和传统关系数据库 MySQL 有什么不同？.md
   - raw/09-archive/Mysql 9.7 到底有多强大？.md
-last_updated: 2026-10-16
+  - raw/09-archive/2026-12-12 - delete后加 limit是个好习惯么 ！.md
+  - raw/09-archive/2026-12-15 - MySQL中Varchar（50）和varchar（500）区别是什么.md
+last_updated: 2026-12-17
 ---
 
 ## 定义
@@ -64,6 +66,20 @@ MySQL 是最流行的开源关系型数据库管理系统之一，以高性能�
 - **与 ES 的分工**：MySQL 是"存"的专家（事务、关联、ACID），ES 是"搜"的专家（全文检索、分词、相关度排序）。生产标准架构为 MySQL 主存储 + ES 搜索引擎，通过 Canal 监听 Binlog + MQ 异步同步
 - **MySQL 9.7.0 LTS**（2026-04-21 发布，9.x 首个 LTS，5 年 Premier + 3 年 Extended Support）：企业版功能批量下放社区版——复制可观测性（Replication Applier Metrics 线程级延迟指标，可直连 [[Prometheus]]）、Group Replication 流控统计/主选举/资源管理器、OpenTelemetry 遥测、[[HypergraphOptimizer]]（多表 JOIN 执行计划改善，写密集场景可能退化）、[[ProfileGuidedOptimization]]（32GB Buffer Pool 平均提速 12.2%，零配置升级）、[[JSONDualityViews]] DML（社区版从只读变可增删改）。**仍缺失**：向量相似度函数 `DISTANCE()` 仅在 [[HeatWave]]，本地做 RAG 需 [[Percona]] 补丁版或外接 [[向量数据库]]；`innodb_log_file_size`、`innodb_undo_tablespaces` 等旧变量已移除，升级需调配置
 - **自增 id 用尽**（2026-11-02 来源：[[摘要-mysql自增id用尽]]）：五种自增 id 达上限行为各异——① **表自增 id**（unsigned int 4 字节）：达 2^32-1 后 AUTO_INCREMENT 不再增长，再插入拿相同 id 报主键冲突（影响可用性不丢数据），频繁插入删除的表可能用完，建表前评估应直接上 `bigint unsigned`；② **InnoDB row_id**（6 字节，仅无主键表）：全局 dict_sys->row_id 到 2^48 归 0 循环，同 row_id 新行**覆盖旧行**（数据丢失影响可靠性）→ 应主动建自增主键，宁可冲突不丢数据（可靠性优于可用性）；③ **Xid**（8 字节，server 层）：global_query_id 纯内存变量重启清零，靠"重启生成新 binlog"保证同 binlog 内唯一，理论上 2^64 次后可能重复但概率极小；④ **InnoDB trx_id**（max_trx_id 8 字节持久化）：只读事务不分配（显示值=指针地址+2^48 临时计算），达 2^48-1 归 0 后出现**必现脏读 bug**（新版本 trx_id=0 < 低水位被判定可见），重启不清零，TPS 50w 约 17.8 年触发，目前无实例达到但理论上必现；⑤ **thread_id**（4 字节）：达 2^32-1 归 0，但唯一数组保证 processlist 不出现重复
+
+### DELETE 加 LIMIT 的工程习惯（2026-12-12，详见 [[摘要-mysql-delete-limit]]）
+
+- 单条删除/更新加 `LIMIT 1` 可在命中后尽早返回；批量删除加 `LIMIT` 可降低写错 SQL 的代价、缩短事务与锁持有时间、避免大删除打满 CPU。
+- MySQL 删除加锁基于索引；条件列没索引时，即使只命中一行也可能锁全表。
+- 删除大量数据优先“单连接循环、每次 500 行”的串行短事务，而不是一次删 1 万行或 20 个连接并发删；后者会制造锁竞争与死锁风险。
+- 清空全表优先 `TRUNCATE`：不逐行删、释放空间、重置自增；`DELETE` 不释放磁盘空间。
+
+### VARCHAR 声明长度与排序性能（2026-12-15，详见 [[摘要-mysql-varchar长度与排序性能]]）
+
+- 100 万行实验里，`varchar(50)` 与 `varchar(500)` 的存储空间、索引覆盖查询、等值/IN 查询耗时基本一致。
+- 全表 `ORDER BY name` 差异明显：`varchar(50)` 约 1.498 秒，`varchar(500)` 约 4.875 秒。
+- 原因是 MySQL 按字段声明长度预估排序内存；声明过长更容易超出 `sort_buffer_size`，退化为磁盘临时文件排序（`sort_merge_passes` 95 → 645）。
+- 结论：可变长字段按业务真实上限收窄长度，重点不在存储，而在排序等内存预估场景；详见 [[变长字段长度设计]]。
 
 ## 关联连接
 - [[MyBatisPlus]] — ORM 框架
@@ -103,3 +119,6 @@ MySQL 是最流行的开源关系型数据库管理系统之一，以高性能�
 - [[Percona]] — 基准测试与向量函数补位方
 - [[HeatWave]] — 向量相似度函数独占承载
 - [[Prometheus]] — 复制指标对接目标
+- [[摘要-mysql-delete-limit]] — 来源（DELETE LIMIT 与短事务）
+- [[摘要-mysql-varchar长度与排序性能]] — 来源（VARCHAR 声明长度与排序）
+- [[变长字段长度设计]] — 长度设计结论

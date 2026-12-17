@@ -2,8 +2,8 @@
 title: "PostgreSQL"
 type: entity
 tags: [数据库, 开源, 关系型数据库]
-sources: [raw/09-archive/PostgreSQL这么多优势，为什么还要使用MySQL？？.md, raw/09-archive/2026-08-20-LangGraph+PostgreSQL 会话记忆持久化存储 - lyshark.md, raw/09-archive/2026-08-20-装闭 RenoPit 源码解析（14）：Demo模式、健康检查与Docker部署 - fthux.md, raw/09-archive/为什么越来越多人放弃 MySQL 转而用 PostgreSQL？.md]
-last_updated: 2026-12-16
+sources: [raw/09-archive/PostgreSQL这么多优势，为什么还要使用MySQL？？.md, raw/09-archive/2026-08-20-LangGraph+PostgreSQL 会话记忆持久化存储 - lyshark.md, raw/09-archive/2026-08-20-装闭 RenoPit 源码解析（14）：Demo模式、健康检查与Docker部署 - fthux.md, raw/09-archive/为什么越来越多人放弃 MySQL 转而用 PostgreSQL？.md, "raw/09-archive/PGSQL-001-环境与psql基础.md", "raw/09-archive/PGSQL-002-PostgreSQL与MySQL核心差异.md"]
+last_updated: 2026-12-17
 ---
 
 ## 定义
@@ -49,6 +49,14 @@ PostgreSQL 是一个功能强大的开源对象-关系型数据库系统，以�
 - **平台辅助**：Supabase（认证/对象存储/实时订阅组合，元数据入库）、Neon 数据库分支（改表结构先在分支试迁移，但分支数据不自动脱敏）
 - **结论口径**：从零做需要检索的 AI 应用可先考虑 PostgreSQL；已跑得好好的 MySQL 项目按需求来
 
+### 模式、search_path 与 MySQL 差异（2026-12-17，详见 [[摘要-postgresql环境与search-path]]、[[摘要-postgresql与mysql核心差异]]）
+
+- **三层结构**：PostgreSQL 是“连接 → 数据库 → 模式（schema） → 表”，MySQL 是“连接 → 数据库 → 表”；一个 PostgreSQL 数据库可装多个模式，表名默认由 `search_path` 决定解析顺序。
+- **search_path**：默认 `"$user", public`；自建模式不在路径里时，`\dt` 看不到表，需用全限定名 `netops.device`、`SET search_path TO netops` 或 `SET search_path TO netops, public`。
+- **认证分层**：容器内 Unix socket 与宿主机端口映射可能命中不同 `pg_hba.conf` 规则（`local ... trust` vs `host ... scram-sha-256`），按“从上往下第一条命中”生效。
+- **高频差异**：标识符不加双引号会转小写；`LIKE` 区分大小写，需不敏感用 `ILIKE`；`boolean` 不接受 0/1；自增主键优先 `GENERATED ALWAYS AS IDENTITY`；`ON CONFLICT` 依赖唯一约束；DML 支持 `RETURNING`，DDL 可回滚；默认隔离级别 `READ COMMITTED`。
+- **模板库**：`template1` 可改并作为新建库默认模板，`template0` 是只读干净模板；需要不同编码/区域设置时从 `template0` 建库。
+
 ## 关联连接
 - [[摘要-云梯saas智能客服]] — 来源（RLS 与多库实践）
 - [[云梯智能客服系统]] — 实践项目
@@ -73,3 +81,6 @@ PostgreSQL 是一个功能强大的开源对象-关系型数据库系统，以�
 - [[PG数据类型]] — 类型系统详解：数值/字符/时间/JSONB/数组/范围/网络/枚举，含选型速查与 12 条高频坑
 - [[摘要-程序汪-ai漫剧平台项目]] — JSONB 存储
 - [[AI漫剧创作平台]] — JSONB 混合存储
+- [[摘要-postgresql环境与search-path]] — 来源（psql 三层结构、schema 与 search_path）
+- [[摘要-postgresql与mysql核心差异]] — 来源（MySQL 开发者高频差异清单）
+- [[PostgreSQL模式]] — schema 与 search_path 专题

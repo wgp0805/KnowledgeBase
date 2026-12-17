@@ -2,8 +2,8 @@
 title: "IT码徒"
 type: entity
 tags: [公众号, 技术作者]
-sources: ["raw/09-archive/让SpringBoot不需要Controller、Service、DAO、Mapper，卧槽！这款工具绝了！.md", "raw/09-archive/2026-10-22 - 开源项目｜81kStar！装完不用配的AI全栈监控利器.md", "raw/09-archive/2026-10-25 - 还用WebSocket？这才是实时消息推送的正确姿势！轻量好用.md", "raw/09-archive/SpringBoot+Minio实现高效文件存储解决方案.md"]
-last_updated: 2026-10-27
+sources: ["raw/09-archive/让SpringBoot不需要Controller、Service、DAO、Mapper，卧槽！这款工具绝了！.md", "raw/09-archive/2026-10-22 - 开源项目｜81kStar！装完不用配的AI全栈监控利器.md", "raw/09-archive/2026-10-25 - 还用WebSocket？这才是实时消息推送的正确姿势！轻量好用.md", "raw/09-archive/SpringBoot+Minio实现高效文件存储解决方案.md", "raw/09-archive/2026-12-15 - 终极Nginx配置指南（超详细）.md"]
+last_updated: 2026-12-17
 ---
 
 ## 定义
@@ -23,3 +23,5 @@ IT码徒是一个微信公众号技术作者，发布过多篇 Java 生态工具
 - [[摘要-springboot-minio文件存储]] — MinIO 集成教程转载来源
 - [[摘要-手把手实现java-agent-IT码徒]] — Java Agent 手把手教程来源
 - [[JavaAgent]] — 教程核心概念
+- [[摘要-nginx配置结构指南]] — 来源（Nginx 配置结构与常用场景）
+- [[Nginx]] — 该文的核心服务器

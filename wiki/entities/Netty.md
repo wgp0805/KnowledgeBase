@@ -2,8 +2,8 @@
 title: "Netty"
 type: entity
 tags: [网络框架, TCP, Java]
-sources: [raw/09-archive/程序汪4万20天接的肉鸽类小游戏，二期项目.md, raw/09-archive/吊打 ThreadLocal，谈谈FastThreadLocal为啥能这么快？.md]
-last_updated: 2026-09-09
+sources: [raw/09-archive/程序汪4万20天接的肉鸽类小游戏，二期项目.md, raw/09-archive/吊打 ThreadLocal，谈谈FastThreadLocal为啥能这么快？.md, "raw/09-archive/2026-12-09 - Spring Boot + Netty 构建高并发即时通讯服务.md"]
+last_updated: 2026-12-17
 ---
 
 ## 定义
@@ -24,6 +24,15 @@ Netty 核心性能设计之一是 [[FastThreadLocal]]（ftl）。JDK [[ThreadLoc
 
 在 netty 中最重要的用法是 ByteBuf 分配：[[PoolThreadLocalCache]] 继承 FastThreadLocal<PoolThreadCache>，initialValue() 用 leastUsedArena 为每个线程挑选堆 Arena 与直接内存 Arena，线程优先从自己的 PoolArena 分配、失败才走全局分配——即[[内存池化]]。详见 [[摘要-fastthreadlocal为啥快]]。
 
+### Spring Boot + WebSocket 即时通讯（2026-12-17，详见 [[摘要-springboot-netty-im]]）
+
+小哈学Java 用 Netty 4.2 + Spring Boot 3 搭了一套最小可用的 WebSocket 聊天服务，结构可直接作为 IM 骨架：
+
+- **线程模型**：`ChatServer` 用 `NioEventLoopGroup` 分 bossGroup（只接连接）与 workerGroup（处理 IO），是典型主从 Reactor；业务处理仍应避免阻塞 EventLoop。
+- **Pipeline**：`HttpServerCodec` → `ChunkedWriteHandler` → `HttpObjectAggregator(64KB)` 处理 HTTP 握手，`WebSocketServerProtocolHandler("/ws")` 负责握手/心跳/关闭，最后挂自定义 `ChatHandler`。
+- **会话管理**：`UserChannelSession` 用 `userId -> List<Channel>` 支持同账号多端在线，并维护 `channelId -> userId` 反查；`ChannelGroup` 统一管理所有连接，断开时同时清理两套映射。
+- **消息流转**：客户端先发 `msgType=0` 初始化消息绑定用户与 Channel；文字消息按接收者查 Channel 并转发，离线用户标记 `isReceiverOnLine=false`；示例未做离线存储、持久化、群聊与多媒体，需要 MQ、数据库和消息类型扩展补齐。
+
 ## 关联连接
 
 - [[摘要-程序汪-肉鸽小游戏二期]] — 来源
@@ -37,3 +46,5 @@ Netty 核心性能设计之一是 [[FastThreadLocal]]（ftl）。JDK [[ThreadLoc
 - [[ThreadLocal]] — 被对照的 JDK 实现
 - [[线性探测]] — JDK 侧的冲突解决策略
 - [[内存池化]] — 线程私有内存池设计思想
+- [[摘要-springboot-netty-im]] — 来源（Spring Boot + Netty WebSocket 实战）
+- [[WebSocket]] — 实时双向协议

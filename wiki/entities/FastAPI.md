@@ -2,8 +2,8 @@
 title: "FastAPI"
 type: entity
 tags: [Python, Web框架, API, 高性能]
-sources: [raw/09-archive/FastAPI 入门教程.md, raw/09-archive/2026-09-16-Ubuntu 22.04 Docker 从零部署全栈项目实录：Next.js + FastAPI + PostgreSQL 一次跑通 - 码农刚子.md]
-last_updated: 2026-09-17
+sources: [raw/09-archive/FastAPI 入门教程.md, raw/09-archive/2026-09-16-Ubuntu 22.04 Docker 从零部署全栈项目实录：Next.js + FastAPI + PostgreSQL 一次跑通 - 码农刚子.md, "raw/09-archive/为什么越来越多人用FastAPI？.md"]
+last_updated: 2026-12-17
 ---
 
 ## 定义
@@ -132,6 +132,7 @@ async def create_user(user: UserCreate):
 - [[microservices]] — 适用架构
 - [[frontend-backend-separation]] — 前后端联调通过自动文档加速
 - [[Docker]] — 部署工具
+- [[摘要-fastapi-java视角]] — 来源（Java 视角与 Spring Boot 边界）
 - [[Next.js]] — 常搭前端
 - [[PostgreSQL]] — 常搭数据库
 - [[码农刚子]] — 部署实录作者

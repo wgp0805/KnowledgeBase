@@ -1919,7 +1919,7 @@
 - [[ChainOfThought]] — CoT 推理链，只推理不行动，ReAct 前身
 - [[Plan-and-Execute]] — 先规划完整计划再逐步执行，与 ReAct 选型
 - [[Multi-Agent]] — 多 Agent 协作，编排器模式中心调度
-- [[Orchestrator]] — 编排器：Multi-Agent 中心调度，拆任务/派活/收结果
+- [[Orchestrator]] — 编排器：多 Agent 中心调度，或单 Agent 内规划/执行双模型动态交接
 - [[Workflow]] — 开发者预定义流程，LLM 干活不决定走向，与 Agent 区别
 - [[ContextWindow]] — 上下文窗口：LLM 单次处理最大 token 数
 - [[上下文爆炸]] — Agent 上下文窗口填满问题，四种方案：滑动/摘要/分层/RAG
@@ -4683,3 +4683,59 @@
 
 ## Concepts (2026-12-16 query 新增)
 - [[PG数据类型]] — PostgreSQL 类型系统详解：数值/字符/日期时间（timestamp vs timestamptz）/布尔/二进制/UUID/枚举与域/网络/位串/几何/JSON 与 JSONB/数组/范围/复合/全文检索，含选型速查表与 12 条高频坑，并记录与 MySQL 在 IP 存储上的推荐差异
+
+## Sources (2026-12-17 ingest)
+- [[摘要-springboot-netty-im]] — 小哈：Spring Boot 3 + Netty 4.2 搭建 WebSocket IM，主从 Reactor、Pipeline 握手、多端会话映射与消息转发骨架
+- [[摘要-hy-memory-双系统记忆引擎]] — 冰河：腾讯混元开源 Hy-Memory，八层认知分层 + 办公双层记忆 + 代码版本演进链，把 Agent 记忆做成认知结构
+- [[摘要-ongrid-ai运维agent]] — 冰河：Ongrid 告警触发后串联拓扑/指标/日志/链路/代码定位根因，edge 主动外联、只读工具与写操作审批
+- [[摘要-mysql-delete-limit]] — 小哈：DELETE 加 LIMIT 的收益与边界，串行短事务优于并发大删除，TRUNCATE 与 DELETE 的空间差异
+- [[摘要-springboot-flowable-7实战]] — 小哈：Spring Boot 3.4 + Flowable 7.1 审批全链路，线程池、BPMN 部署、发起/完成/历史查询与驳回实现
+- [[摘要-抖音服务器带宽与cdn]] — 终码一生：以公开数据估算字节跳动服务器与出口带宽规模，说明 CDN、多节点与负载均衡如何支撑上亿日活
+- [[摘要-google-demolab-skills]] — 程序汪：Google Demolab 三个 Agent Skill，覆盖并行深度调研、Gemini 前端设计与 Nano Banana 视差站
+- [[摘要-minicpm5端侧模型]] — 程序员追风：MiniCPM5-15B-A2.5B 在 16GB 笔记本 Q4 量化约 9GB，断网可跑并可作为 Codex 后端
+- [[摘要-openai-skydive]] — OpenAI Skydive 把 Computer Use 改为持续屏幕+语音流式交互，OSWorld 2.1 同模型任务耗时从约 11 分钟降到约 2 分钟
+- [[摘要-nginx配置结构指南]] — IT码徒：从 nginx.conf 三块结构到静态站、history 路由、反向代理、gzip、维护页与热加载命令
+- [[摘要-mysql-varchar长度与排序性能]] — 终码一生：varchar(50) 与 varchar(500) 存储和索引查询相近，全表排序因内存预估与磁盘临时文件产生明显差距
+- [[摘要-freefall-开源computer-use]] — 王二AI：Freefall 以 Background/Drive/Dry-run/Guide/Live 五模式开源平替 Skydive，手眼分离并叠加三层安全确认
+- [[摘要-openuu-单窗口远控]] — 程序汪：OpenUU 把远端单个应用按原尺寸放到本地，Rust 核心、WebRTC P2P、多平台原生外壳与自建中继
+- [[摘要-openhands-ai开发平台]] — 冰河：OpenHands 在 Docker 沙箱中读代码、改代码、跑测试，Agent Canvas 可统一接入多种编码 Agent
+- [[摘要-ai知识蒸馏库工程实践]] — 楼仔：3000+ 文档与 60+ 代码仓蒸馏成知识卡，raw/wiki/state 三区、文档与代码双线、qmd 三集合混合检索与 95%+ 准确率
+- [[摘要-实时消息8种方案]] — 苏三：短轮询/长轮询/SSE/WebSocket/MQ/APNs-FCM/Webhook/MQTT 八方案对照，按接收方、投递语义、补发与扇出选型
+- [[摘要-fastapi-java视角]] — 苏三：从 Java 视角拆 FastAPI 的 ASGI/Pydantic/依赖注入与自动文档，并给出与 Spring Boot 的适用边界
+- [[摘要-clipforge-ai带货短视频]] — 程序汪：ClipForge 从商品图/链接生成多平台带货短视频，免费快剪与付费 AI 档分离，脚本确认后再扣费
+- [[摘要-deepseek-v41-flash-1214]] — 沉默王二：DeepSeek-V4.1-Flash-1214 强化 Computer Use 与并行工具调用，OSWorld/Terminal-Bench 提升并实测 RSI
+- [[摘要-antigravity-orchestrator]] — R哥：Antigravity Orchestrator 在同一 Agent 内让规划模型与执行模型动态交接，以双模型协同节省 Token
+- [[摘要-java-jar防反编译]] — 小哈：Java 字节码保护四类方案与混淆分类，核心结论是所有手段只能提高反编译成本，不能绝对阻止
+- [[摘要-mise-java-home配置]] — Windows 下 mise 管理 JDK 时让 JAVA_HOME 指向 installs/java/global，避免 java 与 JAVA_HOME 版本不一致
+- [[摘要-postgresql环境与search-path]] — PostgreSQL 17.6 的 psql 三层结构、pg_hba 认证、schema 与 search_path、template0/1 差异及常见坑
+- [[摘要-postgresql与mysql核心差异]] — 面向 MySQL 开发者的 PostgreSQL 十条高频差异：标识符、varchar、LIKE/ILIKE、boolean、IDENTITY、UPSERT、RETURNING 与隔离级别
+
+## Entities (2026-12-17 ingest)
+- [[Hy-Memory]] — 腾讯混元开源的 Agent 记忆引擎，八层认知分层、办公双层记忆与代码版本演进链，配套 30B-A3B 记忆模型与 MemHub
+- [[Ongrid]] — 开源 AIOps 运维 Agent，告警触发后串联可观测性数据与代码仓库定位根因，edge 主动外联、只读工具与写操作审批
+- [[Demolab]] — Google Gemini 团队开源的三 Skill 仓库，含并行深度调研、Gemini 前端设计与 Nano Banana 视差站
+- [[MiniCPM5]] — 面壁智能 15B-A2.5B MoE 端侧模型，Q4 约 9GB、512K 上下文，可在 16GB 笔记本断网运行
+- [[Skydive]] — OpenAI 面向 Mac ChatGPT 的流式 Computer Use 产品，持续共享屏幕与语音，可边看边指挥并随时打断
+- [[Freefall]] — MIT 开源的 Skydive 平替，五模式桌面操作，Swift/Rust 客户端与 Python 大脑分离，支持多模型与 MCP
+- [[OpenUU]] — 开源单窗口远程控制工具，按应用而非整屏传输，Rust 核心、WebRTC P2P、多平台原生外壳与可自建中继
+- [[OpenHands]] — 95.7K+ Star 的 AI 开发平台，在 Docker 沙箱中读改代码、执行命令与跑测试，Agent Canvas 可接入多种编码 Agent
+- [[GoogleAntigravity]] — Google 的 Agent 开发平台，Orchestrator 让规划模型与执行模型在同一 Agent 内动态交接
+- [[ClipForge]] — 开源 AI 带货短视频工具，从商品图/链接生成多平台竖屏视频，免费快剪与付费 AI 生成分档
+- [[Qmd]] — 本地开源检索工具，用三个小 GGUF 模型提供关键词、向量、查询扩展与重排，支撑知识库三集合检索
+
+## Concepts (2026-12-17 ingest)
+- [[双系统记忆]] — Hy-Memory 的认知分层机制：按事实、摘要、知识、心智图式、前瞻意图等层级组织记忆，并在写入时消解冲突
+- [[代码版本演进链]] — 编码场景的记忆组织方式：追踪代码修改轨迹与因果关系，让 Agent 理解“为什么改成这样”而非只存最终快照
+- [[AIOps根因定位]] — 告警触发后把拓扑、指标、日志、链路与代码变更串成证据链，定位到文件/行号/配置的运维分析方法
+- [[多代理并行调研]] — 把复杂问题拆成互不重叠子问题，每个子代理独立搜索并核对原始来源，最后汇总 unresolved 的调研模式
+- [[端侧模型]] — 在手机、笔记本等本地设备上直接运行的模型，以量化、小参数/稀疏激活换取隐私、离线与零 token 成本
+- [[变长字段长度设计]] — 可变长字段应按业务真实上限声明长度：存储差异有限，但过长声明会放大排序内存预估并退化为磁盘排序
+- [[ComputerUse交互模式]] — 桌面 Agent 的五种协作方式：后台、接管、演练、引导与实时共享，区别在于是否抢输入、是否执行与感知范围
+- [[流式屏幕共享]] — Computer Use 从截图轮次改为持续画面+语音输入，模型可实时观察、被随时打断并连续行动
+- [[Java防反编译]] — 通过程序隔离、Class 加密、本地代码与混淆提高 Java 字节码逆向成本的方法体系，无法绝对阻止
+- [[PostgreSQL模式]] — PostgreSQL 的 schema 命名空间与 search_path 解析规则；一个数据库可含多个模式，默认只查 "$user", public
+- [[知识蒸馏]] — 按知识类型把多篇资料合并成可复用知识卡，并在写入时完成冲突裁决，区别于跟着单篇文档走的摘要
+- [[CDN]] — 内容分发网络，把静态与可缓存内容放到边缘节点，缩短访问路径并分担源站带宽，是上亿日活场景的基础设施
+
+## Syntheses (2026-12-17 ingest)
+- [[realtime-message-push-selection]] — 实时消息八方案选型：按接收方、投递语义、断线补发与扇出定组合，Web 单向 SSE、手机 APNs/FCM+站内信、服务端 MQ、第三方 Webhook、设备 MQTT

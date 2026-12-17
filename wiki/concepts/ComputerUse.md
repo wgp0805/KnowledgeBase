@@ -5,7 +5,9 @@ tags: ["Codex", "Computer-Use", "OpenAI", "AGI", "安全围栏"]
 sources:
   - raw/09-archive/2026-09-15-OpenAI 总裁最新采访：现在所有人对 AI 的预测，大概率都是错的.md
   - raw/09-archive/说说 Codex 的 Computer Use 原理。.md
-last_updated: 2026-10-27
+  - raw/09-archive/2026-12-15 - 刚刚，OpenAI 发布 Skydive，Computer Use 要变天了！.md
+  - raw/09-archive/2026-12-16 - 平替 Skydive，动动嘴就能让 AI 操控你的电脑。.md
+last_updated: 2026-12-17
 ---
 
 ## 定义
@@ -65,6 +67,13 @@ Codex 内置插件挂载 `cua_repl` MCP 服务，向模型暴露的核心工具�
 
 **5. 跨应用接管 Agent**：Codex 可直接操控另一个桌面 Agent（如 [[DeepSeekHarness]]，DSH 左上角显示"被电脑控制"图标）——Agent 操控 Agent 的真实演示。
 
+### 流式屏幕共享与多模式交互（2026-12-15/16，详见 [[摘要-openai-skydive]]、[[摘要-freefall-开源computer-use]]）
+
+- **Skydive**：OpenAI 在 Mac 版 ChatGPT 上把 Computer Use 从“截图轮次”改为持续屏幕 + 语音流，用户可边看边指挥、随时打断；OSWorld 2.1 同模型成功率接近，但单任务从约 11 分钟降到约 2 分钟。
+- **Freefall**：MIT 开源平替，提供 Background（后台不抢鼠标）、Drive（接管鼠标键盘）、Dry-run（只标位置不点击）、Guide（圈按钮教用户）、Live（实时声音+屏幕）五种模式；把“手眼”与“大脑”拆成 Swift/Rust 客户端 + Python 服务两个进程。
+- **关键机制**：画面变化才发帧、控件编号定位并在点击前复核、偏移量去重与乱序等待、本地规则 + 风险模型 + 人工确认三层安全；屏幕内容仍是提示词注入入口，不能只看模型风险分。
+- **共同趋势**：Computer Use 正从“单步截图的工具调用”演化为“持续感知、可打断、可演示、可后台执行”的人机协同界面。
+
 ## 关联连接
 - [[GregBrockman]] — 提出 Computer Use 重要性的判据者
 - [[OpenAI]] — 实现方
@@ -83,3 +92,7 @@ Codex 内置插件挂载 `cua_repl` MCP 服务，向模型暴露的核心工具�
 - [[PromptInjection]] — 屏幕恶意内容劫持风险的本质
 - [[KV Cache]] — API 文档按需加载的保护对象
 - [[HITL]] — 四级确认策略的人机协同本质
+- [[Skydive]] — 实时屏幕共享代表
+- [[Freefall]] — 开源多模式实现
+- [[流式屏幕共享]] — 持续感知机制
+- [[ComputerUse交互模式]] — 五种协作模式

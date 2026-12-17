@@ -2,8 +2,8 @@
 title: "DeepSeek V4.1-Flash"
 type: entity
 tags: [DeepSeek, V4.1-Flash, 国产模型, Harness, 模型更新, 搜索API]
-sources: [raw/09-archive/2026-09-16-DeepSeek-V4.1-Flash 的最佳 Harness 搭档，我觉得可能是 Claude Code.md, raw/09-archive/2026-10-12-从 0 到 1：Electron41 + Vite8 + OpenAI SDK 接入 DeepSeek-V4.1-Flash 桌面端AI系统 - yxybox.md, raw/09-archive/2026-10-17-DeepSeek V4.1 Flash 新版本：许愿式编程一键成真.md, raw/09-archive/2026-10-21 - 真正的 OpenAI！DeepSeek 开源内部推理框架 DeepInfer。.md, raw/09-archive/2026-10-22-纯原生Flutter3 + Dio 实战 DeepSeek V4.1 SSE流式对话 - yxybox.md, raw/09-archive/2026-11-14 - 重磅！DeepSeek放开全家桶API，直接帮开发者把桌子掀了！.md, raw/09-archive/突发！DeepSeek开放全家桶API：官方App功能均可自由组合调用.md]
-last_updated: 2026-11-16
+sources: [raw/09-archive/2026-09-16-DeepSeek-V4.1-Flash 的最佳 Harness 搭档，我觉得可能是 Claude Code.md, raw/09-archive/2026-10-12-从 0 到 1：Electron41 + Vite8 + OpenAI SDK 接入 DeepSeek-V4.1-Flash 桌面端AI系统 - yxybox.md, raw/09-archive/2026-10-17-DeepSeek V4.1 Flash 新版本：许愿式编程一键成真.md, raw/09-archive/2026-10-21 - 真正的 OpenAI！DeepSeek 开源内部推理框架 DeepInfer。.md, raw/09-archive/2026-10-22-纯原生Flutter3 + Dio 实战 DeepSeek V4.1 SSE流式对话 - yxybox.md, raw/09-archive/2026-11-14 - 重磅！DeepSeek放开全家桶API，直接帮开发者把桌子掀了！.md, raw/09-archive/突发！DeepSeek开放全家桶API：官方App功能均可自由组合调用.md, "raw/09-archive/DeepSeek V4.1 Flash 1214 来了，Computer Use 给我用爽了。.md"]
+last_updated: 2026-12-17
 ---
 
 ## 定义
@@ -77,6 +77,14 @@ DeepSeek 技术文件核心观点：
 - **官方开源 Demo**：github.com/deepseek-ai/chat-demo 轻量前端演示（联网搜索/深度思考/文件上传/朗读/语音输入/Markdown 与 Mermaid 渲染/历史对话导入），API Key 与对话存浏览器本地；在线体验 cdn.deepseek.com/chat-demo
 - **工具 API 定价（2026-11-16 量子位版补充）**：ASR 0.39 元/小时（原价 0.78 五折，约 0.0065 元/分钟，为 OpenAI GPT-Transcribe 的 1/4.6、GPT-4o mini Transcribe 的 1/3.1、Google Cloud 语音的 1/16.5）；TTS 1.5 元/万字符（原价 3 元五折）；OCR 1.5 元/千页；Search/Fetch 维持 5 元/千次成功调用。演进说明：Search/Fetch 接口 10-17 已开放，当时工具调用衔接需开发者自行串联，本次升级后由服务端自动完成；ASR/TTS 为首次开放官方独立接口（此前公开 API 无完整语音能力）
 
+### 1214 版本：Computer Use 与并行工具调用（2026-12-15，详见 [[摘要-deepseek-v41-flash-1214]]）
+
+- **Computer Use 强化**：用 DeepSeek Harness 的“自动电脑操作”插件控制 Codex、Chrome 与 Blender，完成小游戏、招聘信息录入与按史料建模阿房宫；OSWorld 2.1 无网子集从 1017 的 74.9 升到 83.3。
+- **终端能力**：Terminal-Bench 4.1 从 39.2 升到 61.1，距离 GPT-6.2 Sol 的 61.5 仅差 0.4；Coding Agent 分数在 Claude Code 里跑出，说明 Harness 仍显著影响结果。
+- **速度来源**：新旧版本输出总长度差不多，1214 把更多工具调用并行执行，减少来回等待；1214 开 Low 约 14 分钟的任务，1017 开 Max 约 48 分钟。
+- **许愿式编程**：暴力摩托、Three.js 至尊魔戒、3D 主题乐园等少提示词案例，说明从零构建完整项目的能力继续提升。
+- **RSI 评测**：内部 Infra Bench 48.1%、昇腾 950DT 算子解决率 65.3%、算子加速比 3.57×；对应 [[递归式自我改进]] 方向。
+
 ## 关联连接
 - [[摘要-deepseek-v41-flash-1017]] — 2026-10-17 来源（1017 版本：帕累托改进、许愿式编程、搜索 API 开放）
 - [[许愿式编程]] — 1017 版本支撑的开发方式概念
@@ -104,3 +112,6 @@ DeepSeek 技术文件核心观点：
 - [[Dio]] — Flutter 流式请求库
 - [[摘要-deepseek全家桶api开放]] — 来源（2026-11-14 全家桶 API 能力 + 2026-11-16 量子位版定价明细）
 - [[程序员追风]] — 全家桶 API 报道作者
+- [[摘要-deepseek-v41-flash-1214]] — 来源（1214 版本 Computer Use 与 RSI）
+- [[ComputerUse]] — 1214 重点强化能力
+- [[递归式自我改进]] — RSI 评测方向

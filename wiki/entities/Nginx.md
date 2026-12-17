@@ -2,8 +2,8 @@
 title: "Nginx"
 type: entity
 tags: [Web服务器, 反向代理]
-sources: [raw/09-archive/nginx配置.md, raw/09-archive/服务器部署纯静态网站.md, raw/09-archive/hexo博客部署到自己的服务器.md, raw/09-archive/2026-08-24 - 拒绝再买服务器！我用 Docker + FRP 实现内网穿透，舒服~.md, raw/09-archive/2026-10-28 - Cloudflare正式开源Nginx替代品：Pingora.md, "raw/09-archive/2026-11-23 - Nginx 配置实战：从摸鱼到部署，手把手教你搞定生产级配置.md"]
-last_updated: 2026-11-24
+sources: [raw/09-archive/nginx配置.md, raw/09-archive/服务器部署纯静态网站.md, raw/09-archive/hexo博客部署到自己的服务器.md, raw/09-archive/2026-08-24 - 拒绝再买服务器！我用 Docker + FRP 实现内网穿透，舒服~.md, raw/09-archive/2026-10-28 - Cloudflare正式开源Nginx替代品：Pingora.md, "raw/09-archive/2026-11-23 - Nginx 配置实战：从摸鱼到部署，手把手教你搞定生产级配置.md", "raw/09-archive/2026-12-15 - 终极Nginx配置指南（超详细）.md"]
+last_updated: 2026-12-17
 ---
 
 ## 定义
@@ -42,6 +42,13 @@ Nginx 访问日志是格式规范的列式数据，最适合用 [[awk]] 直接�
 
 **运维底线**：`systemctl start/restart nginx` 前必须 `nginx -t` 校验；限流阈值要随压力与反馈动态调整，恶意 IP 及时拉黑。配置不是一次性的。
 
+### 配置结构入门（2026-12-15，详见 [[摘要-nginx配置结构指南]]）
+
+- `nginx.conf` 分三块：全局块（worker 进程、运行身份、PID/日志）、events 块（连接模型、`worker_connections`）、http 块（MIME、日志、超时、server/location）。
+- 上线静态站只改 `server_name` 与 `root`；前端 history 路由用 `try_files $uri $uri/ /index.html` 兜底，避免刷新 404。
+- 常用场景：`location /api/` 反向代理并设置 connect/send/read 超时；`gzip on` + `gzip_types` 压缩文本资源；维护页用 `rewrite ^(.*)$ /maintenance.html break`；单 IP 多站点复制 server 块改端口与 root；静态资源与接口分流即动静分离。
+- 运维底线：改配置先 `nginx -t` 校验，再 `nginx -s reload`；`stop` 快速停止，`quit` 优雅停止；只换 dist 静态文件不必 reload。
+
 ## 关联连接
 - [[Pingora]] — Cloudflare 的 Rust 替代品（2022 起生产使用，2026-10 开源）
 - [[OpenResty]] — Nginx + Lua 的可编程扩展路线
@@ -60,3 +67,4 @@ Nginx 访问日志是格式规范的列式数据，最适合用 [[awk]] 直接�
 - [[限流]] — limit_req/limit_conn
 - [[动静分离]] — 静态资源与接口分流
 - [[摘要-nginx生产级配置实战]] — 来源（四场景配置速查）
+- [[摘要-nginx配置结构指南]] — 来源（配置结构与常用场景）
